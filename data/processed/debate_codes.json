@@ -1,0 +1,13 @@
+{
+ "_note": "Single-pass coding by one reader (Claude); a=critical side, b=defending side, n=neither/unclear. Index = position in debate_sample.py output.",
+ "story-B": "nababnanaabanbaaabnnaaannnannn",
+ "story-Y": "naaaabaannnnaaaannbaaannnaanab",
+ "score-B": "anbbnnbaannannbbabnbbnnnbnbaaa",
+ "score-Y": "nanannaaanaaaaabababbbnnbnnnna",
+ "real-B": "nbbaaanbaanbnbnaanbbbnabnabnnn",
+ "real-Y": "nbbbbnabnnbananbanaaaanabbnaab",
+ "fps-B": "abbananaaaabannnanannanaaaaann",
+ "fps-Y": "abnbaananbaabnbbbnaanaaabnnabn",
+ "lucia-B": "naabnaaanannbabnnnaanabanaaaan",
+ "lucia-Y": "nnbabbabbaaanbbbnananbaaaaanaa"
+}

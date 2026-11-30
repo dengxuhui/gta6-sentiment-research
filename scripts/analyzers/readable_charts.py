@@ -47,6 +47,9 @@ plt.rcParams.update({
     "font.size": 14,
 })
 
+LAUNCH_TS = 1794960000  # 2026-11-18 00:00 UTC
+SPAM_AUTHOR = "bilibili_43c6e5d2d5e5"  # 518 comments under one video
+
 TOPIC_CN = {
     "story_characters_dei": "剧情 / 角色 / DEI",
     "gameplay_pacing": "玩法 / 节奏",
@@ -66,6 +69,11 @@ def load():
             bili.append(d)
         elif d["region_lang"] == "en":
             yt.append(d)
+    # Launch-window alignment: drop videos that went up before launch, and one spam account.
+    first: dict[str, int] = {}
+    for d in bili:
+        first[d["video_id"]] = min(first.get(d["video_id"], d["ctime"]), d["ctime"])
+    bili = [d for d in bili if first[d["video_id"]] >= LAUNCH_TS and d["author_hash"] != SPAM_AUTHOR]
     return bili, yt
 
 
@@ -84,7 +92,7 @@ def doc_freq(rows, tok):
 
 def cloud(freq, font, colors, name, title):
     def color_fn(word, font_size, position, orientation, random_state=None, **kw):
-        return colors[hash(word) % len(colors)]
+        return colors[sum(map(ord, word)) % len(colors)]
 
     wc = WordCloud(
         width=1600, height=900, background_color="white", font_path=font,
@@ -112,7 +120,7 @@ def wordclouds(bili, yt):
     cloud(cn, CN_FONT, ["#FB7299", "#E0457B", "#9D174D", "#F472B6", "#BE185D"],
           "25_wordcloud_bilibili.png", "B 站评论词云（字越大，出现在越多条评论里）")
     cloud(en, EN_FONT, ["#2563EB", "#3B82F6", "#1D4ED8", "#60A5FA", "#1E40AF"],
-          "26_wordcloud_youtube.png", "YouTube 英语区评论词云")
+          "26_wordcloud_youtube.png", "YouTube 英语区评论词云（字越大，出现在越多条评论里）")
 
 
 # ---------------------------------------------------------------- topic share
