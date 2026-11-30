@@ -1,0 +1,738 @@
+{
+  "bilibili_top30": [
+    {
+      "word": "剧情",
+      "doc_freq": 4471
+    },
+    {
+      "word": "PC版",
+      "doc_freq": 2762
+    },
+    {
+      "word": "R星",
+      "doc_freq": 1906
+    },
+    {
+      "word": "30帧",
+      "doc_freq": 1812
+    },
+    {
+      "word": "大表哥2",
+      "doc_freq": 1561
+    },
+    {
+      "word": "GTA5",
+      "doc_freq": 1368
+    },
+    {
+      "word": "喜欢",
+      "doc_freq": 1242
+    },
+    {
+      "word": "PS5",
+      "doc_freq": 1210
+    },
+    {
+      "word": "DEI",
+      "doc_freq": 1196
+    },
+    {
+      "word": "女主",
+      "doc_freq": 1184
+    },
+    {
+      "word": "玩法",
+      "doc_freq": 1118
+    },
+    {
+      "word": "主机",
+      "doc_freq": 1092
+    },
+    {
+      "word": "结局",
+      "doc_freq": 985
+    },
+    {
+      "word": "好玩",
+      "doc_freq": 984
+    },
+    {
+      "word": "杰森",
+      "doc_freq": 921
+    },
+    {
+      "word": "主角",
+      "doc_freq": 917
+    },
+    {
+      "word": "露西娅",
+      "doc_freq": 869
+    },
+    {
+      "word": "不如",
+      "doc_freq": 830
+    },
+    {
+      "word": "男主",
+      "doc_freq": 822
+    },
+    {
+      "word": "评分",
+      "doc_freq": 810
+    },
+    {
+      "word": "画面",
+      "doc_freq": 743
+    },
+    {
+      "word": "不了",
+      "doc_freq": 739
+    },
+    {
+      "word": "细节",
+      "doc_freq": 738
+    },
+    {
+      "word": "主线",
+      "doc_freq": 733
+    },
+    {
+      "word": "任务",
+      "doc_freq": 724
+    },
+    {
+      "word": "世界",
+      "doc_freq": 723
+    },
+    {
+      "word": "评价",
+      "doc_freq": 719
+    },
+    {
+      "word": "真实",
+      "doc_freq": 712
+    },
+    {
+      "word": "模式",
+      "doc_freq": 701
+    },
+    {
+      "word": "现实",
+      "doc_freq": 689
+    }
+  ],
+  "youtube_en_top30": [
+    {
+      "word": "story",
+      "doc_freq": 2055
+    },
+    {
+      "word": "rockstar",
+      "doc_freq": 1882
+    },
+    {
+      "word": "gta5",
+      "doc_freq": 1603
+    },
+    {
+      "word": "pc",
+      "doc_freq": 1433
+    },
+    {
+      "word": "30fps",
+      "doc_freq": 1212
+    },
+    {
+      "word": "ps5",
+      "doc_freq": 1075
+    },
+    {
+      "word": "fun",
+      "doc_freq": 995
+    },
+    {
+      "word": "rdr2",
+      "doc_freq": 935
+    },
+    {
+      "word": "lucia",
+      "doc_freq": 927
+    },
+    {
+      "word": "jason",
+      "doc_freq": 925
+    },
+    {
+      "word": "money",
+      "doc_freq": 898
+    },
+    {
+      "word": "love",
+      "doc_freq": 897
+    },
+    {
+      "word": "online",
+      "doc_freq": 882
+    },
+    {
+      "word": "series",
+      "doc_freq": 853
+    },
+    {
+      "word": "chapter",
+      "doc_freq": 801
+    },
+    {
+      "word": "life",
+      "doc_freq": 771
+    },
+    {
+      "word": "gameplay",
+      "doc_freq": 740
+    },
+    {
+      "word": "characters",
+      "doc_freq": 725
+    },
+    {
+      "word": "car",
+      "doc_freq": 694
+    },
+    {
+      "word": "xbox",
+      "doc_freq": 659
+    },
+    {
+      "word": "makes",
+      "doc_freq": 642
+    },
+    {
+      "word": "am",
+      "doc_freq": 633
+    },
+    {
+      "word": "hate",
+      "doc_freq": 632
+    },
+    {
+      "word": "console",
+      "doc_freq": 610
+    },
+    {
+      "word": "paid",
+      "doc_freq": 609
+    },
+    {
+      "word": "graphics",
+      "doc_freq": 594
+    },
+    {
+      "word": "gaming",
+      "doc_freq": 577
+    },
+    {
+      "word": "yet",
+      "doc_freq": 577
+    },
+    {
+      "word": "boring",
+      "doc_freq": 565
+    },
+    {
+      "word": "60fps",
+      "doc_freq": 562
+    }
+  ],
+  "bilibili_distinctive": {
+    "positive_distinctive": [
+      {
+        "word": "最牛",
+        "pos_count": 36,
+        "neg_count": 1,
+        "pos_pct": 0.95,
+        "neg_pct": 0.02,
+        "pos_to_neg_ratio": 24.99
+      },
+      {
+        "word": "诞生",
+        "pos_count": 37,
+        "neg_count": 3,
+        "pos_pct": 0.98,
+        "neg_pct": 0.06,
+        "pos_to_neg_ratio": 12.83
+      },
+      {
+        "word": "概念",
+        "pos_count": 32,
+        "neg_count": 5,
+        "pos_pct": 0.84,
+        "neg_pct": 0.1,
+        "pos_to_neg_ratio": 7.43
+      },
+      {
+        "word": "巅峰",
+        "pos_count": 42,
+        "neg_count": 9,
+        "pos_pct": 1.11,
+        "neg_pct": 0.18,
+        "pos_to_neg_ratio": 5.81
+      },
+      {
+        "word": "这款",
+        "pos_count": 35,
+        "neg_count": 8,
+        "pos_pct": 0.92,
+        "neg_pct": 0.16,
+        "pos_to_neg_ratio": 5.4
+      },
+      {
+        "word": "认可",
+        "pos_count": 30,
+        "neg_count": 7,
+        "pos_pct": 0.79,
+        "neg_pct": 0.14,
+        "pos_to_neg_ratio": 5.23
+      },
+      {
+        "word": "以来",
+        "pos_count": 32,
+        "neg_count": 9,
+        "pos_pct": 0.84,
+        "neg_pct": 0.18,
+        "pos_to_neg_ratio": 4.46
+      },
+      {
+        "word": "之一",
+        "pos_count": 46,
+        "neg_count": 15,
+        "pos_pct": 1.21,
+        "neg_pct": 0.29,
+        "pos_to_neg_ratio": 3.97
+      },
+      {
+        "word": "人类",
+        "pos_count": 51,
+        "neg_count": 17,
+        "pos_pct": 1.34,
+        "neg_pct": 0.33,
+        "pos_to_neg_ratio": 3.9
+      },
+      {
+        "word": "达到",
+        "pos_count": 33,
+        "neg_count": 11,
+        "pos_pct": 0.87,
+        "neg_pct": 0.21,
+        "pos_to_neg_ratio": 3.83
+      },
+      {
+        "word": "极致",
+        "pos_count": 41,
+        "neg_count": 14,
+        "pos_pct": 1.08,
+        "neg_pct": 0.27,
+        "pos_to_neg_ratio": 3.78
+      },
+      {
+        "word": "爱玩",
+        "pos_count": 25,
+        "neg_count": 10,
+        "pos_pct": 0.66,
+        "neg_pct": 0.2,
+        "pos_to_neg_ratio": 3.19
+      },
+      {
+        "word": "打磨",
+        "pos_count": 32,
+        "neg_count": 13,
+        "pos_pct": 0.84,
+        "neg_pct": 0.25,
+        "pos_to_neg_ratio": 3.18
+      },
+      {
+        "word": "交互",
+        "pos_count": 39,
+        "neg_count": 16,
+        "pos_pct": 1.03,
+        "neg_pct": 0.31,
+        "pos_to_neg_ratio": 3.18
+      },
+      {
+        "word": "历史",
+        "pos_count": 50,
+        "neg_count": 22,
+        "pos_pct": 1.32,
+        "neg_pct": 0.43,
+        "pos_to_neg_ratio": 2.99
+      }
+    ],
+    "negative_distinctive": [
+      {
+        "word": "美末2",
+        "pos_count": 0,
+        "neg_count": 150,
+        "pos_pct": 0.0,
+        "neg_pct": 2.93,
+        "pos_to_neg_ratio": 0.01
+      },
+      {
+        "word": "政治正确",
+        "pos_count": 1,
+        "neg_count": 139,
+        "pos_pct": 0.03,
+        "neg_pct": 2.71,
+        "pos_to_neg_ratio": 0.02
+      },
+      {
+        "word": "狗屎",
+        "pos_count": 0,
+        "neg_count": 52,
+        "pos_pct": 0.0,
+        "neg_pct": 1.01,
+        "pos_to_neg_ratio": 0.03
+      },
+      {
+        "word": "私货",
+        "pos_count": 1,
+        "neg_count": 85,
+        "pos_pct": 0.03,
+        "neg_pct": 1.66,
+        "pos_to_neg_ratio": 0.03
+      },
+      {
+        "word": "拉完",
+        "pos_count": 1,
+        "neg_count": 74,
+        "pos_pct": 0.03,
+        "neg_pct": 1.44,
+        "pos_to_neg_ratio": 0.04
+      },
+      {
+        "word": "大陆",
+        "pos_count": 2,
+        "neg_count": 49,
+        "pos_pct": 0.05,
+        "neg_pct": 0.96,
+        "pos_to_neg_ratio": 0.08
+      },
+      {
+        "word": "夹带",
+        "pos_count": 2,
+        "neg_count": 40,
+        "pos_pct": 0.05,
+        "neg_pct": 0.78,
+        "pos_to_neg_ratio": 0.1
+      },
+      {
+        "word": "好不好",
+        "pos_count": 5,
+        "neg_count": 57,
+        "pos_pct": 0.13,
+        "neg_pct": 1.11,
+        "pos_to_neg_ratio": 0.14
+      },
+      {
+        "word": "女权/女拳",
+        "pos_count": 16,
+        "neg_count": 118,
+        "pos_pct": 0.42,
+        "neg_pct": 2.3,
+        "pos_to_neg_ratio": 0.19
+      },
+      {
+        "word": "强行",
+        "pos_count": 4,
+        "neg_count": 33,
+        "pos_pct": 0.11,
+        "neg_pct": 0.64,
+        "pos_to_neg_ratio": 0.2
+      },
+      {
+        "word": "纯纯",
+        "pos_count": 5,
+        "neg_count": 33,
+        "pos_pct": 0.13,
+        "neg_pct": 0.64,
+        "pos_to_neg_ratio": 0.24
+      },
+      {
+        "word": "lgbt",
+        "pos_count": 6,
+        "neg_count": 33,
+        "pos_pct": 0.16,
+        "neg_pct": 0.64,
+        "pos_to_neg_ratio": 0.28
+      },
+      {
+        "word": "好评",
+        "pos_count": 15,
+        "neg_count": 73,
+        "pos_pct": 0.4,
+        "neg_pct": 1.42,
+        "pos_to_neg_ratio": 0.29
+      },
+      {
+        "word": "索尼",
+        "pos_count": 7,
+        "neg_count": 35,
+        "pos_pct": 0.18,
+        "neg_pct": 0.68,
+        "pos_to_neg_ratio": 0.3
+      },
+      {
+        "word": "理由",
+        "pos_count": 7,
+        "neg_count": 34,
+        "pos_pct": 0.18,
+        "neg_pct": 0.66,
+        "pos_to_neg_ratio": 0.31
+      }
+    ]
+  },
+  "youtube_en_distinctive": {
+    "positive_distinctive": [
+      {
+        "word": "blast",
+        "pos_count": 40,
+        "neg_count": 5,
+        "pos_pct": 2.21,
+        "neg_pct": 0.11,
+        "pos_to_neg_ratio": 16.42
+      },
+      {
+        "word": "blowing",
+        "pos_count": 23,
+        "neg_count": 8,
+        "pos_pct": 1.27,
+        "neg_pct": 0.18,
+        "pos_to_neg_ratio": 6.41
+      },
+      {
+        "word": "lived",
+        "pos_count": 21,
+        "neg_count": 9,
+        "pos_pct": 1.16,
+        "neg_pct": 0.21,
+        "pos_to_neg_ratio": 5.29
+      },
+      {
+        "word": "excited",
+        "pos_count": 26,
+        "neg_count": 17,
+        "pos_pct": 1.44,
+        "neg_pct": 0.39,
+        "pos_to_neg_ratio": 3.6
+      },
+      {
+        "word": "living",
+        "pos_count": 18,
+        "neg_count": 12,
+        "pos_pct": 1.0,
+        "neg_pct": 0.28,
+        "pos_to_neg_ratio": 3.51
+      },
+      {
+        "word": "thank",
+        "pos_count": 29,
+        "neg_count": 21,
+        "pos_pct": 1.6,
+        "neg_pct": 0.48,
+        "pos_to_neg_ratio": 3.28
+      },
+      {
+        "word": "chapter",
+        "pos_count": 132,
+        "neg_count": 100,
+        "pos_pct": 7.3,
+        "neg_pct": 2.3,
+        "pos_to_neg_ratio": 3.16
+      },
+      {
+        "word": "details",
+        "pos_count": 35,
+        "neg_count": 27,
+        "pos_pct": 1.93,
+        "neg_pct": 0.62,
+        "pos_to_neg_ratio": 3.09
+      },
+      {
+        "word": "ways",
+        "pos_count": 21,
+        "neg_count": 17,
+        "pos_pct": 1.16,
+        "neg_pct": 0.39,
+        "pos_to_neg_ratio": 2.94
+      },
+      {
+        "word": "detail",
+        "pos_count": 39,
+        "neg_count": 32,
+        "pos_pct": 2.16,
+        "neg_pct": 0.74,
+        "pos_to_neg_ratio": 2.91
+      },
+      {
+        "word": "personally",
+        "pos_count": 36,
+        "neg_count": 33,
+        "pos_pct": 1.99,
+        "neg_pct": 0.76,
+        "pos_to_neg_ratio": 2.62
+      },
+      {
+        "word": "feeling",
+        "pos_count": 27,
+        "neg_count": 25,
+        "pos_pct": 1.49,
+        "neg_pct": 0.57,
+        "pos_to_neg_ratio": 2.59
+      },
+      {
+        "word": "besides",
+        "pos_count": 16,
+        "neg_count": 15,
+        "pos_pct": 0.88,
+        "neg_pct": 0.34,
+        "pos_to_neg_ratio": 2.55
+      },
+      {
+        "word": "smooth",
+        "pos_count": 16,
+        "neg_count": 15,
+        "pos_pct": 0.88,
+        "neg_pct": 0.34,
+        "pos_to_neg_ratio": 2.55
+      },
+      {
+        "word": "course",
+        "pos_count": 22,
+        "neg_count": 21,
+        "pos_pct": 1.22,
+        "neg_pct": 0.48,
+        "pos_to_neg_ratio": 2.51
+      }
+    ],
+    "negative_distinctive": [
+      {
+        "word": "woke",
+        "pos_count": 0,
+        "neg_count": 262,
+        "pos_pct": 0.0,
+        "neg_pct": 6.02,
+        "pos_to_neg_ratio": 0.01
+      },
+      {
+        "word": "refunds",
+        "pos_count": 0,
+        "neg_count": 44,
+        "pos_pct": 0.0,
+        "neg_pct": 1.01,
+        "pos_to_neg_ratio": 0.05
+      },
+      {
+        "word": "propaganda",
+        "pos_count": 0,
+        "neg_count": 36,
+        "pos_pct": 0.0,
+        "neg_pct": 0.83,
+        "pos_to_neg_ratio": 0.06
+      },
+      {
+        "word": "agenda",
+        "pos_count": 0,
+        "neg_count": 34,
+        "pos_pct": 0.0,
+        "neg_pct": 0.78,
+        "pos_to_neg_ratio": 0.07
+      },
+      {
+        "word": "shilling",
+        "pos_count": 0,
+        "neg_count": 32,
+        "pos_pct": 0.0,
+        "neg_pct": 0.74,
+        "pos_to_neg_ratio": 0.07
+      },
+      {
+        "word": "simp",
+        "pos_count": 0,
+        "neg_count": 30,
+        "pos_pct": 0.0,
+        "neg_pct": 0.69,
+        "pos_to_neg_ratio": 0.08
+      },
+      {
+        "word": "bland",
+        "pos_count": 2,
+        "neg_count": 34,
+        "pos_pct": 0.11,
+        "neg_pct": 0.78,
+        "pos_to_neg_ratio": 0.21
+      },
+      {
+        "word": "mess",
+        "pos_count": 2,
+        "neg_count": 31,
+        "pos_pct": 0.11,
+        "neg_pct": 0.71,
+        "pos_to_neg_ratio": 0.23
+      },
+      {
+        "word": "paid",
+        "pos_count": 16,
+        "neg_count": 161,
+        "pos_pct": 0.88,
+        "neg_pct": 3.7,
+        "pos_to_neg_ratio": 0.25
+      },
+      {
+        "word": "red",
+        "pos_count": 3,
+        "neg_count": 38,
+        "pos_pct": 0.17,
+        "neg_pct": 0.87,
+        "pos_to_neg_ratio": 0.25
+      },
+      {
+        "word": "af",
+        "pos_count": 5,
+        "neg_count": 45,
+        "pos_pct": 0.28,
+        "neg_pct": 1.03,
+        "pos_to_neg_ratio": 0.31
+      },
+      {
+        "word": "force",
+        "pos_count": 3,
+        "neg_count": 27,
+        "pos_pct": 0.17,
+        "neg_pct": 0.62,
+        "pos_to_neg_ratio": 0.34
+      },
+      {
+        "word": "kill",
+        "pos_count": 4,
+        "neg_count": 33,
+        "pos_pct": 0.22,
+        "neg_pct": 0.76,
+        "pos_to_neg_ratio": 0.35
+      },
+      {
+        "word": "reality",
+        "pos_count": 5,
+        "neg_count": 40,
+        "pos_pct": 0.28,
+        "neg_pct": 0.92,
+        "pos_to_neg_ratio": 0.35
+      },
+      {
+        "word": "social",
+        "pos_count": 5,
+        "neg_count": 40,
+        "pos_pct": 0.28,
+        "neg_pct": 0.92,
+        "pos_to_neg_ratio": 0.35
+      }
+    ]
+  }
+}
