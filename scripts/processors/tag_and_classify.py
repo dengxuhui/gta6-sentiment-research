@@ -134,7 +134,25 @@ PC_WAITER_RE = re.compile(
 )
 
 
-def classify_sentiment(text: str, platform: str) -> tuple[str, int]:
+# Multilingual sentiment cues for ES, DE, KO, JA, PT YouTube videos
+POS_INTL_RE = re.compile(
+    r"(incre[ií]ble|obra maestra|juegazo|espectacular|maravilla|brutal|genial|me encanta|vale la pena|buen[ií]simo|"
+    r"krass|meisterwerk|genial|großartig|fantastisch|hammer|liebe es|sehr gut|mega gut|geil|"
+    r"갓겜|명작|재밌|재미있|최고|미쳤|대박|감탄|훌륭|만족|추천|인생겜|"
+    r"神ゲー|最高|すごい|凄い|面白い|楽しい|素晴らしい|感動|名作|期待以上|"
+    r"incr[ií]vel|obra[- ]prima|jog[aã]o|sensacional|absurdo|perfeito|maravilhoso|bom demais|vale muito)",
+    re.I,
+)
+NEG_INTL_RE = re.compile(
+    r"(decepci[oó]n|aburrido|basura|sobrevalorado|malo|horrible|estafa|peor|basura woke|progre|30\s*fps|"
+    r"entt[aä]usch\w*|langweilig|schlecht|m[uü]ll|[uü]berbewertet|katastrophe|unspielbar|"
+    r"노잼|망겜|실망|지루|쓰레기|최악|과대평가|거품|불편|짜증|별로|구림|환불|욕|피씨|pc충|"
+    r"クソゲー|つまらない|退屈|がっかり|失望|ひどい|酷い|ポリコレ|微妙|ゴミ|最悪|期待外れ|"
+    r"decep[cç][aã]o|chato|lixo|horr[ií]vel|p[eé]ssimo|superestimado|fraco|flop|dinheiro jogado)",
+    re.I,
+)
+
+def classify_sentiment(text: str, platform: str, region_lang: str = "en") -> tuple[str, int]:
     low = text.lower()
     pos = 0
     neg = 0
@@ -146,12 +164,10 @@ def classify_sentiment(text: str, platform: str) -> tuple[str, int]:
         for w in NEG_CN:
             if w in low:
                 neg += 1
-        # Check English terms used in CN comments (e.g. GOAT, DEI, 30fps)
-        if re.search(r"\b(goat|goty)\b", low):
+        if re.search(r"\b(goat)\b", low):
             pos += 1
         if re.search(r"\b(dei|woke)\b", low):
             neg += 1
-        # Handle simple CN negations like "不好玩", "不失望"
         for m in NEGATION_CN_RE.finditer(low):
             word = m.group(2)
             if word in ("好玩", "值得", "喜欢", "惊艳", "神作"):
@@ -163,6 +179,9 @@ def classify_sentiment(text: str, platform: str) -> tuple[str, int]:
     else:
         pos += len(POS_EN_RE.findall(low))
         neg += len(NEG_EN_RE.findall(low))
+        if region_lang != "en":
+            pos += len(POS_INTL_RE.findall(low))
+            neg += len(NEG_INTL_RE.findall(low))
 
     if pos == 0 and neg == 0:
         return "neutral", 0
@@ -216,7 +235,7 @@ def main() -> None:
 
     with OUT_TAGGED.open("w", encoding="utf-8") as f:
         for r in rows:
-            sentiment, score = classify_sentiment(r["text"], r["platform"])
+            sentiment, score = classify_sentiment(r["text"], r["platform"], r.get("region_lang", "en"))
             topics = classify_topics(r["text"])
             identity = classify_identity(r["text"])
 

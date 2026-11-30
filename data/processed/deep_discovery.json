@@ -1,0 +1,1034 @@
+{
+  "corpus_size": {
+    "total": 94320,
+    "bilibili": 46144,
+    "youtube": 48176,
+    "youtube_en": 38064
+  },
+  "game_comparisons": {
+    "GTA 5": {
+      "total": 3303,
+      "bilibili": {
+        "count": 1674,
+        "opinionated_count": 608,
+        "op_pos_vol": 43.91,
+        "op_neg_vol": 41.12,
+        "op_mix_vol": 14.97,
+        "op_pos_wt": 28.97,
+        "op_neg_wt": 60.41,
+        "avg_replies": 2.52,
+        "avg_likes": 15.35
+      },
+      "youtube_en": {
+        "count": 1629,
+        "opinionated_count": 457,
+        "op_pos_vol": 24.51,
+        "op_neg_vol": 63.02,
+        "op_mix_vol": 12.47,
+        "op_pos_wt": 29.54,
+        "op_neg_wt": 62.34,
+        "avg_replies": 1.61,
+        "avg_likes": 35.23
+      }
+    },
+    "RDR2 (荒野大镖客2)": {
+      "total": 2752,
+      "bilibili": {
+        "count": 1562,
+        "opinionated_count": 667,
+        "op_pos_vol": 43.78,
+        "op_neg_vol": 39.88,
+        "op_mix_vol": 16.34,
+        "op_pos_wt": 41.14,
+        "op_neg_wt": 41.94,
+        "avg_replies": 2.37,
+        "avg_likes": 14.03
+      },
+      "youtube_en": {
+        "count": 1190,
+        "opinionated_count": 374,
+        "op_pos_vol": 36.9,
+        "op_neg_vol": 50.27,
+        "op_mix_vol": 12.83,
+        "op_pos_wt": 85.29,
+        "op_neg_wt": 11.74,
+        "avg_replies": 1.21,
+        "avg_likes": 13.41
+      }
+    },
+    "Cyberpunk 2077": {
+      "total": 660,
+      "bilibili": {
+        "count": 356,
+        "opinionated_count": 128,
+        "op_pos_vol": 42.19,
+        "op_neg_vol": 40.62,
+        "op_mix_vol": 17.19,
+        "op_pos_wt": 46.42,
+        "op_neg_wt": 44.41,
+        "avg_replies": 3.44,
+        "avg_likes": 24.52
+      },
+      "youtube_en": {
+        "count": 304,
+        "opinionated_count": 96,
+        "op_pos_vol": 30.21,
+        "op_neg_vol": 57.29,
+        "op_mix_vol": 12.5,
+        "op_pos_wt": 30.42,
+        "op_neg_wt": 51.51,
+        "avg_replies": 1.15,
+        "avg_likes": 9.65
+      }
+    },
+    "GTA SA / VC (经典老作)": {
+      "total": 648,
+      "bilibili": {
+        "count": 272,
+        "opinionated_count": 95,
+        "op_pos_vol": 45.26,
+        "op_neg_vol": 37.89,
+        "op_mix_vol": 16.84,
+        "op_pos_wt": 37.55,
+        "op_neg_wt": 31.43,
+        "avg_replies": 1.89,
+        "avg_likes": 13.91
+      },
+      "youtube_en": {
+        "count": 376,
+        "opinionated_count": 115,
+        "op_pos_vol": 30.43,
+        "op_neg_vol": 52.17,
+        "op_mix_vol": 17.39,
+        "op_pos_wt": 77.39,
+        "op_neg_wt": 17.45,
+        "avg_replies": 0.67,
+        "avg_likes": 13.57
+      }
+    },
+    "GTA 4": {
+      "total": 522,
+      "bilibili": {
+        "count": 193,
+        "opinionated_count": 72,
+        "op_pos_vol": 48.61,
+        "op_neg_vol": 37.5,
+        "op_mix_vol": 13.89,
+        "op_pos_wt": 84.02,
+        "op_neg_wt": 14.56,
+        "avg_replies": 2.39,
+        "avg_likes": 24.37
+      },
+      "youtube_en": {
+        "count": 329,
+        "opinionated_count": 101,
+        "op_pos_vol": 26.73,
+        "op_neg_vol": 62.38,
+        "op_mix_vol": 10.89,
+        "op_pos_wt": 31.76,
+        "op_neg_wt": 59.74,
+        "avg_replies": 1.04,
+        "avg_likes": 9.73
+      }
+    },
+    "Zelda BOTW/TOTK": {
+      "total": 429,
+      "bilibili": {
+        "count": 243,
+        "opinionated_count": 92,
+        "op_pos_vol": 50.0,
+        "op_neg_vol": 36.96,
+        "op_mix_vol": 13.04,
+        "op_pos_wt": 66.82,
+        "op_neg_wt": 24.11,
+        "avg_replies": 4.47,
+        "avg_likes": 29.81
+      },
+      "youtube_en": {
+        "count": 186,
+        "opinionated_count": 44,
+        "op_pos_vol": 29.55,
+        "op_neg_vol": 54.55,
+        "op_mix_vol": 15.91,
+        "op_pos_wt": 21.19,
+        "op_neg_wt": 71.52,
+        "avg_replies": 0.65,
+        "avg_likes": 3.22
+      }
+    },
+    "TLOU2 (最后生还者2)": {
+      "total": 341,
+      "bilibili": {
+        "count": 304,
+        "opinionated_count": 245,
+        "op_pos_vol": 1.63,
+        "op_neg_vol": 81.63,
+        "op_mix_vol": 16.73,
+        "op_pos_wt": 7.15,
+        "op_neg_wt": 88.21,
+        "avg_replies": 1.99,
+        "avg_likes": 22.48
+      },
+      "youtube_en": {
+        "count": 37,
+        "opinionated_count": 12,
+        "op_pos_vol": 33.33,
+        "op_neg_vol": 66.67,
+        "op_mix_vol": 0.0,
+        "op_pos_wt": 46.94,
+        "op_neg_wt": 53.06,
+        "avg_replies": 0.84,
+        "avg_likes": 17.73
+      }
+    },
+    "Black Myth: Wukong": {
+      "total": 196,
+      "bilibili": {
+        "count": 193,
+        "opinionated_count": 58,
+        "op_pos_vol": 31.03,
+        "op_neg_vol": 46.55,
+        "op_mix_vol": 22.41,
+        "op_pos_wt": 22.54,
+        "op_neg_wt": 47.21,
+        "avg_replies": 3.8,
+        "avg_likes": 11.79
+      },
+      "youtube_en": {
+        "count": 3,
+        "opinionated_count": 2,
+        "op_pos_vol": 0.0,
+        "op_neg_vol": 100.0,
+        "op_mix_vol": 0.0,
+        "op_pos_wt": 0.0,
+        "op_neg_wt": 100.0,
+        "avg_replies": 0.0,
+        "avg_likes": 0.67
+      }
+    },
+    "Watch Dogs (看门狗)": {
+      "total": 94,
+      "bilibili": {
+        "count": 69,
+        "opinionated_count": 19,
+        "op_pos_vol": 57.89,
+        "op_neg_vol": 42.11,
+        "op_mix_vol": 0.0,
+        "op_pos_wt": 46.09,
+        "op_neg_wt": 53.91,
+        "avg_replies": 2.26,
+        "avg_likes": 12.8
+      },
+      "youtube_en": {
+        "count": 25,
+        "opinionated_count": 8,
+        "op_pos_vol": 0.0,
+        "op_neg_vol": 87.5,
+        "op_mix_vol": 12.5,
+        "op_pos_wt": 0.0,
+        "op_neg_wt": 93.75,
+        "avg_replies": 0.28,
+        "avg_likes": 4.8
+      }
+    },
+    "Elden Ring (老头环)": {
+      "total": 93,
+      "bilibili": {
+        "count": 31,
+        "opinionated_count": 13,
+        "op_pos_vol": 30.77,
+        "op_neg_vol": 53.85,
+        "op_mix_vol": 15.38,
+        "op_pos_wt": 55.45,
+        "op_neg_wt": 25.74,
+        "avg_replies": 1.94,
+        "avg_likes": 6.29
+      },
+      "youtube_en": {
+        "count": 62,
+        "opinionated_count": 15,
+        "op_pos_vol": 33.33,
+        "op_neg_vol": 33.33,
+        "op_mix_vol": 33.33,
+        "op_pos_wt": 20.83,
+        "op_neg_wt": 33.33,
+        "avg_replies": 0.13,
+        "avg_likes": 1.9
+      }
+    },
+    "Baldur's Gate 3": {
+      "total": 88,
+      "bilibili": {
+        "count": 55,
+        "opinionated_count": 25,
+        "op_pos_vol": 36.0,
+        "op_neg_vol": 32.0,
+        "op_mix_vol": 32.0,
+        "op_pos_wt": 38.11,
+        "op_neg_wt": 13.81,
+        "avg_replies": 3.82,
+        "avg_likes": 13.05
+      },
+      "youtube_en": {
+        "count": 33,
+        "opinionated_count": 17,
+        "op_pos_vol": 52.94,
+        "op_neg_vol": 29.41,
+        "op_mix_vol": 17.65,
+        "op_pos_wt": 52.63,
+        "op_neg_wt": 23.68,
+        "avg_replies": 0.3,
+        "avg_likes": 3.61
+      }
+    },
+    "Starfield (星空)": {
+      "total": 77,
+      "bilibili": {
+        "count": 43,
+        "opinionated_count": 7,
+        "op_pos_vol": 42.86,
+        "op_neg_vol": 28.57,
+        "op_mix_vol": 28.57,
+        "op_pos_wt": 61.94,
+        "op_neg_wt": 23.01,
+        "avg_replies": 2.77,
+        "avg_likes": 26.63
+      },
+      "youtube_en": {
+        "count": 34,
+        "opinionated_count": 12,
+        "op_pos_vol": 8.33,
+        "op_neg_vol": 83.33,
+        "op_mix_vol": 8.33,
+        "op_pos_wt": 0.56,
+        "op_neg_wt": 99.25,
+        "avg_replies": 2.12,
+        "avg_likes": 21.38
+      }
+    }
+  },
+  "global_regions": {
+    "zh": {
+      "count": 46144,
+      "opinionated_count": 9879,
+      "op_pos_vol": 38.4,
+      "op_neg_vol": 51.88,
+      "op_mix_vol": 9.72,
+      "op_pos_wt": 37.81,
+      "op_neg_wt": 53.64,
+      "avg_replies": 2.03,
+      "avg_likes": 17.27,
+      "top_samples": [
+        {
+          "likes": 10462,
+          "sentiment": "neutral",
+          "text": "没有人会怀疑GTA6是否能取得成功，大家都在好奇它能获得多大的成功。"
+        },
+        {
+          "likes": 4307,
+          "sentiment": "negative",
+          "text": "9.9分虚高了，用户打个虚低不过分吧"
+        },
+        {
+          "likes": 4286,
+          "sentiment": "neutral",
+          "text": "以前非常明显的罪恶风格，粗粝的现实主义，愤世嫉俗还有粗鲁的男子气概几乎全部消失了 ， 最明显的就是你感受不到r星一直以来那股玩世不恭的邪气和怒气。 六代取而代之是一种属于z时代成功小资女性的享乐主义，松弛感。 很难说是被夺舍了，还是希望风格更大众化"
+        }
+      ]
+    },
+    "en": {
+      "count": 38064,
+      "opinionated_count": 6544,
+      "op_pos_vol": 27.64,
+      "op_neg_vol": 66.47,
+      "op_mix_vol": 5.88,
+      "op_pos_wt": 39.48,
+      "op_neg_wt": 59.17,
+      "avg_replies": 1.37,
+      "avg_likes": 34.03,
+      "top_samples": [
+        {
+          "likes": 36945,
+          "sentiment": "neutral",
+          "text": "Florida man reviews Florida man simulator 2026"
+        },
+        {
+          "likes": 35417,
+          "sentiment": "neutral",
+          "text": "GTA 6 - After you buy"
+        },
+        {
+          "likes": 33220,
+          "sentiment": "neutral",
+          "text": "We actually got the GTA VI review before GTA VI 😭💀"
+        }
+      ]
+    },
+    "es": {
+      "count": 3943,
+      "opinionated_count": 386,
+      "op_pos_vol": 41.97,
+      "op_neg_vol": 53.63,
+      "op_mix_vol": 4.4,
+      "op_pos_wt": 61.11,
+      "op_neg_wt": 36.65,
+      "avg_replies": 0.59,
+      "avg_likes": 33.73,
+      "top_samples": [
+        {
+          "likes": 17411,
+          "sentiment": "neutral",
+          "text": "Miradlo rápido antes de que desinstale el vídeo!!"
+        },
+        {
+          "likes": 11428,
+          "sentiment": "neutral",
+          "text": "Solo 1 hora con 50 creo que volvemos a la era de los shorts"
+        },
+        {
+          "likes": 7599,
+          "sentiment": "positive",
+          "text": "Se ve muy bien el gta vi, hoy robe un auto y le pase por encima como a 15 ancianos el como reaccionó la gente alrededor fue increíble, una p"
+        }
+      ]
+    },
+    "de": {
+      "count": 1880,
+      "opinionated_count": 343,
+      "op_pos_vol": 34.11,
+      "op_neg_vol": 56.27,
+      "op_mix_vol": 9.62,
+      "op_pos_wt": 32.88,
+      "op_neg_wt": 51.08,
+      "avg_replies": 0.88,
+      "avg_likes": 31.64,
+      "top_samples": [
+        {
+          "likes": 12435,
+          "sentiment": "neutral",
+          "text": "Damals war ich arm heute bin ich Millionär und sexiest man alive"
+        },
+        {
+          "likes": 8991,
+          "sentiment": "neutral",
+          "text": "GTA 6 Review vor GTA 6"
+        },
+        {
+          "likes": 7663,
+          "sentiment": "neutral",
+          "text": "Ich grüße hiermit schon mal an alle Leute, die dieses Video im Jahr 2043, kurz vor dem Release von GTA 7, angezeigt bekommen."
+        }
+      ]
+    },
+    "ko": {
+      "count": 1746,
+      "opinionated_count": 386,
+      "op_pos_vol": 56.22,
+      "op_neg_vol": 32.64,
+      "op_mix_vol": 11.14,
+      "op_pos_wt": 71.41,
+      "op_neg_wt": 22.57,
+      "avg_replies": 0.78,
+      "avg_likes": 9.81,
+      "top_samples": [
+        {
+          "likes": 4222,
+          "sentiment": "neutral",
+          "text": "2시간 플레이 해본 리뷰: 영화를 플레이하는 느낌임 물, 빛반사, 그림자 등등 그래픽 디테일이 확실히 이전에 본적없는 수준임 당연한 얘기지만 30프레임이라 피로감은 있음"
+        },
+        {
+          "likes": 2054,
+          "sentiment": "neutral",
+          "text": "심지어 젤다보다 평론가 리뷰 수가 한 7배? 많아요 ㅋㅋ[물론 평론가 수가 적다고 안좋은 게임이 아닙니다, 애초에 메타크리틱 99점부터 미친거에요..] 와중에 유저 평점 보니까 진짜 씹창났네 ㅋ"
+        },
+        {
+          "likes": 1311,
+          "sentiment": "positive",
+          "text": "시간의 오카리나가 3D게임의 기초를 잡아준 전설의 게임이라면 gta6는 뭐 역사상 최고의 게임이라 해도 과언이 아니지"
+        }
+      ]
+    },
+    "ja": {
+      "count": 1474,
+      "opinionated_count": 99,
+      "op_pos_vol": 67.68,
+      "op_neg_vol": 31.31,
+      "op_mix_vol": 1.01,
+      "op_pos_wt": 41.22,
+      "op_neg_wt": 58.51,
+      "avg_replies": 0.24,
+      "avg_likes": 28.67,
+      "top_samples": [
+        {
+          "likes": 9792,
+          "sentiment": "neutral",
+          "text": "序盤「食われるんだろうなぁ…」 中盤「食われるかなぁ…」 終盤「食われたわぁ…」"
+        },
+        {
+          "likes": 6804,
+          "sentiment": "neutral",
+          "text": "ベリーソース塗りたくったケーキあったらそら食うわな"
+        },
+        {
+          "likes": 5023,
+          "sentiment": "neutral",
+          "text": "魚の命を奪いまくってシャチを救いたいって皮肉を見事に表現してる"
+        }
+      ]
+    },
+    "pt": {
+      "count": 1069,
+      "opinionated_count": 54,
+      "op_pos_vol": 59.26,
+      "op_neg_vol": 40.74,
+      "op_mix_vol": 0.0,
+      "op_pos_wt": 64.36,
+      "op_neg_wt": 35.64,
+      "avg_replies": 0.22,
+      "avg_likes": 13.02,
+      "top_samples": [
+        {
+          "likes": 3574,
+          "sentiment": "neutral",
+          "text": "Essa intro foi covardia"
+        },
+        {
+          "likes": 2546,
+          "sentiment": "neutral",
+          "text": "Enfim, o mago pode se aposentar já, morto no tutorial KAKAKA"
+        },
+        {
+          "likes": 1024,
+          "sentiment": "neutral",
+          "text": "Dava foi o primeiro no mundo a morrer no preludio, no tutorial. kkkkkkkkkkkkkkkk"
+        }
+      ]
+    }
+  },
+  "china_geo_tiers": {
+    "国内其他省份": {
+      "count": 26861,
+      "opinionated_count": 5718,
+      "op_pos_vol": 38.72,
+      "op_neg_vol": 51.36,
+      "op_mix_vol": 9.92,
+      "op_pos_wt": 38.69,
+      "op_neg_wt": 51.73,
+      "avg_replies": 2.07,
+      "avg_likes": 17.82
+    },
+    "国内一线/沿海强省(北上广浙苏)": {
+      "count": 17392,
+      "opinionated_count": 3768,
+      "op_pos_vol": 38.11,
+      "op_neg_vol": 52.49,
+      "op_mix_vol": 9.39,
+      "op_pos_wt": 39.17,
+      "op_neg_wt": 53.86,
+      "avg_replies": 1.95,
+      "avg_likes": 16.29
+    },
+    "海外及港澳台华人IP": {
+      "count": 1888,
+      "opinionated_count": 393,
+      "op_pos_vol": 36.64,
+      "op_neg_vol": 53.44,
+      "op_mix_vol": 9.92,
+      "op_pos_wt": 16.05,
+      "op_neg_wt": 76.88,
+      "avg_replies": 2.13,
+      "avg_likes": 18.4
+    }
+  },
+  "china_overseas_ips": {
+    "美国": {
+      "count": 355,
+      "opinionated_count": 73,
+      "op_pos_vol": 34.25,
+      "op_neg_vol": 50.68,
+      "op_mix_vol": 15.07,
+      "op_pos_wt": 57.02,
+      "op_neg_wt": 39.56,
+      "avg_replies": 2.1,
+      "avg_likes": 15.06
+    },
+    "日本": {
+      "count": 323,
+      "opinionated_count": 67,
+      "op_pos_vol": 37.31,
+      "op_neg_vol": 50.75,
+      "op_mix_vol": 11.94,
+      "op_pos_wt": 20.67,
+      "op_neg_wt": 71.93,
+      "avg_replies": 1.15,
+      "avg_likes": 14.77
+    },
+    "中国台湾": {
+      "count": 281,
+      "opinionated_count": 58,
+      "op_pos_vol": 46.55,
+      "op_neg_vol": 48.28,
+      "op_mix_vol": 5.17,
+      "op_pos_wt": 5.16,
+      "op_neg_wt": 83.7,
+      "avg_replies": 2.57,
+      "avg_likes": 20.39
+    },
+    "中国香港": {
+      "count": 260,
+      "opinionated_count": 52,
+      "op_pos_vol": 28.85,
+      "op_neg_vol": 61.54,
+      "op_mix_vol": 9.62,
+      "op_pos_wt": 13.65,
+      "op_neg_wt": 79.91,
+      "avg_replies": 3.41,
+      "avg_likes": 22.68
+    },
+    "加拿大": {
+      "count": 168,
+      "opinionated_count": 37,
+      "op_pos_vol": 40.54,
+      "op_neg_vol": 45.95,
+      "op_mix_vol": 13.51,
+      "op_pos_wt": 27.17,
+      "op_neg_wt": 53.76,
+      "avg_replies": 2.17,
+      "avg_likes": 27.03
+    },
+    "澳大利亚": {
+      "count": 123,
+      "opinionated_count": 23,
+      "op_pos_vol": 26.09,
+      "op_neg_vol": 69.57,
+      "op_mix_vol": 4.35,
+      "op_pos_wt": 5.96,
+      "op_neg_wt": 86.09,
+      "avg_replies": 1.6,
+      "avg_likes": 15.2
+    },
+    "马来西亚": {
+      "count": 89,
+      "opinionated_count": 20,
+      "op_pos_vol": 50.0,
+      "op_neg_vol": 45.0,
+      "op_mix_vol": 5.0,
+      "op_pos_wt": 9.33,
+      "op_neg_wt": 90.08,
+      "avg_replies": 0.99,
+      "avg_likes": 13.92
+    },
+    "英国": {
+      "count": 88,
+      "opinionated_count": 23,
+      "op_pos_vol": 39.13,
+      "op_neg_vol": 56.52,
+      "op_mix_vol": 4.35,
+      "op_pos_wt": 50.9,
+      "op_neg_wt": 47.9,
+      "avg_replies": 2.22,
+      "avg_likes": 15.14
+    },
+    "新加坡": {
+      "count": 57,
+      "opinionated_count": 14,
+      "op_pos_vol": 42.86,
+      "op_neg_vol": 50.0,
+      "op_mix_vol": 7.14,
+      "op_pos_wt": 28.57,
+      "op_neg_wt": 63.57,
+      "avg_replies": 2.26,
+      "avg_likes": 7.72
+    },
+    "韩国": {
+      "count": 45,
+      "opinionated_count": 9,
+      "op_pos_vol": 11.11,
+      "op_neg_vol": 88.89,
+      "op_mix_vol": 0.0,
+      "op_pos_wt": 1.79,
+      "op_neg_wt": 98.21,
+      "avg_replies": 0.42,
+      "avg_likes": 3.84
+    }
+  },
+  "daily_topic_relay": [
+    {
+      "date": "2026-11-18",
+      "total": 10534,
+      "story_characters_dei": 5.2,
+      "tech_perf_30fps": 8.97,
+      "gameplay_pacing": 9.29,
+      "open_world_craft": 7.12,
+      "media_vs_player_score": 9.05,
+      "platform_price_pc": 5.75,
+      "community_meta_war": 1.76
+    },
+    {
+      "date": "2026-11-19",
+      "total": 12371,
+      "story_characters_dei": 9.73,
+      "tech_perf_30fps": 9.41,
+      "gameplay_pacing": 11.98,
+      "open_world_craft": 8.52,
+      "media_vs_player_score": 7.06,
+      "platform_price_pc": 5.56,
+      "community_meta_war": 2.71
+    },
+    {
+      "date": "2026-11-20",
+      "total": 9696,
+      "story_characters_dei": 12.09,
+      "tech_perf_30fps": 9.63,
+      "gameplay_pacing": 10.88,
+      "open_world_craft": 8.38,
+      "media_vs_player_score": 7.59,
+      "platform_price_pc": 6.33,
+      "community_meta_war": 2.86
+    },
+    {
+      "date": "2026-11-21",
+      "total": 8839,
+      "story_characters_dei": 15.84,
+      "tech_perf_30fps": 6.87,
+      "gameplay_pacing": 11.4,
+      "open_world_craft": 7.01,
+      "media_vs_player_score": 13.07,
+      "platform_price_pc": 4.84,
+      "community_meta_war": 3.73
+    },
+    {
+      "date": "2026-11-22",
+      "total": 7077,
+      "story_characters_dei": 21.59,
+      "tech_perf_30fps": 4.73,
+      "gameplay_pacing": 10.36,
+      "open_world_craft": 7.36,
+      "media_vs_player_score": 8.12,
+      "platform_price_pc": 3.93,
+      "community_meta_war": 3.29
+    },
+    {
+      "date": "2026-11-23",
+      "total": 9977,
+      "story_characters_dei": 17.61,
+      "tech_perf_30fps": 5.03,
+      "gameplay_pacing": 12.42,
+      "open_world_craft": 7.67,
+      "media_vs_player_score": 10.02,
+      "platform_price_pc": 6.08,
+      "community_meta_war": 3.68
+    },
+    {
+      "date": "2026-11-24",
+      "total": 7644,
+      "story_characters_dei": 17.37,
+      "tech_perf_30fps": 11.5,
+      "gameplay_pacing": 11.55,
+      "open_world_craft": 7.25,
+      "media_vs_player_score": 8.45,
+      "platform_price_pc": 7.82,
+      "community_meta_war": 3.55
+    },
+    {
+      "date": "2026-11-25",
+      "total": 6236,
+      "story_characters_dei": 25.27,
+      "tech_perf_30fps": 8.34,
+      "gameplay_pacing": 12.27,
+      "open_world_craft": 7.3,
+      "media_vs_player_score": 7.06,
+      "platform_price_pc": 6.24,
+      "community_meta_war": 3.38
+    },
+    {
+      "date": "2026-11-26",
+      "total": 5018,
+      "story_characters_dei": 27.9,
+      "tech_perf_30fps": 4.24,
+      "gameplay_pacing": 13.17,
+      "open_world_craft": 7.81,
+      "media_vs_player_score": 5.44,
+      "platform_price_pc": 5.18,
+      "community_meta_war": 2.91
+    },
+    {
+      "date": "2026-11-27",
+      "total": 4371,
+      "story_characters_dei": 23.24,
+      "tech_perf_30fps": 3.36,
+      "gameplay_pacing": 14.16,
+      "open_world_craft": 8.49,
+      "media_vs_player_score": 4.94,
+      "platform_price_pc": 3.96,
+      "community_meta_war": 2.26
+    },
+    {
+      "date": "2026-11-28",
+      "total": 2994,
+      "story_characters_dei": 23.41,
+      "tech_perf_30fps": 2.61,
+      "gameplay_pacing": 14.5,
+      "open_world_craft": 9.08,
+      "media_vs_player_score": 4.48,
+      "platform_price_pc": 3.61,
+      "community_meta_war": 2.87
+    },
+    {
+      "date": "2026-11-29",
+      "total": 3993,
+      "story_characters_dei": 20.49,
+      "tech_perf_30fps": 2.75,
+      "gameplay_pacing": 14.83,
+      "open_world_craft": 9.62,
+      "media_vs_player_score": 5.84,
+      "platform_price_pc": 3.88,
+      "community_meta_war": 3.41
+    },
+    {
+      "date": "2026-11-30",
+      "total": 717,
+      "story_characters_dei": 21.48,
+      "tech_perf_30fps": 2.37,
+      "gameplay_pacing": 16.32,
+      "open_world_craft": 13.11,
+      "media_vs_player_score": 5.16,
+      "platform_price_pc": 5.3,
+      "community_meta_war": 4.04
+    }
+  ],
+  "length_vs_sentiment": {
+    "bilibili": {
+      "short_<15": {
+        "count": 13002,
+        "opinionated_count": 1035,
+        "op_pos_vol": 50.05,
+        "op_neg_vol": 49.37,
+        "op_mix_vol": 0.58,
+        "op_pos_wt": 52.51,
+        "op_neg_wt": 47.35,
+        "avg_replies": 0.99,
+        "avg_likes": 12.68
+      },
+      "medium_15_49": {
+        "count": 22298,
+        "opinionated_count": 4158,
+        "op_pos_vol": 39.63,
+        "op_neg_vol": 55.75,
+        "op_mix_vol": 4.62,
+        "op_pos_wt": 36.88,
+        "op_neg_wt": 60.11,
+        "avg_replies": 2.2,
+        "avg_likes": 17.95
+      },
+      "long_50_149": {
+        "count": 9030,
+        "opinionated_count": 3473,
+        "op_pos_vol": 35.36,
+        "op_neg_vol": 51.97,
+        "op_mix_vol": 12.67,
+        "op_pos_wt": 37.82,
+        "op_neg_wt": 53.44,
+        "avg_replies": 2.87,
+        "avg_likes": 21.44
+      },
+      "essay_150+": {
+        "count": 1814,
+        "opinionated_count": 1213,
+        "op_pos_vol": 32.98,
+        "op_neg_vol": 40.48,
+        "op_mix_vol": 26.55,
+        "op_pos_wt": 34.39,
+        "op_neg_wt": 38.96,
+        "avg_replies": 3.09,
+        "avg_likes": 20.95
+      }
+    },
+    "youtube_en": {
+      "short_<15": {
+        "count": 1810,
+        "opinionated_count": 129,
+        "op_pos_vol": 16.28,
+        "op_neg_vol": 83.72,
+        "op_mix_vol": 0.0,
+        "op_pos_wt": 5.08,
+        "op_neg_wt": 94.92,
+        "avg_replies": 0.08,
+        "avg_likes": 4.31
+      },
+      "medium_15_49": {
+        "count": 9887,
+        "opinionated_count": 908,
+        "op_pos_vol": 24.89,
+        "op_neg_vol": 74.34,
+        "op_mix_vol": 0.77,
+        "op_pos_wt": 24.24,
+        "op_neg_wt": 75.46,
+        "avg_replies": 1.05,
+        "avg_likes": 34.39
+      },
+      "long_50_149": {
+        "count": 16294,
+        "opinionated_count": 2299,
+        "op_pos_vol": 27.88,
+        "op_neg_vol": 69.77,
+        "op_mix_vol": 2.35,
+        "op_pos_wt": 31.49,
+        "op_neg_wt": 67.92,
+        "avg_replies": 2.0,
+        "avg_likes": 49.51
+      },
+      "essay_150+": {
+        "count": 10073,
+        "opinionated_count": 3208,
+        "op_pos_vol": 28.71,
+        "op_neg_vol": 61.19,
+        "op_mix_vol": 10.1,
+        "op_pos_wt": 58.23,
+        "op_neg_wt": 38.74,
+        "avg_replies": 0.91,
+        "avg_likes": 13.96
+      }
+    }
+  },
+  "flame_war_magnet": {
+    "bilibili": {
+      "story_characters_dei": {
+        "count": 7162,
+        "avg_replies": 3.01,
+        "avg_likes": 19.38
+      },
+      "tech_perf_30fps": {
+        "count": 3108,
+        "avg_replies": 3.1,
+        "avg_likes": 10.17
+      },
+      "gameplay_pacing": {
+        "count": 4244,
+        "avg_replies": 3.58,
+        "avg_likes": 16.52
+      },
+      "open_world_craft": {
+        "count": 3211,
+        "avg_replies": 3.47,
+        "avg_likes": 18.21
+      },
+      "media_vs_player_score": {
+        "count": 1634,
+        "avg_replies": 5.98,
+        "avg_likes": 35.2
+      },
+      "platform_price_pc": {
+        "count": 1996,
+        "avg_replies": 3.24,
+        "avg_likes": 11.41
+      },
+      "community_meta_war": {
+        "count": 1160,
+        "avg_replies": 5.25,
+        "avg_likes": 18.78
+      }
+    },
+    "youtube_en": {
+      "story_characters_dei": {
+        "count": 3204,
+        "avg_replies": 2.02,
+        "avg_likes": 38.83
+      },
+      "tech_perf_30fps": {
+        "count": 2832,
+        "avg_replies": 1.52,
+        "avg_likes": 11.84
+      },
+      "gameplay_pacing": {
+        "count": 3331,
+        "avg_replies": 1.77,
+        "avg_likes": 26.89
+      },
+      "open_world_craft": {
+        "count": 2313,
+        "avg_replies": 1.36,
+        "avg_likes": 18.83
+      },
+      "media_vs_player_score": {
+        "count": 3290,
+        "avg_replies": 2.53,
+        "avg_likes": 61.81
+      },
+      "platform_price_pc": {
+        "count": 1735,
+        "avg_replies": 1.71,
+        "avg_likes": 19.8
+      },
+      "community_meta_war": {
+        "count": 723,
+        "avg_replies": 1.86,
+        "avg_likes": 14.77
+      }
+    }
+  },
+  "top_memes_cn": {
+    "30帧": 1920,
+    "PS5": 1355,
+    "DEI": 1197,
+    "大表哥": 1167,
+    "杰森": 921,
+    "露西亚": 678,
+    "60帧": 543,
+    "PC版": 326,
+    "女权": 232,
+    "露西娅": 197,
+    "美末2": 181,
+    "政治正确": 158,
+    "大葱哥": 156,
+    "云玩家": 127,
+    "崔佛": 110,
+    "黑神话": 109,
+    "IGN": 94,
+    "M站": 89,
+    "女拳": 79,
+    "实机": 75,
+    "赛博朋克": 68,
+    "电台": 55,
+    "拉玛": 27,
+    "林子祥": 17,
+    "刷墙": 14,
+    "搬桌子": 4,
+    "打工模拟器": 2,
+    "走路模拟器": 2,
+    "男友模拟器": 1,
+    "龟男": 0
+  },
+  "top_memes_en": {
+    "story": 2321,
+    "rockstar": 1968,
+    "pc": 1952,
+    "ps5": 1462,
+    "jason": 1007,
+    "lucia": 967,
+    "gta 5": 797,
+    "ign": 797,
+    "rdr2": 778,
+    "30fps": 670,
+    "xbox": 669,
+    "30 fps": 589,
+    "ps5 pro": 490,
+    "npc": 482,
+    "ending": 476,
+    "60fps": 356,
+    "woke": 313,
+    "metacritic": 294,
+    "cyberpunk": 291,
+    "masterpiece": 224,
+    "60 fps": 222,
+    "refund": 194,
+    "gta 4": 188,
+    "review bomb": 184,
+    "physics": 166,
+    "trevor": 148,
+    "radio": 82,
+    "overrated": 51,
+    "dei": 33,
+    "tlou2": 5
+  }
+}

@@ -12,7 +12,8 @@
     "pubdate": 1794999600,
     "duration": "10:0",
     "url": "https://www.bilibili.com/video/BV1WMsm6zEfn",
-    "category": "review"
+    "category": "review",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -27,7 +28,8 @@
     "pubdate": 1794999600,
     "duration": "18:4",
     "url": "https://www.bilibili.com/video/BV1Szsm6EEan",
-    "category": "review"
+    "category": "review",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -42,7 +44,8 @@
     "pubdate": 1795515376,
     "duration": "21:34",
     "url": "https://www.bilibili.com/video/BV1SLyfzGE42",
-    "category": "review"
+    "category": "review",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -57,7 +60,8 @@
     "pubdate": 1795062573,
     "duration": "7:38",
     "url": "https://www.bilibili.com/video/BV1nHs46gELD",
-    "category": "review"
+    "category": "review",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -72,7 +76,8 @@
     "pubdate": 1795962719,
     "duration": "43:49",
     "url": "https://www.bilibili.com/video/BV1oc1yzJEKE",
-    "category": "review"
+    "category": "review",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -87,7 +92,8 @@
     "pubdate": 1795098937,
     "duration": "9:44",
     "url": "https://www.bilibili.com/video/BV1MLsY6BEfH",
-    "category": "review"
+    "category": "review",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -102,7 +108,8 @@
     "pubdate": 1795044206,
     "duration": "8:13",
     "url": "https://www.bilibili.com/video/BV1Qvss6QEx2",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -117,7 +124,8 @@
     "pubdate": 1795213750,
     "duration": "2:54",
     "url": "https://www.bilibili.com/video/BV1i1ybzgE9P",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -132,7 +140,8 @@
     "pubdate": 1795597200,
     "duration": "31:57",
     "url": "https://www.bilibili.com/video/BV1eDy6ziEio",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -147,7 +156,8 @@
     "pubdate": 1795694110,
     "duration": "29:47",
     "url": "https://www.bilibili.com/video/BV1er17zMEwd",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -162,7 +172,8 @@
     "pubdate": 1795310100,
     "duration": "6:48",
     "url": "https://www.bilibili.com/video/BV1NcyvzvEEA",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -177,7 +188,8 @@
     "pubdate": 1795003315,
     "duration": "14:51",
     "url": "https://www.bilibili.com/video/BV1cEsS6rEyJ",
-    "category": "official_gameplay"
+    "category": "official_gameplay",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -192,7 +204,8 @@
     "pubdate": 1795601100,
     "duration": "30:13",
     "url": "https://www.bilibili.com/video/BV1r5yzzGELA",
-    "category": "official_gameplay"
+    "category": "official_gameplay",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -207,7 +220,8 @@
     "pubdate": 1795367263,
     "duration": "4:57",
     "url": "https://www.bilibili.com/video/BV1fEyjzgELS",
-    "category": "official_gameplay"
+    "category": "official_gameplay",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -222,7 +236,8 @@
     "pubdate": 1794327368,
     "duration": "2:28",
     "url": "https://www.bilibili.com/video/BV1HWWV6qEeD",
-    "category": "tech_perf"
+    "category": "tech_perf",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -237,7 +252,8 @@
     "pubdate": 1794321068,
     "duration": "0:31",
     "url": "https://www.bilibili.com/video/BV14VW36iEFR",
-    "category": "tech_perf"
+    "category": "tech_perf",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -252,7 +268,8 @@
     "pubdate": 1795445858,
     "duration": "2:17",
     "url": "https://www.bilibili.com/video/BV1hZyQzhEq3",
-    "category": "tech_perf"
+    "category": "tech_perf",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -267,7 +284,8 @@
     "pubdate": 1795270072,
     "duration": "3:29",
     "url": "https://www.bilibili.com/video/BV12ayYzvEDv",
-    "category": "clips_memes"
+    "category": "clips_memes",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -282,7 +300,8 @@
     "pubdate": 1795175947,
     "duration": "7:41",
     "url": "https://www.bilibili.com/video/BV1CEypzeEBj",
-    "category": "clips_memes"
+    "category": "clips_memes",
+    "region_lang": "zh"
   },
   {
     "platform": "bilibili",
@@ -297,7 +316,8 @@
     "pubdate": 1795058119,
     "duration": "1:22",
     "url": "https://www.bilibili.com/video/BV1Kms46pEkX",
-    "category": "clips_memes"
+    "category": "clips_memes",
+    "region_lang": "zh"
   },
   {
     "platform": "youtube",
@@ -307,7 +327,8 @@
     "play": 8559134,
     "duration": 1658.0,
     "url": "https://www.youtube.com/watch?v=agBEh5aZ_Go",
-    "category": "review"
+    "category": "review",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -317,7 +338,8 @@
     "play": 6578443,
     "duration": 1542.0,
     "url": "https://www.youtube.com/watch?v=vVVIWEGciKk",
-    "category": "review"
+    "category": "review",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -327,7 +349,8 @@
     "play": 1271284,
     "duration": 1031.0,
     "url": "https://www.youtube.com/watch?v=QDUDnv3WbqY",
-    "category": "review"
+    "category": "review",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -337,7 +360,8 @@
     "play": 1088449,
     "duration": 1402.0,
     "url": "https://www.youtube.com/watch?v=4AWhD1O_PkA",
-    "category": "review"
+    "category": "review",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -347,7 +371,8 @@
     "play": 857304,
     "duration": 1377.0,
     "url": "https://www.youtube.com/watch?v=rAhUXOYNuH4",
-    "category": "review"
+    "category": "review",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -357,7 +382,8 @@
     "play": 5228155,
     "duration": 1395.0,
     "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -367,7 +393,8 @@
     "play": 5112537,
     "duration": 217.0,
     "url": "https://www.youtube.com/watch?v=NBV_oeNEaxw",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -377,7 +404,8 @@
     "play": 1376150,
     "duration": 955.0,
     "url": "https://www.youtube.com/watch?v=IQZ7nDLWfWc",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -387,7 +415,8 @@
     "play": 672968,
     "duration": 1764.0,
     "url": "https://www.youtube.com/watch?v=xd5qq8ondzE",
-    "category": "controversy"
+    "category": "controversy",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -397,7 +426,8 @@
     "play": 2472296,
     "duration": 3441.0,
     "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
-    "category": "tech_perf"
+    "category": "tech_perf",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -407,7 +437,8 @@
     "play": 807233,
     "duration": 1130.0,
     "url": "https://www.youtube.com/watch?v=lhx-NZmGAdQ",
-    "category": "tech_perf"
+    "category": "tech_perf",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -417,7 +448,8 @@
     "play": 495243,
     "duration": 714.0,
     "url": "https://www.youtube.com/watch?v=zzIwge_vV1o",
-    "category": "tech_perf"
+    "category": "tech_perf",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -427,7 +459,8 @@
     "play": 2153364,
     "duration": 1493.0,
     "url": "https://www.youtube.com/watch?v=4WutklK2SS4",
-    "category": "official_gameplay"
+    "category": "official_gameplay",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -437,7 +470,8 @@
     "play": 826099,
     "duration": 572.0,
     "url": "https://www.youtube.com/watch?v=m1HCDm85r3I",
-    "category": "official_gameplay"
+    "category": "official_gameplay",
+    "region_lang": "en"
   },
   {
     "platform": "youtube",
@@ -447,6 +481,531 @@
     "play": 590168,
     "duration": 854.0,
     "url": "https://www.youtube.com/watch?v=l6viJCimpS4",
-    "category": "clips_memes"
+    "category": "clips_memes",
+    "region_lang": "en"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1rr1xzgEBq",
+    "aid": 117687808301581,
+    "title": "烧掉百亿的《GTA6》 究竟为什么越玩越不爽？【X博士奇谈】",
+    "author": "游戏X博士",
+    "mid": 356798697,
+    "play": 532883,
+    "review_count": 4901,
+    "favorites": 4154,
+    "pubdate": 1795774107,
+    "duration": "12:59",
+    "url": "https://www.bilibili.com/video/BV1rr1xzgEBq",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:totalrank",
+      "GTA6 评价 风评:totalrank",
+      "GTA6 争议 差评 M站:totalrank"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1aW4y6UEzY",
+    "aid": 117177780798747,
+    "title": "如果你还在犹豫要不要为了gta6而买ps5，你不妨先来看看30帧的游戏到底是什么样的？",
+    "author": "锦湖以北",
+    "mid": 436655180,
+    "play": 598199,
+    "review_count": 4376,
+    "favorites": 683,
+    "pubdate": 1787991356,
+    "duration": "4:16",
+    "url": "https://www.bilibili.com/video/BV1aW4y6UEzY",
+    "category_hint": "tech_perf",
+    "matched_queries": [
+      "GTA6 30帧 性能 画质:click"
+    ],
+    "category": "tech_perf",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV11iyHzPE5Q",
+    "aid": 117664135645157,
+    "title": "GTA6口碑崩了？7万人打出5.6分，R星真的慌了",
+    "author": "信息之外",
+    "mid": 3691004058142808,
+    "play": 249462,
+    "review_count": 4293,
+    "favorites": 2171,
+    "pubdate": 1795412469,
+    "duration": "20:54",
+    "url": "https://www.bilibili.com/video/BV11iyHzPE5Q",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA6 评价 风评:click"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1rXy5zuEmC",
+    "aid": 117660226492053,
+    "title": "GTA6简评！瓶子开播聊自己玩GTA6感受“打完第三章了 我的评价是太无聊了！玩法很R星叙事很狗史！能拿99分是不是给媒体了！”",
+    "author": "五十斤土块",
+    "mid": 407359193,
+    "play": 428369,
+    "review_count": 3961,
+    "favorites": 1249,
+    "pubdate": 1795353149,
+    "duration": "8:45",
+    "url": "https://www.bilibili.com/video/BV1rXy5zuEmC",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA6 评价 风评:click"
+    ],
+    "category": "review",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1Y3sq6oEhh",
+    "aid": 117647610022249,
+    "title": "玩了25小时，我发现《GTA6》才是真正的DEI游戏",
+    "author": "第九频道OLDNinE",
+    "mid": 3546874598394222,
+    "play": 165475,
+    "review_count": 2982,
+    "favorites": 825,
+    "pubdate": 1795165115,
+    "duration": "12:41",
+    "url": "https://www.bilibili.com/video/BV1Y3sq6oEhh",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:click"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1ETyJzLEPv",
+    "aid": 117663682532641,
+    "title": "GTA6销售破纪录，为何欧美游戏行业却上演史上最大裁员潮？【侦查冰】",
+    "author": "芒果冰OL",
+    "mid": 617285,
+    "play": 279270,
+    "review_count": 2889,
+    "favorites": 2497,
+    "pubdate": 1795405919,
+    "duration": "25:8",
+    "url": "https://www.bilibili.com/video/BV1ETyJzLEPv",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:totalrank"
+    ],
+    "category": "review",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1fHs46uEtm",
+    "aid": 117641184282643,
+    "title": "【TGN】+♾️分，《GTA 6》评测：最完美的宗教游戏",
+    "author": "童孑军小王",
+    "mid": 649581415,
+    "play": 201873,
+    "review_count": 2841,
+    "favorites": 750,
+    "pubdate": 1795062062,
+    "duration": "3:49",
+    "url": "https://www.bilibili.com/video/BV1fHs46uEtm",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:click"
+    ],
+    "category": "clips_memes",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1r6yhzHEAm",
+    "aid": 117653951744879,
+    "title": "GTA6！外网评分彻底崩盘！9.9变成3.3分！为何外网骂女权剧情！GTA系列的灵魂去了哪里！男主保姆人设！",
+    "author": "怪蜀黍的生活与游戏",
+    "mid": 411988500,
+    "play": 501228,
+    "review_count": 2608,
+    "favorites": 986,
+    "pubdate": 1795256971,
+    "duration": "5:12",
+    "url": "https://www.bilibili.com/video/BV1r6yhzHEAm",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA6 评价 风评:click"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1NtybzXEvJ",
+    "aid": 117651032573880,
+    "title": "环中国差评《GTA6》M站玩家评分开分3.7现仅4.9分 2000家差评 大量玩家给出 0分，1分评价",
+    "author": "大宝Game",
+    "mid": 301457704,
+    "play": 171678,
+    "review_count": 2126,
+    "favorites": 209,
+    "pubdate": 1795212508,
+    "duration": "1:1",
+    "url": "https://www.bilibili.com/video/BV1NtybzXEvJ",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA6 评价 风评:click",
+      "GTA6 争议 差评 M站:click"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1QVs26jEVj",
+    "aid": 117635312255521,
+    "title": "小宇4K【GTA6 侠盗猎车手6】PS5Pro 最高画质 完美结局 全流程 全支线 通关解说",
+    "author": "小宇热游解说",
+    "mid": 7261647,
+    "play": 1386414,
+    "review_count": 1983,
+    "favorites": 7344,
+    "pubdate": 1794972467,
+    "duration": "4736:1",
+    "url": "https://www.bilibili.com/video/BV1QVs26jEVj",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:totalrank",
+      "GTA6 实机 细节:totalrank"
+    ],
+    "category": "official_gameplay",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV11dsS6LEu6",
+    "aid": 117637174661442,
+    "title": "【4K60帧】《GTA6》全任务｜无删减沉浸电影式｜最高画质中文剧情流程攻略｜Grand Theft Auto VI｜侠盗猎车手6",
+    "author": "小香草行不行",
+    "mid": 327092186,
+    "play": 663076,
+    "review_count": 1874,
+    "favorites": 8513,
+    "pubdate": 1795001066,
+    "duration": "990:10",
+    "url": "https://www.bilibili.com/video/BV11dsS6LEu6",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:totalrank"
+    ],
+    "category": "official_gameplay",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1aiy8zKEha",
+    "aid": 117652710295964,
+    "title": "口碑急剧下滑？老外挑眉哥看中国帖子全在骂GTA6：这男主就是女权的理想男人",
+    "author": "可云yy",
+    "mid": 3706994607261834,
+    "play": 430556,
+    "review_count": 1799,
+    "favorites": 645,
+    "pubdate": 1795238059,
+    "duration": "1:5",
+    "url": "https://www.bilibili.com/video/BV1aiy8zKEha",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA6 评价 风评:click"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1pist6UE6W",
+    "aid": 117640362198326,
+    "title": "史上最被过誉的游戏GTA6",
+    "author": "奈奈叩",
+    "mid": 362902701,
+    "play": 185205,
+    "review_count": 1765,
+    "favorites": 824,
+    "pubdate": 1795050145,
+    "duration": "13:47",
+    "url": "https://www.bilibili.com/video/BV1pist6UE6W",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA6 评测:click"
+    ],
+    "category": "controversy",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV18Wst6oEQR",
+    "aid": 117640227983838,
+    "title": "外网对GTA6的真实评价",
+    "author": "永遠赤紅の幼月",
+    "mid": 28545081,
+    "play": 448437,
+    "review_count": 1729,
+    "favorites": 435,
+    "pubdate": 1795048387,
+    "duration": "0:49",
+    "url": "https://www.bilibili.com/video/BV18Wst6oEQR",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA6 评价 风评:click"
+    ],
+    "category": "review",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "bilibili",
+    "video_id": "BV1PitA6WEyX",
+    "aid": 117172546378418,
+    "title": "完全解析！GTA6有哪些隐藏细节？GTA6实机预告逐帧解析",
+    "author": "上海滩许Van强",
+    "mid": 23604445,
+    "play": 816530,
+    "review_count": 1509,
+    "favorites": 1074,
+    "pubdate": 1787911714,
+    "duration": "11:37",
+    "url": "https://www.bilibili.com/video/BV1PitA6WEyX",
+    "category_hint": "official_gameplay",
+    "matched_queries": [
+      "GTA6 实机 细节:click"
+    ],
+    "category": "official_gameplay",
+    "region_lang": "zh"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "2pKaKXIyDW0",
+    "title": "GTA 6 just exposed every game critic..",
+    "author": "Asmongold TV  ",
+    "play": 2350829,
+    "duration": 3493.0,
+    "url": "https://www.youtube.com/watch?v=2pKaKXIyDW0",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA 6 Metacritic user score controversy"
+    ],
+    "category": "controversy",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "GN-fCSbiv6U",
+    "title": "GTA 6 - 40+ HUGE Hidden Mechanics I Wish I Knew Sooner",
+    "author": "IceManIsaac",
+    "play": 1960034,
+    "duration": 2051.0,
+    "url": "https://www.youtube.com/watch?v=GN-fCSbiv6U",
+    "category_hint": "official_gameplay",
+    "matched_queries": [
+      "GTA 6 gameplay details open world"
+    ],
+    "category": "official_gameplay",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "H3DQNv21hmk",
+    "title": "GTA 6 Has Exposed a BIG Problem With AAA Games",
+    "author": "gameranx",
+    "play": 1953481,
+    "duration": 1017.0,
+    "url": "https://www.youtube.com/watch?v=H3DQNv21hmk",
+    "category_hint": "controversy",
+    "matched_queries": [
+      "GTA 6 Metacritic user score controversy"
+    ],
+    "category": "controversy",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "sArsdXSE2VM",
+    "title": "GTA 6 Review",
+    "author": "GamingBolt",
+    "play": 1054080,
+    "duration": 905.0,
+    "url": "https://www.youtube.com/watch?v=sArsdXSE2VM",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA 6 review 2026"
+    ],
+    "category": "review",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "hD7hmrZOh6w",
+    "title": "My HONEST Thoughts on GTA VI So Far...",
+    "author": "BeatEmUps",
+    "play": 742087,
+    "duration": 935.0,
+    "url": "https://www.youtube.com/watch?v=hD7hmrZOh6w",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA 6 honest opinion worth it"
+    ],
+    "category": "review",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "iTkydkvVDOU",
+    "title": "REVIEW: Grand Theft Auto VI Is A Masterpiece",
+    "author": "Jason Schreier",
+    "play": 562597,
+    "duration": 1668.0,
+    "url": "https://www.youtube.com/watch?v=iTkydkvVDOU",
+    "category_hint": "review",
+    "matched_queries": [
+      "GTA 6 review 2026"
+    ],
+    "category": "review",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "zf2aKusfbtE",
+    "title": "Peanut's HONEST Review of GTA VI After 100% Completion",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=zf2aKusfbtE",
+    "category": "review",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "WLq6sojcQ0c",
+    "title": "Steam Is Finally Dropping The Hammer On GTA6",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=WLq6sojcQ0c",
+    "category": "controversy",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "SjOEhn3M4cE",
+    "title": "GTA 6 is OVERHYPED TRASH (Do NOT Buy)",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=SjOEhn3M4cE",
+    "category": "controversy",
+    "region_lang": "en"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "iJBRYwSiYGE",
+    "title": "ESTE JUEGO ES INCREIBLE (GTA 6 Historia)",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=iJBRYwSiYGE",
+    "category": "intl_review",
+    "region_lang": "es"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "F52Jzdiy7HA",
+    "title": "Lo que dicen de verdad las reseñas de GTA 6",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=F52Jzdiy7HA",
+    "category": "intl_review",
+    "region_lang": "es"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "Iv5554I-7eg",
+    "title": "HISTORIA DEL ENTRETENIMIENTO - Grand Theft Auto 6",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=Iv5554I-7eg",
+    "category": "intl_review",
+    "region_lang": "es"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "2f7qEDc-DEA",
+    "title": "GTA 6 ist einfach zu krass! - Test / Review",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=2f7qEDc-DEA",
+    "category": "intl_review",
+    "region_lang": "de"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "qCbfuNurshU",
+    "title": "메타크리틱 99점인데 해외 유저들이 욕하는 진짜 이유",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=qCbfuNurshU",
+    "category": "intl_review",
+    "region_lang": "ko"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "1MdkGQ9jCJQ",
+    "title": "재미없는 8점, GTA 6 | 심플한 영상 리뷰",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=1MdkGQ9jCJQ",
+    "category": "intl_review",
+    "region_lang": "ko"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "9AaTfqV9iSE",
+    "title": "실시간 미쳐버렸다는 gta6 리뷰 근황",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=9AaTfqV9iSE",
+    "category": "intl_review",
+    "region_lang": "ko"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "hXCrKnBg_Wo",
+    "title": "GTA6の活動家への皮肉が強烈過ぎる",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=hXCrKnBg_Wo",
+    "category": "intl_review",
+    "region_lang": "ja"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "9VmfFaDebZM",
+    "title": "遂にGTA6きたぞおおおおおおおおお 【GTA6】",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=9VmfFaDebZM",
+    "category": "intl_review",
+    "region_lang": "ja"
+  },
+  {
+    "platform": "youtube",
+    "video_id": "chge7GrCNc0",
+    "title": "GTA 6 - O INÍCIO do gameplay do Davy Jones",
+    "author": "",
+    "play": 0,
+    "url": "https://www.youtube.com/watch?v=chge7GrCNc0",
+    "category": "intl_review",
+    "region_lang": "pt"
   }
 ]

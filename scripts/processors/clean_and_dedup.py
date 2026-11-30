@@ -95,6 +95,7 @@ def load_platform_comments(
                     "parent_id": f"{platform}_{item['parent_id']}" if item.get("parent_id") else None,
                     "is_sub_reply": bool(item.get("is_sub_reply", False)),
                     "platform": platform,
+                    "region_lang": v.get("region_lang", "zh" if platform == "bilibili" else "en"),
                     "video_id": vid,
                     "video_category": v["category"],
                     "video_title": v["title"],

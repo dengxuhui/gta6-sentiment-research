@@ -1,406 +1,458 @@
 {
   "overview": {
-    "total_comments": 54491,
-    "bilibili_comments": 29981,
-    "youtube_comments": 24510,
-    "bilibili_unique_authors": 22828,
-    "youtube_unique_authors": 19076,
+    "total_comments": 94320,
+    "bilibili_comments": 46144,
+    "youtube_comments": 48176,
+    "bilibili_unique_authors": 34152,
+    "youtube_unique_authors": 38136,
     "overall_sentiment": {
-      "count": 54491,
-      "total_likes": 1527223,
+      "count": 94320,
+      "total_likes": 2357796,
       "volume_counts": {
-        "positive": 3770,
-        "mixed": 875,
-        "neutral": 43995,
-        "negative": 5851
+        "positive": 6198,
+        "mixed": 1439,
+        "neutral": 76629,
+        "negative": 10054
       },
       "volume_pct": {
-        "positive": 6.92,
-        "mixed": 1.61,
-        "neutral": 80.74,
-        "negative": 10.74
+        "positive": 6.57,
+        "mixed": 1.53,
+        "neutral": 81.24,
+        "negative": 10.66
       },
       "weighted_pct": {
-        "positive": 5.15,
-        "mixed": 0.78,
-        "neutral": 86.85,
-        "negative": 7.22
+        "positive": 5.46,
+        "mixed": 0.79,
+        "neutral": 86.38,
+        "negative": 7.37
       },
-      "opinionated_pos_rate_vol": 35.92,
-      "opinionated_neg_rate_vol": 55.75,
-      "opinionated_pos_rate_wt": 39.15,
-      "opinionated_neg_rate_wt": 54.89
+      "opinionated_pos_rate_vol": 35.03,
+      "opinionated_neg_rate_vol": 56.83,
+      "opinionated_pos_rate_wt": 40.09,
+      "opinionated_neg_rate_wt": 54.13
     },
     "bilibili_sentiment": {
-      "count": 29981,
-      "total_likes": 539305,
+      "count": 46144,
+      "total_likes": 796823,
       "volume_counts": {
-        "positive": 2612,
-        "mixed": 651,
-        "neutral": 23533,
-        "negative": 3185
+        "positive": 3794,
+        "mixed": 960,
+        "neutral": 36265,
+        "negative": 5125
       },
       "volume_pct": {
-        "positive": 8.71,
-        "mixed": 2.17,
-        "neutral": 78.49,
-        "negative": 10.62
+        "positive": 8.22,
+        "mixed": 2.08,
+        "neutral": 78.59,
+        "negative": 11.11
       },
       "weighted_pct": {
-        "positive": 9.13,
-        "mixed": 1.98,
-        "neutral": 76.9,
-        "negative": 12.0
+        "positive": 8.82,
+        "mixed": 2.0,
+        "neutral": 76.66,
+        "negative": 12.52
       },
-      "opinionated_pos_rate_vol": 40.51,
-      "opinionated_neg_rate_vol": 49.4,
-      "opinionated_pos_rate_wt": 39.52,
-      "opinionated_neg_rate_wt": 51.93
+      "opinionated_pos_rate_vol": 38.4,
+      "opinionated_neg_rate_vol": 51.88,
+      "opinionated_pos_rate_wt": 37.81,
+      "opinionated_neg_rate_wt": 53.64
     },
     "youtube_sentiment": {
-      "count": 24510,
-      "total_likes": 987918,
+      "count": 48176,
+      "total_likes": 1560973,
       "volume_counts": {
-        "positive": 1158,
-        "mixed": 224,
-        "neutral": 20462,
-        "negative": 2666
+        "positive": 2404,
+        "mixed": 479,
+        "neutral": 40364,
+        "negative": 4929
       },
       "volume_pct": {
-        "positive": 4.72,
-        "mixed": 0.91,
-        "neutral": 83.48,
-        "negative": 10.88
+        "positive": 4.99,
+        "mixed": 0.99,
+        "neutral": 83.78,
+        "negative": 10.23
       },
       "weighted_pct": {
-        "positive": 2.91,
-        "mixed": 0.11,
-        "neutral": 92.45,
-        "negative": 4.53
+        "positive": 3.7,
+        "mixed": 0.16,
+        "neutral": 91.46,
+        "negative": 4.68
       },
-      "opinionated_pos_rate_vol": 28.61,
-      "opinionated_neg_rate_vol": 65.86,
-      "opinionated_pos_rate_wt": 38.52,
-      "opinionated_neg_rate_wt": 59.99
+      "opinionated_pos_rate_vol": 30.77,
+      "opinionated_neg_rate_vol": 63.1,
+      "opinionated_pos_rate_wt": 43.35,
+      "opinionated_neg_rate_wt": 54.82
     }
   },
   "by_video_category": {
     "overall": {
-      "review": {
-        "count": 20847,
-        "total_likes": 583466,
-        "volume_counts": {
-          "positive": 1747,
-          "mixed": 372,
-          "neutral": 16573,
-          "negative": 2155
-        },
-        "volume_pct": {
-          "positive": 8.38,
-          "mixed": 1.78,
-          "neutral": 79.5,
-          "negative": 10.34
-        },
-        "weighted_pct": {
-          "positive": 7.25,
-          "mixed": 0.66,
-          "neutral": 87.49,
-          "negative": 4.6
-        },
-        "opinionated_pos_rate_vol": 40.88,
-        "opinionated_neg_rate_vol": 50.42,
-        "opinionated_pos_rate_wt": 57.96,
-        "opinionated_neg_rate_wt": 36.79
-      },
       "controversy": {
-        "count": 18972,
-        "total_likes": 742389,
+        "count": 33473,
+        "total_likes": 1091523,
         "volume_counts": {
-          "positive": 1369,
-          "mixed": 444,
-          "neutral": 14432,
-          "negative": 2727
+          "positive": 2242,
+          "mixed": 709,
+          "neutral": 25702,
+          "negative": 4820
         },
         "volume_pct": {
-          "positive": 7.22,
-          "mixed": 2.34,
-          "neutral": 76.07,
-          "negative": 14.37
+          "positive": 6.7,
+          "mixed": 2.12,
+          "neutral": 76.78,
+          "negative": 14.4
         },
         "weighted_pct": {
-          "positive": 3.03,
-          "mixed": 1.05,
-          "neutral": 85.69,
-          "negative": 10.22
+          "positive": 4.19,
+          "mixed": 0.97,
+          "neutral": 84.28,
+          "negative": 10.57
         },
-        "opinionated_pos_rate_vol": 30.15,
-        "opinionated_neg_rate_vol": 60.07,
-        "opinionated_pos_rate_wt": 21.19,
-        "opinionated_neg_rate_wt": 71.43
+        "opinionated_pos_rate_vol": 28.85,
+        "opinionated_neg_rate_vol": 62.03,
+        "opinionated_pos_rate_wt": 26.63,
+        "opinionated_neg_rate_wt": 67.23
+      },
+      "review": {
+        "count": 28696,
+        "total_likes": 749599,
+        "volume_counts": {
+          "positive": 2314,
+          "mixed": 520,
+          "neutral": 22782,
+          "negative": 3080
+        },
+        "volume_pct": {
+          "positive": 8.06,
+          "mixed": 1.81,
+          "neutral": 79.39,
+          "negative": 10.73
+        },
+        "weighted_pct": {
+          "positive": 6.79,
+          "mixed": 0.8,
+          "neutral": 87.62,
+          "negative": 4.78
+        },
+        "opinionated_pos_rate_vol": 39.13,
+        "opinionated_neg_rate_vol": 52.08,
+        "opinionated_pos_rate_wt": 54.87,
+        "opinionated_neg_rate_wt": 38.63
       },
       "tech_perf": {
-        "count": 8838,
-        "total_likes": 109015,
+        "count": 10643,
+        "total_likes": 120139,
         "volume_counts": {
-          "positive": 364,
-          "mixed": 37,
-          "neutral": 7698,
-          "negative": 739
+          "positive": 448,
+          "mixed": 67,
+          "neutral": 9019,
+          "negative": 1109
         },
         "volume_pct": {
-          "positive": 4.12,
-          "mixed": 0.42,
-          "neutral": 87.1,
-          "negative": 8.36
+          "positive": 4.21,
+          "mixed": 0.63,
+          "neutral": 84.74,
+          "negative": 10.42
         },
         "weighted_pct": {
-          "positive": 5.75,
-          "mixed": 0.26,
-          "neutral": 88.83,
-          "negative": 5.16
+          "positive": 5.7,
+          "mixed": 0.32,
+          "neutral": 87.44,
+          "negative": 6.53
         },
-        "opinionated_pos_rate_vol": 31.93,
-        "opinionated_neg_rate_vol": 64.82,
-        "opinionated_pos_rate_wt": 51.45,
-        "opinionated_neg_rate_wt": 46.21
+        "opinionated_pos_rate_vol": 27.59,
+        "opinionated_neg_rate_vol": 68.29,
+        "opinionated_pos_rate_wt": 45.41,
+        "opinionated_neg_rate_wt": 52.01
+      },
+      "intl_review": {
+        "count": 10112,
+        "total_likes": 265798,
+        "volume_counts": {
+          "positive": 595,
+          "mixed": 94,
+          "neutral": 8844,
+          "negative": 579
+        },
+        "volume_pct": {
+          "positive": 5.88,
+          "mixed": 0.93,
+          "neutral": 87.46,
+          "negative": 5.73
+        },
+        "weighted_pct": {
+          "positive": 5.72,
+          "mixed": 0.37,
+          "neutral": 90.39,
+          "negative": 3.52
+        },
+        "opinionated_pos_rate_vol": 46.92,
+        "opinionated_neg_rate_vol": 45.66,
+        "opinionated_pos_rate_wt": 59.55,
+        "opinionated_neg_rate_wt": 36.65
       },
       "official_gameplay": {
-        "count": 3895,
-        "total_likes": 62097,
+        "count": 8535,
+        "total_likes": 81943,
         "volume_counts": {
-          "positive": 191,
-          "mixed": 15,
-          "neutral": 3528,
-          "negative": 161
+          "positive": 415,
+          "mixed": 28,
+          "neutral": 7771,
+          "negative": 321
         },
         "volume_pct": {
-          "positive": 4.9,
-          "mixed": 0.39,
-          "neutral": 90.58,
-          "negative": 4.13
+          "positive": 4.86,
+          "mixed": 0.33,
+          "neutral": 91.05,
+          "negative": 3.76
         },
         "weighted_pct": {
-          "positive": 9.15,
-          "mixed": 0.08,
-          "neutral": 87.75,
-          "negative": 3.02
+          "positive": 8.05,
+          "mixed": 0.16,
+          "neutral": 87.36,
+          "negative": 4.43
         },
-        "opinionated_pos_rate_vol": 52.04,
-        "opinionated_neg_rate_vol": 43.87,
-        "opinionated_pos_rate_wt": 74.68,
-        "opinionated_neg_rate_wt": 24.64
+        "opinionated_pos_rate_vol": 54.32,
+        "opinionated_neg_rate_vol": 42.02,
+        "opinionated_pos_rate_wt": 63.74,
+        "opinionated_neg_rate_wt": 35.03
       },
       "clips_memes": {
-        "count": 1939,
-        "total_likes": 30256,
+        "count": 2861,
+        "total_likes": 48794,
         "volume_counts": {
-          "positive": 99,
-          "mixed": 7,
-          "neutral": 1764,
-          "negative": 69
+          "positive": 184,
+          "mixed": 21,
+          "neutral": 2511,
+          "negative": 145
         },
         "volume_pct": {
-          "positive": 5.11,
-          "mixed": 0.36,
-          "neutral": 90.97,
-          "negative": 3.56
+          "positive": 6.43,
+          "mixed": 0.73,
+          "neutral": 87.77,
+          "negative": 5.07
         },
         "weighted_pct": {
-          "positive": 5.26,
-          "mixed": 0.08,
-          "neutral": 93.3,
-          "negative": 1.36
+          "positive": 6.64,
+          "mixed": 1.23,
+          "neutral": 87.36,
+          "negative": 4.77
         },
-        "opinionated_pos_rate_vol": 56.57,
-        "opinionated_neg_rate_vol": 39.43,
-        "opinionated_pos_rate_wt": 78.54,
-        "opinionated_neg_rate_wt": 20.31
+        "opinionated_pos_rate_vol": 52.57,
+        "opinionated_neg_rate_vol": 41.43,
+        "opinionated_pos_rate_wt": 52.53,
+        "opinionated_neg_rate_wt": 37.77
       }
     },
     "bilibili": {
-      "review": {
-        "count": 12432,
-        "total_likes": 218395,
-        "volume_counts": {
-          "positive": 1297,
-          "mixed": 297,
-          "neutral": 9585,
-          "negative": 1253
-        },
-        "volume_pct": {
-          "positive": 10.43,
-          "mixed": 2.39,
-          "neutral": 77.1,
-          "negative": 10.08
-        },
-        "weighted_pct": {
-          "positive": 12.01,
-          "mixed": 1.61,
-          "neutral": 76.84,
-          "negative": 9.54
-        },
-        "opinionated_pos_rate_vol": 45.56,
-        "opinionated_neg_rate_vol": 44.01,
-        "opinionated_pos_rate_wt": 51.84,
-        "opinionated_neg_rate_wt": 41.19
-      },
       "controversy": {
-        "count": 10785,
-        "total_likes": 213780,
+        "count": 18169,
+        "total_likes": 362084,
         "volume_counts": {
-          "positive": 974,
-          "mixed": 332,
-          "neutral": 7894,
-          "negative": 1585
+          "positive": 1540,
+          "mixed": 502,
+          "neutral": 13506,
+          "negative": 2621
         },
         "volume_pct": {
-          "positive": 9.03,
-          "mixed": 3.08,
-          "neutral": 73.19,
-          "negative": 14.7
+          "positive": 8.48,
+          "mixed": 2.76,
+          "neutral": 74.34,
+          "negative": 14.43
         },
         "weighted_pct": {
-          "positive": 7.07,
-          "mixed": 3.26,
-          "neutral": 70.8,
-          "negative": 18.87
+          "positive": 7.11,
+          "mixed": 2.61,
+          "neutral": 73.04,
+          "negative": 17.24
         },
-        "opinionated_pos_rate_vol": 33.69,
-        "opinionated_neg_rate_vol": 54.83,
-        "opinionated_pos_rate_wt": 24.22,
-        "opinionated_neg_rate_wt": 64.62
+        "opinionated_pos_rate_vol": 33.03,
+        "opinionated_neg_rate_vol": 56.21,
+        "opinionated_pos_rate_wt": 26.37,
+        "opinionated_neg_rate_wt": 63.95
       },
-      "tech_perf": {
-        "count": 3562,
-        "total_likes": 45596,
+      "review": {
+        "count": 14998,
+        "total_likes": 283155,
         "volume_counts": {
-          "positive": 156,
-          "mixed": 12,
-          "neutral": 3157,
-          "negative": 237
+          "positive": 1570,
+          "mixed": 380,
+          "neutral": 11453,
+          "negative": 1595
         },
         "volume_pct": {
-          "positive": 4.38,
-          "mixed": 0.34,
-          "neutral": 88.63,
-          "negative": 6.65
+          "positive": 10.47,
+          "mixed": 2.53,
+          "neutral": 76.36,
+          "negative": 10.63
         },
         "weighted_pct": {
-          "positive": 7.12,
-          "mixed": 0.33,
-          "neutral": 87.27,
-          "negative": 5.29
+          "positive": 11.86,
+          "mixed": 1.97,
+          "neutral": 76.22,
+          "negative": 9.95
         },
-        "opinionated_pos_rate_vol": 38.52,
-        "opinionated_neg_rate_vol": 58.52,
-        "opinionated_pos_rate_wt": 55.89,
-        "opinionated_neg_rate_wt": 41.54
+        "opinionated_pos_rate_vol": 44.29,
+        "opinionated_neg_rate_vol": 44.99,
+        "opinionated_pos_rate_wt": 49.88,
+        "opinionated_neg_rate_wt": 41.82
       },
       "official_gameplay": {
-        "count": 2036,
-        "total_likes": 40574,
+        "count": 5522,
+        "total_likes": 55366,
         "volume_counts": {
-          "positive": 133,
-          "mixed": 7,
-          "neutral": 1810,
-          "negative": 86
+          "positive": 307,
+          "mixed": 19,
+          "neutral": 4994,
+          "negative": 202
         },
         "volume_pct": {
-          "positive": 6.53,
+          "positive": 5.56,
           "mixed": 0.34,
-          "neutral": 88.9,
-          "negative": 4.22
+          "neutral": 90.44,
+          "negative": 3.66
         },
         "weighted_pct": {
-          "positive": 7.82,
-          "mixed": 0.09,
-          "neutral": 89.25,
-          "negative": 2.84
+          "positive": 7.4,
+          "mixed": 0.2,
+          "neutral": 87.24,
+          "negative": 5.15
         },
-        "opinionated_pos_rate_vol": 58.85,
-        "opinionated_neg_rate_vol": 38.05,
-        "opinionated_pos_rate_wt": 72.75,
-        "opinionated_neg_rate_wt": 26.45
+        "opinionated_pos_rate_vol": 58.14,
+        "opinionated_neg_rate_vol": 38.26,
+        "opinionated_pos_rate_wt": 58.03,
+        "opinionated_neg_rate_wt": 40.4
+      },
+      "tech_perf": {
+        "count": 5367,
+        "total_likes": 56720,
+        "volume_counts": {
+          "positive": 240,
+          "mixed": 42,
+          "neutral": 4478,
+          "negative": 607
+        },
+        "volume_pct": {
+          "positive": 4.47,
+          "mixed": 0.78,
+          "neutral": 83.44,
+          "negative": 11.31
+        },
+        "weighted_pct": {
+          "positive": 6.73,
+          "mixed": 0.44,
+          "neutral": 84.67,
+          "negative": 8.15
+        },
+        "opinionated_pos_rate_vol": 27.0,
+        "opinionated_neg_rate_vol": 68.28,
+        "opinionated_pos_rate_wt": 43.94,
+        "opinionated_neg_rate_wt": 53.16
       },
       "clips_memes": {
-        "count": 1166,
-        "total_likes": 20960,
+        "count": 2088,
+        "total_likes": 39498,
         "volume_counts": {
-          "positive": 52,
-          "mixed": 3,
-          "neutral": 1087,
-          "negative": 24
+          "positive": 137,
+          "mixed": 17,
+          "neutral": 1834,
+          "negative": 100
         },
         "volume_pct": {
-          "positive": 4.46,
-          "mixed": 0.26,
-          "neutral": 93.22,
-          "negative": 2.06
+          "positive": 6.56,
+          "mixed": 0.81,
+          "neutral": 87.84,
+          "negative": 4.79
         },
         "weighted_pct": {
-          "positive": 7.02,
-          "mixed": 0.04,
-          "neutral": 92.55,
-          "negative": 0.4
+          "positive": 7.91,
+          "mixed": 1.48,
+          "neutral": 85.52,
+          "negative": 5.09
         },
-        "opinionated_pos_rate_vol": 65.82,
-        "opinionated_neg_rate_vol": 30.38,
-        "opinionated_pos_rate_wt": 94.18,
-        "opinionated_neg_rate_wt": 5.34
+        "opinionated_pos_rate_vol": 53.94,
+        "opinionated_neg_rate_vol": 39.37,
+        "opinionated_pos_rate_wt": 54.63,
+        "opinionated_neg_rate_wt": 35.14
       }
     },
     "youtube": {
-      "review": {
-        "count": 8415,
-        "total_likes": 365071,
-        "volume_counts": {
-          "positive": 450,
-          "mixed": 75,
-          "neutral": 6988,
-          "negative": 902
-        },
-        "volume_pct": {
-          "positive": 5.35,
-          "mixed": 0.89,
-          "neutral": 83.04,
-          "negative": 10.72
-        },
-        "weighted_pct": {
-          "positive": 4.31,
-          "mixed": 0.07,
-          "neutral": 94.07,
-          "negative": 1.55
-        },
-        "opinionated_pos_rate_vol": 31.53,
-        "opinionated_neg_rate_vol": 63.21,
-        "opinionated_pos_rate_wt": 72.74,
-        "opinionated_neg_rate_wt": 26.17
-      },
       "controversy": {
-        "count": 8187,
-        "total_likes": 528609,
+        "count": 15304,
+        "total_likes": 729439,
         "volume_counts": {
-          "positive": 395,
-          "mixed": 112,
-          "neutral": 6538,
-          "negative": 1142
+          "positive": 702,
+          "mixed": 207,
+          "neutral": 12196,
+          "negative": 2199
         },
         "volume_pct": {
-          "positive": 4.82,
-          "mixed": 1.37,
-          "neutral": 79.86,
-          "negative": 13.95
+          "positive": 4.59,
+          "mixed": 1.35,
+          "neutral": 79.69,
+          "negative": 14.37
         },
         "weighted_pct": {
-          "positive": 1.34,
+          "positive": 2.69,
           "mixed": 0.13,
-          "neutral": 91.92,
-          "negative": 6.6
+          "neutral": 90.02,
+          "negative": 7.16
         },
-        "opinionated_pos_rate_vol": 23.95,
-        "opinionated_neg_rate_vol": 69.25,
-        "opinionated_pos_rate_wt": 16.62,
-        "opinionated_neg_rate_wt": 81.73
+        "opinionated_pos_rate_vol": 22.59,
+        "opinionated_neg_rate_vol": 70.75,
+        "opinionated_pos_rate_wt": 26.99,
+        "opinionated_neg_rate_wt": 71.75
+      },
+      "review": {
+        "count": 13698,
+        "total_likes": 466444,
+        "volume_counts": {
+          "positive": 744,
+          "mixed": 140,
+          "neutral": 11329,
+          "negative": 1485
+        },
+        "volume_pct": {
+          "positive": 5.43,
+          "mixed": 1.02,
+          "neutral": 82.71,
+          "negative": 10.84
+        },
+        "weighted_pct": {
+          "positive": 3.65,
+          "mixed": 0.08,
+          "neutral": 94.7,
+          "negative": 1.58
+        },
+        "opinionated_pos_rate_vol": 31.41,
+        "opinionated_neg_rate_vol": 62.68,
+        "opinionated_pos_rate_wt": 68.77,
+        "opinionated_neg_rate_wt": 29.73
+      },
+      "intl_review": {
+        "count": 10112,
+        "total_likes": 265798,
+        "volume_counts": {
+          "positive": 595,
+          "mixed": 94,
+          "neutral": 8844,
+          "negative": 579
+        },
+        "volume_pct": {
+          "positive": 5.88,
+          "mixed": 0.93,
+          "neutral": 87.46,
+          "negative": 5.73
+        },
+        "weighted_pct": {
+          "positive": 5.72,
+          "mixed": 0.37,
+          "neutral": 90.39,
+          "negative": 3.52
+        },
+        "opinionated_pos_rate_vol": 46.92,
+        "opinionated_neg_rate_vol": 45.66,
+        "opinionated_pos_rate_wt": 59.55,
+        "opinionated_neg_rate_wt": 36.65
       },
       "tech_perf": {
         "count": 5276,
@@ -429,30 +481,30 @@
         "opinionated_neg_rate_wt": 50.43
       },
       "official_gameplay": {
-        "count": 1859,
-        "total_likes": 21523,
+        "count": 3013,
+        "total_likes": 26577,
         "volume_counts": {
-          "positive": 58,
-          "mixed": 8,
-          "neutral": 1718,
-          "negative": 75
+          "positive": 108,
+          "mixed": 9,
+          "neutral": 2777,
+          "negative": 119
         },
         "volume_pct": {
-          "positive": 3.12,
-          "mixed": 0.43,
-          "neutral": 92.42,
-          "negative": 4.03
+          "positive": 3.58,
+          "mixed": 0.3,
+          "neutral": 92.17,
+          "negative": 3.95
         },
         "weighted_pct": {
-          "positive": 11.57,
-          "mixed": 0.08,
-          "neutral": 85.01,
-          "negative": 3.34
+          "positive": 9.4,
+          "mixed": 0.06,
+          "neutral": 87.61,
+          "negative": 2.93
         },
-        "opinionated_pos_rate_vol": 41.13,
-        "opinionated_neg_rate_vol": 53.19,
-        "opinionated_pos_rate_wt": 77.2,
-        "opinionated_neg_rate_wt": 22.28
+        "opinionated_pos_rate_vol": 45.76,
+        "opinionated_neg_rate_vol": 50.42,
+        "opinionated_pos_rate_wt": 75.83,
+        "opinionated_neg_rate_wt": 23.65
       },
       "clips_memes": {
         "count": 773,
@@ -485,1656 +537,1656 @@
   "by_topic": {
     "overall": {
       "open_world_craft": {
-        "count": 4935,
-        "total_likes": 83175,
+        "count": 7535,
+        "total_likes": 130354,
         "volume_counts": {
-          "positive": 896,
-          "mixed": 319,
-          "neutral": 3001,
-          "negative": 719
+          "positive": 1298,
+          "mixed": 491,
+          "neutral": 4591,
+          "negative": 1155
         },
         "volume_pct": {
-          "positive": 18.16,
-          "mixed": 6.46,
-          "neutral": 60.81,
-          "negative": 14.57
+          "positive": 17.23,
+          "mixed": 6.52,
+          "neutral": 60.93,
+          "negative": 15.33
         },
         "weighted_pct": {
-          "positive": 17.62,
-          "mixed": 5.28,
-          "neutral": 65.17,
-          "negative": 11.93
+          "positive": 20.66,
+          "mixed": 4.8,
+          "neutral": 63.91,
+          "negative": 10.63
         },
-        "opinionated_pos_rate_vol": 46.33,
-        "opinionated_neg_rate_vol": 37.18,
-        "opinionated_pos_rate_wt": 50.57,
-        "opinionated_neg_rate_wt": 34.26,
-        "mention_rate_pct": 9.06,
-        "avg_replies": 2.03
-      },
-      "tech_perf_30fps": {
-        "count": 5654,
-        "total_likes": 65850,
-        "volume_counts": {
-          "positive": 367,
-          "mixed": 124,
-          "neutral": 4350,
-          "negative": 813
-        },
-        "volume_pct": {
-          "positive": 6.49,
-          "mixed": 2.19,
-          "neutral": 76.94,
-          "negative": 14.38
-        },
-        "weighted_pct": {
-          "positive": 7.15,
-          "mixed": 3.65,
-          "neutral": 78.05,
-          "negative": 11.15
-        },
-        "opinionated_pos_rate_vol": 28.14,
-        "opinionated_neg_rate_vol": 62.35,
-        "opinionated_pos_rate_wt": 32.59,
-        "opinionated_neg_rate_wt": 50.79,
-        "mention_rate_pct": 10.38,
+        "opinionated_pos_rate_vol": 44.09,
+        "opinionated_neg_rate_vol": 39.23,
+        "opinionated_pos_rate_wt": 57.24,
+        "opinionated_neg_rate_wt": 29.47,
+        "mention_rate_pct": 7.99,
         "avg_replies": 1.91
       },
-      "story_characters_dei": {
-        "count": 9603,
-        "total_likes": 236602,
+      "tech_perf_30fps": {
+        "count": 8597,
+        "total_likes": 104102,
         "volume_counts": {
-          "positive": 955,
-          "mixed": 491,
-          "neutral": 5990,
-          "negative": 2167
+          "positive": 542,
+          "mixed": 226,
+          "neutral": 6274,
+          "negative": 1555
         },
         "volume_pct": {
-          "positive": 9.94,
-          "mixed": 5.11,
-          "neutral": 62.38,
-          "negative": 22.57
+          "positive": 6.3,
+          "mixed": 2.63,
+          "neutral": 72.98,
+          "negative": 18.09
         },
         "weighted_pct": {
-          "positive": 7.63,
-          "mixed": 2.72,
-          "neutral": 73.75,
-          "negative": 15.9
+          "positive": 12.56,
+          "mixed": 3.23,
+          "neutral": 72.16,
+          "negative": 12.05
         },
-        "opinionated_pos_rate_vol": 26.43,
-        "opinionated_neg_rate_vol": 59.98,
-        "opinionated_pos_rate_wt": 29.08,
-        "opinionated_neg_rate_wt": 60.56,
-        "mention_rate_pct": 17.62,
-        "avg_replies": 2.01
+        "opinionated_pos_rate_vol": 23.33,
+        "opinionated_neg_rate_vol": 66.94,
+        "opinionated_pos_rate_wt": 45.12,
+        "opinionated_neg_rate_wt": 43.28,
+        "mention_rate_pct": 9.11,
+        "avg_replies": 1.7
+      },
+      "story_characters_dei": {
+        "count": 14672,
+        "total_likes": 336128,
+        "volume_counts": {
+          "positive": 1426,
+          "mixed": 740,
+          "neutral": 9096,
+          "negative": 3410
+        },
+        "volume_pct": {
+          "positive": 9.72,
+          "mixed": 5.04,
+          "neutral": 62.0,
+          "negative": 23.24
+        },
+        "weighted_pct": {
+          "positive": 7.87,
+          "mixed": 2.94,
+          "neutral": 72.71,
+          "negative": 16.48
+        },
+        "opinionated_pos_rate_vol": 25.57,
+        "opinionated_neg_rate_vol": 61.15,
+        "opinionated_pos_rate_wt": 28.85,
+        "opinionated_neg_rate_wt": 60.39,
+        "mention_rate_pct": 15.56,
+        "avg_replies": 1.92
       },
       "gameplay_pacing": {
-        "count": 6758,
-        "total_likes": 120970,
+        "count": 11063,
+        "total_likes": 205989,
         "volume_counts": {
-          "positive": 854,
-          "mixed": 381,
-          "neutral": 4245,
-          "negative": 1278
+          "positive": 1319,
+          "mixed": 614,
+          "neutral": 7028,
+          "negative": 2102
         },
         "volume_pct": {
-          "positive": 12.64,
-          "mixed": 5.64,
-          "neutral": 62.81,
-          "negative": 18.91
+          "positive": 11.92,
+          "mixed": 5.55,
+          "neutral": 63.53,
+          "negative": 19.0
         },
         "weighted_pct": {
-          "positive": 10.09,
-          "mixed": 3.54,
-          "neutral": 72.39,
-          "negative": 13.97
+          "positive": 11.37,
+          "mixed": 3.35,
+          "neutral": 72.18,
+          "negative": 13.1
         },
-        "opinionated_pos_rate_vol": 33.98,
-        "opinionated_neg_rate_vol": 50.86,
-        "opinionated_pos_rate_wt": 36.55,
-        "opinionated_neg_rate_wt": 50.62,
-        "mention_rate_pct": 12.4,
-        "avg_replies": 2.11
+        "opinionated_pos_rate_vol": 32.69,
+        "opinionated_neg_rate_vol": 52.09,
+        "opinionated_pos_rate_wt": 40.88,
+        "opinionated_neg_rate_wt": 47.08,
+        "mention_rate_pct": 11.73,
+        "avg_replies": 1.95
       },
       "media_vs_player_score": {
-        "count": 4391,
-        "total_likes": 204863,
+        "count": 7286,
+        "total_likes": 309268,
         "volume_counts": {
-          "positive": 378,
-          "mixed": 137,
-          "neutral": 3123,
-          "negative": 753
+          "positive": 568,
+          "mixed": 239,
+          "neutral": 5228,
+          "negative": 1251
         },
         "volume_pct": {
-          "positive": 8.61,
-          "mixed": 3.12,
-          "neutral": 71.12,
-          "negative": 17.15
+          "positive": 7.8,
+          "mixed": 3.28,
+          "neutral": 71.75,
+          "negative": 17.17
         },
         "weighted_pct": {
-          "positive": 4.95,
-          "mixed": 1.88,
-          "neutral": 81.74,
-          "negative": 11.43
+          "positive": 4.24,
+          "mixed": 1.53,
+          "neutral": 82.63,
+          "negative": 11.6
         },
-        "opinionated_pos_rate_vol": 29.81,
-        "opinionated_neg_rate_vol": 59.38,
-        "opinionated_pos_rate_wt": 27.12,
-        "opinionated_neg_rate_wt": 62.61,
-        "mention_rate_pct": 8.06,
-        "avg_replies": 2.79
+        "opinionated_pos_rate_vol": 27.6,
+        "opinionated_neg_rate_vol": 60.79,
+        "opinionated_pos_rate_wt": 24.4,
+        "opinionated_neg_rate_wt": 66.79,
+        "mention_rate_pct": 7.72,
+        "avg_replies": 2.56
       },
       "platform_price_pc": {
-        "count": 3505,
-        "total_likes": 55180,
+        "count": 5426,
+        "total_likes": 75698,
         "volume_counts": {
-          "positive": 269,
-          "mixed": 66,
-          "neutral": 2756,
-          "negative": 414
+          "positive": 403,
+          "mixed": 119,
+          "neutral": 4170,
+          "negative": 734
         },
         "volume_pct": {
-          "positive": 7.67,
-          "mixed": 1.88,
-          "neutral": 78.63,
-          "negative": 11.81
+          "positive": 7.43,
+          "mixed": 2.19,
+          "neutral": 76.85,
+          "negative": 13.53
         },
         "weighted_pct": {
-          "positive": 9.83,
-          "mixed": 0.85,
-          "neutral": 83.09,
-          "negative": 6.23
+          "positive": 8.57,
+          "mixed": 1.55,
+          "neutral": 82.51,
+          "negative": 7.37
         },
-        "opinionated_pos_rate_vol": 35.91,
-        "opinionated_neg_rate_vol": 55.27,
-        "opinionated_pos_rate_wt": 58.13,
-        "opinionated_neg_rate_wt": 36.83,
-        "mention_rate_pct": 6.43,
-        "avg_replies": 1.98
+        "opinionated_pos_rate_vol": 32.09,
+        "opinionated_neg_rate_vol": 58.44,
+        "opinionated_pos_rate_wt": 49.01,
+        "opinionated_neg_rate_wt": 42.13,
+        "mention_rate_pct": 5.75,
+        "avg_replies": 1.8
       },
       "community_meta_war": {
-        "count": 1574,
-        "total_likes": 26807,
+        "count": 2773,
+        "total_likes": 47409,
         "volume_counts": {
-          "positive": 174,
-          "mixed": 62,
-          "neutral": 1067,
-          "negative": 271
+          "positive": 261,
+          "mixed": 116,
+          "neutral": 1901,
+          "negative": 495
         },
         "volume_pct": {
-          "positive": 11.05,
-          "mixed": 3.94,
-          "neutral": 67.79,
-          "negative": 17.22
+          "positive": 9.41,
+          "mixed": 4.18,
+          "neutral": 68.55,
+          "negative": 17.85
         },
         "weighted_pct": {
-          "positive": 8.82,
-          "mixed": 4.31,
-          "neutral": 76.65,
-          "negative": 10.23
+          "positive": 6.44,
+          "mixed": 4.34,
+          "neutral": 77.28,
+          "negative": 11.93
         },
-        "opinionated_pos_rate_vol": 34.32,
-        "opinionated_neg_rate_vol": 53.45,
-        "opinionated_pos_rate_wt": 37.75,
-        "opinionated_neg_rate_wt": 43.8,
-        "mention_rate_pct": 2.89,
-        "avg_replies": 3.12
+        "opinionated_pos_rate_vol": 29.93,
+        "opinionated_neg_rate_vol": 56.77,
+        "opinionated_pos_rate_wt": 28.37,
+        "opinionated_neg_rate_wt": 52.54,
+        "mention_rate_pct": 2.94,
+        "avg_replies": 2.71
       }
     },
     "bilibili": {
       "open_world_craft": {
-        "count": 2759,
-        "total_likes": 46578,
+        "count": 4065,
+        "total_likes": 76760,
         "volume_counts": {
-          "positive": 611,
-          "mixed": 232,
-          "neutral": 1496,
-          "negative": 420
+          "positive": 852,
+          "mixed": 334,
+          "neutral": 2248,
+          "negative": 631
         },
         "volume_pct": {
-          "positive": 22.15,
-          "mixed": 8.41,
-          "neutral": 54.22,
-          "negative": 15.22
+          "positive": 20.96,
+          "mixed": 8.22,
+          "neutral": 55.3,
+          "negative": 15.52
         },
         "weighted_pct": {
-          "positive": 23.56,
-          "mixed": 8.54,
-          "neutral": 49.81,
-          "negative": 18.09
+          "positive": 22.91,
+          "mixed": 7.43,
+          "neutral": 54.53,
+          "negative": 15.12
         },
-        "opinionated_pos_rate_vol": 48.38,
-        "opinionated_neg_rate_vol": 33.25,
-        "opinionated_pos_rate_wt": 46.95,
-        "opinionated_neg_rate_wt": 36.04,
-        "mention_rate_pct": 9.2,
-        "avg_replies": 2.87
+        "opinionated_pos_rate_vol": 46.89,
+        "opinionated_neg_rate_vol": 34.73,
+        "opinionated_pos_rate_wt": 50.39,
+        "opinionated_neg_rate_wt": 33.26,
+        "mention_rate_pct": 8.81,
+        "avg_replies": 2.74
       },
       "tech_perf_30fps": {
-        "count": 2342,
-        "total_likes": 31383,
+        "count": 4086,
+        "total_likes": 44021,
         "volume_counts": {
-          "positive": 215,
-          "mixed": 77,
-          "neutral": 1684,
+          "positive": 318,
+          "mixed": 136,
+          "neutral": 2874,
+          "negative": 758
+        },
+        "volume_pct": {
+          "positive": 7.78,
+          "mixed": 3.33,
+          "neutral": 70.34,
+          "negative": 18.55
+        },
+        "weighted_pct": {
+          "positive": 10.84,
+          "mixed": 5.62,
+          "neutral": 69.7,
+          "negative": 13.83
+        },
+        "opinionated_pos_rate_vol": 26.24,
+        "opinionated_neg_rate_vol": 62.54,
+        "opinionated_pos_rate_wt": 35.78,
+        "opinionated_neg_rate_wt": 45.65,
+        "mention_rate_pct": 8.85,
+        "avg_replies": 2.36
+      },
+      "story_characters_dei": {
+        "count": 9553,
+        "total_likes": 191626,
+        "volume_counts": {
+          "positive": 1052,
+          "mixed": 558,
+          "neutral": 5771,
+          "negative": 2172
+        },
+        "volume_pct": {
+          "positive": 11.01,
+          "mixed": 5.84,
+          "neutral": 60.41,
+          "negative": 22.74
+        },
+        "weighted_pct": {
+          "positive": 12.52,
+          "mixed": 4.81,
+          "neutral": 60.0,
+          "negative": 22.67
+        },
+        "opinionated_pos_rate_vol": 27.82,
+        "opinionated_neg_rate_vol": 57.43,
+        "opinionated_pos_rate_wt": 31.3,
+        "opinionated_neg_rate_wt": 56.68,
+        "mention_rate_pct": 20.7,
+        "avg_replies": 2.26
+      },
+      "gameplay_pacing": {
+        "count": 5677,
+        "total_likes": 95174,
+        "volume_counts": {
+          "positive": 849,
+          "mixed": 420,
+          "neutral": 3257,
+          "negative": 1151
+        },
+        "volume_pct": {
+          "positive": 14.96,
+          "mixed": 7.4,
+          "neutral": 57.37,
+          "negative": 20.27
+        },
+        "weighted_pct": {
+          "positive": 15.87,
+          "mixed": 6.56,
+          "neutral": 53.74,
+          "negative": 23.83
+        },
+        "opinionated_pos_rate_vol": 35.08,
+        "opinionated_neg_rate_vol": 47.56,
+        "opinionated_pos_rate_wt": 34.3,
+        "opinionated_neg_rate_wt": 51.51,
+        "mention_rate_pct": 12.3,
+        "avg_replies": 2.68
+      },
+      "media_vs_player_score": {
+        "count": 2266,
+        "total_likes": 77559,
+        "volume_counts": {
+          "positive": 260,
+          "mixed": 101,
+          "neutral": 1539,
           "negative": 366
         },
         "volume_pct": {
-          "positive": 9.18,
-          "mixed": 3.29,
-          "neutral": 71.9,
-          "negative": 15.63
+          "positive": 11.47,
+          "mixed": 4.46,
+          "neutral": 67.92,
+          "negative": 16.15
         },
         "weighted_pct": {
-          "positive": 13.32,
-          "mixed": 6.68,
-          "neutral": 69.57,
-          "negative": 10.43
+          "positive": 11.94,
+          "mixed": 5.39,
+          "neutral": 58.04,
+          "negative": 24.64
         },
-        "opinionated_pos_rate_vol": 32.67,
-        "opinionated_neg_rate_vol": 55.62,
-        "opinionated_pos_rate_wt": 43.76,
-        "opinionated_neg_rate_wt": 34.28,
-        "mention_rate_pct": 7.81,
-        "avg_replies": 2.98
-      },
-      "story_characters_dei": {
-        "count": 6404,
-        "total_likes": 127742,
-        "volume_counts": {
-          "positive": 723,
-          "mixed": 387,
-          "neutral": 3868,
-          "negative": 1426
-        },
-        "volume_pct": {
-          "positive": 11.29,
-          "mixed": 6.04,
-          "neutral": 60.4,
-          "negative": 22.27
-        },
-        "weighted_pct": {
-          "positive": 13.07,
-          "mixed": 4.68,
-          "neutral": 59.54,
-          "negative": 22.71
-        },
-        "opinionated_pos_rate_vol": 28.51,
-        "opinionated_neg_rate_vol": 56.23,
-        "opinionated_pos_rate_wt": 32.3,
-        "opinionated_neg_rate_wt": 56.14,
-        "mention_rate_pct": 21.36,
-        "avg_replies": 2.29
-      },
-      "gameplay_pacing": {
-        "count": 3679,
-        "total_likes": 59028,
-        "volume_counts": {
-          "positive": 584,
-          "mixed": 280,
-          "neutral": 2098,
-          "negative": 717
-        },
-        "volume_pct": {
-          "positive": 15.87,
-          "mixed": 7.61,
-          "neutral": 57.03,
-          "negative": 19.49
-        },
-        "weighted_pct": {
-          "positive": 17.47,
-          "mixed": 6.54,
-          "neutral": 52.21,
-          "negative": 23.78
-        },
-        "opinionated_pos_rate_vol": 36.94,
-        "opinionated_neg_rate_vol": 45.35,
-        "opinionated_pos_rate_wt": 36.56,
-        "opinionated_neg_rate_wt": 49.77,
-        "mention_rate_pct": 12.27,
-        "avg_replies": 2.88
-      },
-      "media_vs_player_score": {
-        "count": 1640,
-        "total_likes": 54231,
-        "volume_counts": {
-          "positive": 196,
-          "mixed": 66,
-          "neutral": 1127,
-          "negative": 251
-        },
-        "volume_pct": {
-          "positive": 11.95,
-          "mixed": 4.02,
-          "neutral": 68.72,
-          "negative": 15.3
-        },
-        "weighted_pct": {
-          "positive": 12.83,
-          "mixed": 6.4,
-          "neutral": 53.95,
-          "negative": 26.82
-        },
-        "opinionated_pos_rate_vol": 38.21,
-        "opinionated_neg_rate_vol": 48.93,
-        "opinionated_pos_rate_wt": 27.87,
-        "opinionated_neg_rate_wt": 58.24,
-        "mention_rate_pct": 5.47,
-        "avg_replies": 4.27
+        "opinionated_pos_rate_vol": 35.76,
+        "opinionated_neg_rate_vol": 50.34,
+        "opinionated_pos_rate_wt": 28.45,
+        "opinionated_neg_rate_wt": 58.7,
+        "mention_rate_pct": 4.91,
+        "avg_replies": 4.31
       },
       "platform_price_pc": {
-        "count": 1801,
-        "total_likes": 23508,
+        "count": 2619,
+        "total_likes": 31231,
         "volume_counts": {
-          "positive": 172,
-          "mixed": 42,
-          "neutral": 1398,
-          "negative": 189
+          "positive": 236,
+          "mixed": 70,
+          "neutral": 1988,
+          "negative": 325
         },
         "volume_pct": {
-          "positive": 9.55,
-          "mixed": 2.33,
-          "neutral": 77.62,
-          "negative": 10.49
+          "positive": 9.01,
+          "mixed": 2.67,
+          "neutral": 75.91,
+          "negative": 12.41
         },
         "weighted_pct": {
-          "positive": 17.95,
-          "mixed": 1.7,
-          "neutral": 70.57,
-          "negative": 9.78
+          "positive": 14.42,
+          "mixed": 3.36,
+          "neutral": 70.17,
+          "negative": 12.05
         },
-        "opinionated_pos_rate_vol": 42.68,
-        "opinionated_neg_rate_vol": 46.9,
-        "opinionated_pos_rate_wt": 60.99,
-        "opinionated_neg_rate_wt": 33.23,
-        "mention_rate_pct": 6.01,
-        "avg_replies": 2.55
+        "opinionated_pos_rate_vol": 37.4,
+        "opinionated_neg_rate_vol": 51.51,
+        "opinionated_pos_rate_wt": 48.33,
+        "opinionated_neg_rate_wt": 40.39,
+        "mention_rate_pct": 5.68,
+        "avg_replies": 2.47
       },
       "community_meta_war": {
-        "count": 952,
-        "total_likes": 18350,
+        "count": 1566,
+        "total_likes": 30565,
         "volume_counts": {
-          "positive": 129,
-          "mixed": 43,
-          "neutral": 601,
-          "negative": 179
+          "positive": 177,
+          "mixed": 78,
+          "neutral": 1018,
+          "negative": 293
         },
         "volume_pct": {
-          "positive": 13.55,
-          "mixed": 4.52,
-          "neutral": 63.13,
-          "negative": 18.8
+          "positive": 11.3,
+          "mixed": 4.98,
+          "neutral": 65.01,
+          "negative": 18.71
         },
         "weighted_pct": {
-          "positive": 11.78,
-          "mixed": 5.88,
-          "neutral": 70.04,
-          "negative": 12.3
+          "positive": 9.01,
+          "mixed": 6.41,
+          "neutral": 69.54,
+          "negative": 15.04
         },
-        "opinionated_pos_rate_vol": 36.75,
-        "opinionated_neg_rate_vol": 51.0,
-        "opinionated_pos_rate_wt": 39.32,
-        "opinionated_neg_rate_wt": 41.05,
-        "mention_rate_pct": 3.18,
-        "avg_replies": 4.12
+        "opinionated_pos_rate_vol": 32.3,
+        "opinionated_neg_rate_vol": 53.47,
+        "opinionated_pos_rate_wt": 29.59,
+        "opinionated_neg_rate_wt": 49.37,
+        "mention_rate_pct": 3.39,
+        "avg_replies": 3.89
       }
     },
     "youtube": {
       "open_world_craft": {
-        "count": 2176,
-        "total_likes": 36597,
+        "count": 3470,
+        "total_likes": 53594,
         "volume_counts": {
-          "positive": 285,
-          "mixed": 87,
-          "neutral": 1505,
-          "negative": 299
+          "positive": 446,
+          "mixed": 157,
+          "neutral": 2343,
+          "negative": 524
         },
         "volume_pct": {
-          "positive": 13.1,
-          "mixed": 4.0,
-          "neutral": 69.16,
-          "negative": 13.74
+          "positive": 12.85,
+          "mixed": 4.52,
+          "neutral": 67.52,
+          "negative": 15.1
         },
         "weighted_pct": {
-          "positive": 10.05,
-          "mixed": 1.14,
-          "neutral": 84.71,
-          "negative": 4.11
+          "positive": 17.46,
+          "mixed": 1.07,
+          "neutral": 77.19,
+          "negative": 4.28
         },
-        "opinionated_pos_rate_vol": 42.47,
-        "opinionated_neg_rate_vol": 44.56,
-        "opinionated_pos_rate_wt": 65.72,
-        "opinionated_neg_rate_wt": 26.85,
-        "mention_rate_pct": 8.88,
-        "avg_replies": 0.96
+        "opinionated_pos_rate_vol": 39.57,
+        "opinionated_neg_rate_vol": 46.5,
+        "opinionated_pos_rate_wt": 76.55,
+        "opinionated_neg_rate_wt": 18.77,
+        "mention_rate_pct": 7.2,
+        "avg_replies": 0.94
       },
       "tech_perf_30fps": {
-        "count": 3312,
-        "total_likes": 34467,
+        "count": 4511,
+        "total_likes": 60081,
         "volume_counts": {
-          "positive": 152,
-          "mixed": 47,
-          "neutral": 2666,
-          "negative": 447
+          "positive": 224,
+          "mixed": 90,
+          "neutral": 3400,
+          "negative": 797
         },
         "volume_pct": {
-          "positive": 4.59,
-          "mixed": 1.42,
-          "neutral": 80.5,
-          "negative": 13.5
+          "positive": 4.97,
+          "mixed": 2.0,
+          "neutral": 75.37,
+          "negative": 17.67
         },
         "weighted_pct": {
-          "positive": 1.65,
-          "mixed": 0.94,
-          "neutral": 85.63,
-          "negative": 11.78
+          "positive": 13.84,
+          "mixed": 1.44,
+          "neutral": 73.99,
+          "negative": 10.72
         },
-        "opinionated_pos_rate_vol": 23.53,
-        "opinionated_neg_rate_vol": 69.2,
-        "opinionated_pos_rate_wt": 11.47,
-        "opinionated_neg_rate_wt": 81.99,
-        "mention_rate_pct": 13.51,
-        "avg_replies": 1.15
+        "opinionated_pos_rate_vol": 20.16,
+        "opinionated_neg_rate_vol": 71.74,
+        "opinionated_pos_rate_wt": 53.22,
+        "opinionated_neg_rate_wt": 41.23,
+        "mention_rate_pct": 9.36,
+        "avg_replies": 1.11
       },
       "story_characters_dei": {
-        "count": 3199,
-        "total_likes": 108860,
+        "count": 5119,
+        "total_likes": 144502,
         "volume_counts": {
-          "positive": 232,
-          "mixed": 104,
-          "neutral": 2122,
-          "negative": 741
+          "positive": 374,
+          "mixed": 182,
+          "neutral": 3325,
+          "negative": 1238
         },
         "volume_pct": {
-          "positive": 7.25,
-          "mixed": 3.25,
-          "neutral": 66.33,
-          "negative": 23.16
+          "positive": 7.31,
+          "mixed": 3.56,
+          "neutral": 64.95,
+          "negative": 24.18
         },
         "weighted_pct": {
-          "positive": 1.13,
-          "mixed": 0.37,
-          "neutral": 90.76,
-          "negative": 7.74
+          "positive": 1.62,
+          "mixed": 0.42,
+          "neutral": 89.8,
+          "negative": 8.16
         },
-        "opinionated_pos_rate_vol": 21.54,
-        "opinionated_neg_rate_vol": 68.8,
-        "opinionated_pos_rate_wt": 12.21,
-        "opinionated_neg_rate_wt": 83.78,
-        "mention_rate_pct": 13.05,
-        "avg_replies": 1.45
+        "opinionated_pos_rate_vol": 20.85,
+        "opinionated_neg_rate_vol": 69.01,
+        "opinionated_pos_rate_wt": 15.9,
+        "opinionated_neg_rate_wt": 79.97,
+        "mention_rate_pct": 10.63,
+        "avg_replies": 1.28
       },
       "gameplay_pacing": {
-        "count": 3079,
-        "total_likes": 61942,
+        "count": 5386,
+        "total_likes": 110815,
         "volume_counts": {
-          "positive": 270,
-          "mixed": 101,
-          "neutral": 2147,
-          "negative": 561
+          "positive": 470,
+          "mixed": 194,
+          "neutral": 3771,
+          "negative": 951
         },
         "volume_pct": {
-          "positive": 8.77,
-          "mixed": 3.28,
-          "neutral": 69.73,
-          "negative": 18.22
+          "positive": 8.73,
+          "mixed": 3.6,
+          "neutral": 70.01,
+          "negative": 17.66
         },
         "weighted_pct": {
-          "positive": 2.97,
-          "mixed": 0.66,
-          "neutral": 91.85,
-          "negative": 4.51
+          "positive": 7.47,
+          "mixed": 0.56,
+          "neutral": 88.2,
+          "negative": 3.78
         },
-        "opinionated_pos_rate_vol": 28.97,
-        "opinionated_neg_rate_vol": 60.19,
-        "opinionated_pos_rate_wt": 36.5,
-        "opinionated_neg_rate_wt": 55.42,
-        "mention_rate_pct": 12.56,
+        "opinionated_pos_rate_vol": 29.1,
+        "opinionated_neg_rate_vol": 58.89,
+        "opinionated_pos_rate_wt": 63.26,
+        "opinionated_neg_rate_wt": 32.03,
+        "mention_rate_pct": 11.18,
         "avg_replies": 1.18
       },
       "media_vs_player_score": {
-        "count": 2751,
-        "total_likes": 150632,
+        "count": 5020,
+        "total_likes": 231709,
         "volume_counts": {
-          "positive": 182,
-          "mixed": 71,
-          "neutral": 1996,
-          "negative": 502
+          "positive": 308,
+          "mixed": 138,
+          "neutral": 3689,
+          "negative": 885
         },
         "volume_pct": {
-          "positive": 6.62,
-          "mixed": 2.58,
-          "neutral": 72.56,
-          "negative": 18.25
+          "positive": 6.14,
+          "mixed": 2.75,
+          "neutral": 73.49,
+          "negative": 17.63
         },
         "weighted_pct": {
-          "positive": 2.08,
+          "positive": 1.64,
           "mixed": 0.23,
-          "neutral": 91.86,
-          "negative": 5.83
+          "neutral": 90.92,
+          "negative": 7.21
         },
-        "opinionated_pos_rate_vol": 24.11,
+        "opinionated_pos_rate_vol": 23.14,
         "opinionated_neg_rate_vol": 66.49,
-        "opinionated_pos_rate_wt": 25.58,
-        "opinionated_neg_rate_wt": 71.6,
-        "mention_rate_pct": 11.22,
-        "avg_replies": 1.91
+        "opinionated_pos_rate_wt": 18.1,
+        "opinionated_neg_rate_wt": 79.4,
+        "mention_rate_pct": 10.42,
+        "avg_replies": 1.77
       },
       "platform_price_pc": {
-        "count": 1704,
-        "total_likes": 31672,
+        "count": 2807,
+        "total_likes": 44467,
         "volume_counts": {
-          "positive": 97,
-          "mixed": 24,
-          "neutral": 1358,
-          "negative": 225
+          "positive": 167,
+          "mixed": 49,
+          "neutral": 2182,
+          "negative": 409
         },
         "volume_pct": {
-          "positive": 5.69,
-          "mixed": 1.41,
-          "neutral": 79.69,
-          "negative": 13.2
+          "positive": 5.95,
+          "mixed": 1.75,
+          "neutral": 77.73,
+          "negative": 14.57
         },
         "weighted_pct": {
-          "positive": 3.68,
-          "mixed": 0.21,
-          "neutral": 92.58,
-          "negative": 3.54
+          "positive": 4.39,
+          "mixed": 0.25,
+          "neutral": 91.35,
+          "negative": 4.02
         },
-        "opinionated_pos_rate_vol": 28.03,
-        "opinionated_neg_rate_vol": 65.03,
-        "opinionated_pos_rate_wt": 49.54,
-        "opinionated_neg_rate_wt": 47.68,
-        "mention_rate_pct": 6.95,
-        "avg_replies": 1.38
+        "opinionated_pos_rate_vol": 26.72,
+        "opinionated_neg_rate_vol": 65.44,
+        "opinionated_pos_rate_wt": 50.7,
+        "opinionated_neg_rate_wt": 46.42,
+        "mention_rate_pct": 5.83,
+        "avg_replies": 1.17
       },
       "community_meta_war": {
-        "count": 622,
-        "total_likes": 8457,
+        "count": 1207,
+        "total_likes": 16844,
         "volume_counts": {
-          "positive": 45,
-          "mixed": 19,
-          "neutral": 466,
-          "negative": 92
+          "positive": 84,
+          "mixed": 38,
+          "neutral": 883,
+          "negative": 202
         },
         "volume_pct": {
-          "positive": 7.23,
-          "mixed": 3.05,
-          "neutral": 74.92,
-          "negative": 14.79
+          "positive": 6.96,
+          "mixed": 3.15,
+          "neutral": 73.16,
+          "negative": 16.74
         },
         "weighted_pct": {
-          "positive": 2.51,
-          "mixed": 0.97,
-          "neutral": 90.69,
-          "negative": 5.83
+          "positive": 1.87,
+          "mixed": 0.65,
+          "neutral": 91.07,
+          "negative": 6.41
         },
-        "opinionated_pos_rate_vol": 28.85,
-        "opinionated_neg_rate_vol": 58.97,
-        "opinionated_pos_rate_wt": 26.98,
-        "opinionated_neg_rate_wt": 62.6,
-        "mention_rate_pct": 2.54,
-        "avg_replies": 1.59
+        "opinionated_pos_rate_vol": 25.93,
+        "opinionated_neg_rate_vol": 62.35,
+        "opinionated_pos_rate_wt": 20.97,
+        "opinionated_neg_rate_wt": 71.77,
+        "mention_rate_pct": 2.51,
+        "avg_replies": 1.18
       }
     }
   },
   "timeline_daily": {
     "overall": [
       {
-        "count": 5668,
-        "total_likes": 424474,
+        "count": 10534,
+        "total_likes": 611245,
         "volume_counts": {
-          "positive": 370,
-          "mixed": 40,
-          "neutral": 4899,
-          "negative": 359
+          "positive": 578,
+          "mixed": 58,
+          "neutral": 9169,
+          "negative": 729
         },
         "volume_pct": {
-          "positive": 6.53,
-          "mixed": 0.71,
-          "neutral": 86.43,
-          "negative": 6.33
+          "positive": 5.49,
+          "mixed": 0.55,
+          "neutral": 87.04,
+          "negative": 6.92
         },
         "weighted_pct": {
-          "positive": 5.93,
-          "mixed": 0.14,
-          "neutral": 92.11,
-          "negative": 1.82
+          "positive": 6.88,
+          "mixed": 0.11,
+          "neutral": 90.49,
+          "negative": 2.52
         },
-        "opinionated_pos_rate_vol": 48.11,
-        "opinionated_neg_rate_vol": 46.68,
-        "opinionated_pos_rate_wt": 75.17,
-        "opinionated_neg_rate_wt": 23.02,
+        "opinionated_pos_rate_vol": 42.34,
+        "opinionated_neg_rate_vol": 53.41,
+        "opinionated_pos_rate_wt": 72.34,
+        "opinionated_neg_rate_wt": 26.46,
         "date": "2026-11-18"
       },
       {
-        "count": 7178,
-        "total_likes": 115066,
+        "count": 12371,
+        "total_likes": 259247,
         "volume_counts": {
-          "positive": 581,
-          "mixed": 125,
-          "neutral": 5638,
-          "negative": 834
+          "positive": 848,
+          "mixed": 190,
+          "neutral": 10059,
+          "negative": 1274
         },
         "volume_pct": {
-          "positive": 8.09,
-          "mixed": 1.74,
-          "neutral": 78.55,
-          "negative": 11.62
+          "positive": 6.85,
+          "mixed": 1.54,
+          "neutral": 81.31,
+          "negative": 10.3
         },
         "weighted_pct": {
-          "positive": 7.08,
-          "mixed": 1.64,
-          "neutral": 78.66,
-          "negative": 12.62
+          "positive": 5.93,
+          "mixed": 1.45,
+          "neutral": 81.79,
+          "negative": 10.83
         },
-        "opinionated_pos_rate_vol": 37.73,
-        "opinionated_neg_rate_vol": 54.16,
-        "opinionated_pos_rate_wt": 33.18,
-        "opinionated_neg_rate_wt": 59.14,
+        "opinionated_pos_rate_vol": 36.68,
+        "opinionated_neg_rate_vol": 55.1,
+        "opinionated_pos_rate_wt": 32.55,
+        "opinionated_neg_rate_wt": 59.46,
         "date": "2026-11-19"
       },
       {
-        "count": 5697,
-        "total_likes": 385913,
+        "count": 9696,
+        "total_likes": 415546,
         "volume_counts": {
-          "positive": 355,
-          "mixed": 76,
-          "neutral": 4646,
-          "negative": 620
+          "positive": 566,
+          "mixed": 121,
+          "neutral": 7988,
+          "negative": 1021
         },
         "volume_pct": {
-          "positive": 6.23,
-          "mixed": 1.33,
-          "neutral": 81.55,
-          "negative": 10.88
+          "positive": 5.84,
+          "mixed": 1.25,
+          "neutral": 82.38,
+          "negative": 10.53
         },
         "weighted_pct": {
-          "positive": 1.51,
-          "mixed": 0.16,
-          "neutral": 94.95,
-          "negative": 3.39
+          "positive": 1.83,
+          "mixed": 0.34,
+          "neutral": 93.99,
+          "negative": 3.84
         },
-        "opinionated_pos_rate_vol": 33.78,
-        "opinionated_neg_rate_vol": 58.99,
-        "opinionated_pos_rate_wt": 29.82,
-        "opinionated_neg_rate_wt": 67.08,
+        "opinionated_pos_rate_vol": 33.14,
+        "opinionated_neg_rate_vol": 59.78,
+        "opinionated_pos_rate_wt": 30.52,
+        "opinionated_neg_rate_wt": 63.87,
         "date": "2026-11-20"
       },
       {
-        "count": 5827,
-        "total_likes": 221898,
+        "count": 8839,
+        "total_likes": 296478,
         "volume_counts": {
-          "positive": 340,
-          "mixed": 100,
-          "neutral": 4629,
-          "negative": 758
+          "positive": 535,
+          "mixed": 145,
+          "neutral": 7021,
+          "negative": 1138
         },
         "volume_pct": {
-          "positive": 5.83,
-          "mixed": 1.72,
-          "neutral": 79.44,
-          "negative": 13.01
+          "positive": 6.05,
+          "mixed": 1.64,
+          "neutral": 79.43,
+          "negative": 12.87
         },
         "weighted_pct": {
-          "positive": 1.86,
-          "mixed": 1.25,
-          "neutral": 78.21,
-          "negative": 18.68
+          "positive": 2.29,
+          "mixed": 1.05,
+          "neutral": 80.71,
+          "negative": 15.95
         },
-        "opinionated_pos_rate_vol": 28.38,
-        "opinionated_neg_rate_vol": 63.27,
-        "opinionated_pos_rate_wt": 8.55,
-        "opinionated_neg_rate_wt": 85.73,
+        "opinionated_pos_rate_vol": 29.43,
+        "opinionated_neg_rate_vol": 62.6,
+        "opinionated_pos_rate_wt": 11.86,
+        "opinionated_neg_rate_wt": 82.68,
         "date": "2026-11-21"
       },
       {
-        "count": 4181,
-        "total_likes": 99247,
+        "count": 7077,
+        "total_likes": 180198,
         "volume_counts": {
-          "positive": 281,
-          "mixed": 60,
-          "neutral": 3273,
-          "negative": 567
+          "positive": 462,
+          "mixed": 106,
+          "neutral": 5646,
+          "negative": 863
         },
         "volume_pct": {
-          "positive": 6.72,
-          "mixed": 1.44,
-          "neutral": 78.28,
-          "negative": 13.56
+          "positive": 6.53,
+          "mixed": 1.5,
+          "neutral": 79.78,
+          "negative": 12.19
         },
         "weighted_pct": {
-          "positive": 8.51,
-          "mixed": 1.75,
-          "neutral": 77.43,
-          "negative": 12.31
+          "positive": 11.04,
+          "mixed": 1.29,
+          "neutral": 77.32,
+          "negative": 10.35
         },
-        "opinionated_pos_rate_vol": 30.95,
-        "opinionated_neg_rate_vol": 62.44,
-        "opinionated_pos_rate_wt": 37.72,
-        "opinionated_neg_rate_wt": 54.54,
+        "opinionated_pos_rate_vol": 32.29,
+        "opinionated_neg_rate_vol": 60.31,
+        "opinionated_pos_rate_wt": 48.67,
+        "opinionated_neg_rate_wt": 45.65,
         "date": "2026-11-22"
       },
       {
-        "count": 4841,
-        "total_likes": 69390,
+        "count": 9977,
+        "total_likes": 236155,
         "volume_counts": {
-          "positive": 325,
-          "mixed": 66,
-          "neutral": 3893,
-          "negative": 557
+          "positive": 660,
+          "mixed": 140,
+          "neutral": 8030,
+          "negative": 1147
         },
         "volume_pct": {
-          "positive": 6.71,
-          "mixed": 1.36,
-          "neutral": 80.42,
-          "negative": 11.51
+          "positive": 6.62,
+          "mixed": 1.4,
+          "neutral": 80.49,
+          "negative": 11.5
         },
         "weighted_pct": {
-          "positive": 8.3,
-          "mixed": 0.86,
-          "neutral": 86.82,
-          "negative": 4.02
+          "positive": 4.71,
+          "mixed": 0.87,
+          "neutral": 86.75,
+          "negative": 7.67
         },
-        "opinionated_pos_rate_vol": 34.28,
-        "opinionated_neg_rate_vol": 58.76,
-        "opinionated_pos_rate_wt": 62.97,
-        "opinionated_neg_rate_wt": 30.52,
+        "opinionated_pos_rate_vol": 33.9,
+        "opinionated_neg_rate_vol": 58.91,
+        "opinionated_pos_rate_wt": 35.58,
+        "opinionated_neg_rate_wt": 57.89,
         "date": "2026-11-23"
       },
       {
-        "count": 3957,
-        "total_likes": 53731,
+        "count": 7644,
+        "total_likes": 82509,
         "volume_counts": {
-          "positive": 213,
-          "mixed": 68,
-          "neutral": 3260,
-          "negative": 416
+          "positive": 437,
+          "mixed": 134,
+          "neutral": 6199,
+          "negative": 874
         },
         "volume_pct": {
-          "positive": 5.38,
-          "mixed": 1.72,
-          "neutral": 82.39,
-          "negative": 10.51
+          "positive": 5.72,
+          "mixed": 1.75,
+          "neutral": 81.1,
+          "negative": 11.43
         },
         "weighted_pct": {
-          "positive": 10.38,
-          "mixed": 0.74,
-          "neutral": 81.78,
-          "negative": 7.11
+          "positive": 8.21,
+          "mixed": 0.91,
+          "neutral": 81.96,
+          "negative": 8.92
         },
-        "opinionated_pos_rate_vol": 30.56,
-        "opinionated_neg_rate_vol": 59.68,
-        "opinionated_pos_rate_wt": 56.94,
-        "opinionated_neg_rate_wt": 39.0,
+        "opinionated_pos_rate_vol": 30.24,
+        "opinionated_neg_rate_vol": 60.48,
+        "opinionated_pos_rate_wt": 45.51,
+        "opinionated_neg_rate_wt": 49.46,
         "date": "2026-11-24"
       },
       {
-        "count": 4184,
-        "total_likes": 62648,
+        "count": 6236,
+        "total_likes": 68044,
         "volume_counts": {
-          "positive": 289,
-          "mixed": 76,
-          "neutral": 3339,
-          "negative": 480
+          "positive": 407,
+          "mixed": 95,
+          "neutral": 5028,
+          "negative": 706
         },
         "volume_pct": {
-          "positive": 6.91,
-          "mixed": 1.82,
-          "neutral": 79.8,
-          "negative": 11.47
+          "positive": 6.53,
+          "mixed": 1.52,
+          "neutral": 80.63,
+          "negative": 11.32
         },
         "weighted_pct": {
-          "positive": 8.07,
-          "mixed": 1.49,
-          "neutral": 81.48,
-          "negative": 8.96
+          "positive": 8.11,
+          "mixed": 1.4,
+          "neutral": 81.59,
+          "negative": 8.9
         },
-        "opinionated_pos_rate_vol": 34.2,
-        "opinionated_neg_rate_vol": 56.8,
-        "opinionated_pos_rate_wt": 43.56,
-        "opinionated_neg_rate_wt": 48.4,
+        "opinionated_pos_rate_vol": 33.69,
+        "opinionated_neg_rate_vol": 58.44,
+        "opinionated_pos_rate_wt": 44.04,
+        "opinionated_neg_rate_wt": 48.35,
         "date": "2026-11-25"
       },
       {
-        "count": 3579,
-        "total_likes": 35329,
+        "count": 5018,
+        "total_likes": 101554,
         "volume_counts": {
-          "positive": 271,
-          "mixed": 91,
-          "neutral": 2787,
-          "negative": 430
+          "positive": 359,
+          "mixed": 106,
+          "neutral": 3988,
+          "negative": 565
         },
         "volume_pct": {
-          "positive": 7.57,
-          "mixed": 2.54,
-          "neutral": 77.87,
-          "negative": 12.01
+          "positive": 7.15,
+          "mixed": 2.11,
+          "neutral": 79.47,
+          "negative": 11.26
         },
         "weighted_pct": {
-          "positive": 7.08,
-          "mixed": 3.66,
-          "neutral": 79.04,
-          "negative": 10.22
+          "positive": 3.16,
+          "mixed": 1.36,
+          "neutral": 91.28,
+          "negative": 4.2
         },
-        "opinionated_pos_rate_vol": 34.22,
-        "opinionated_neg_rate_vol": 54.29,
-        "opinionated_pos_rate_wt": 33.77,
-        "opinionated_neg_rate_wt": 48.76,
+        "opinionated_pos_rate_vol": 34.85,
+        "opinionated_neg_rate_vol": 54.85,
+        "opinionated_pos_rate_wt": 36.2,
+        "opinionated_neg_rate_wt": 48.21,
         "date": "2026-11-26"
       },
       {
-        "count": 2979,
-        "total_likes": 30977,
+        "count": 4371,
+        "total_likes": 43612,
         "volume_counts": {
-          "positive": 186,
-          "mixed": 61,
-          "neutral": 2436,
-          "negative": 296
+          "positive": 279,
+          "mixed": 96,
+          "neutral": 3530,
+          "negative": 466
         },
         "volume_pct": {
-          "positive": 6.24,
-          "mixed": 2.05,
-          "neutral": 81.77,
-          "negative": 9.94
+          "positive": 6.38,
+          "mixed": 2.2,
+          "neutral": 80.76,
+          "negative": 10.66
         },
         "weighted_pct": {
-          "positive": 12.05,
-          "mixed": 0.97,
-          "neutral": 80.29,
-          "negative": 6.69
+          "positive": 9.33,
+          "mixed": 1.16,
+          "neutral": 79.51,
+          "negative": 10.01
         },
-        "opinionated_pos_rate_vol": 34.25,
-        "opinionated_neg_rate_vol": 54.51,
-        "opinionated_pos_rate_wt": 61.14,
-        "opinionated_neg_rate_wt": 33.94,
+        "opinionated_pos_rate_vol": 33.17,
+        "opinionated_neg_rate_vol": 55.41,
+        "opinionated_pos_rate_wt": 45.51,
+        "opinionated_neg_rate_wt": 48.83,
         "date": "2026-11-27"
       },
       {
-        "count": 1562,
-        "total_likes": 2345,
+        "count": 2994,
+        "total_likes": 17283,
         "volume_counts": {
-          "positive": 93,
-          "mixed": 25,
-          "neutral": 1314,
-          "negative": 130
+          "positive": 230,
+          "mixed": 66,
+          "neutral": 2394,
+          "negative": 304
         },
         "volume_pct": {
-          "positive": 5.95,
-          "mixed": 1.6,
-          "neutral": 84.12,
-          "negative": 8.32
+          "positive": 7.68,
+          "mixed": 2.2,
+          "neutral": 79.96,
+          "negative": 10.15
         },
         "weighted_pct": {
-          "positive": 4.1,
-          "mixed": 1.02,
-          "neutral": 86.66,
-          "negative": 8.22
+          "positive": 6.41,
+          "mixed": 2.96,
+          "neutral": 77.63,
+          "negative": 13.0
         },
-        "opinionated_pos_rate_vol": 37.5,
-        "opinionated_neg_rate_vol": 52.42,
-        "opinionated_pos_rate_wt": 30.71,
-        "opinionated_neg_rate_wt": 61.61,
+        "opinionated_pos_rate_vol": 38.33,
+        "opinionated_neg_rate_vol": 50.67,
+        "opinionated_pos_rate_wt": 28.67,
+        "opinionated_neg_rate_wt": 58.1,
         "date": "2026-11-28"
       },
       {
-        "count": 2300,
-        "total_likes": 11427,
+        "count": 3993,
+        "total_likes": 18202,
         "volume_counts": {
-          "positive": 304,
-          "mixed": 56,
-          "neutral": 1749,
-          "negative": 191
+          "positive": 508,
+          "mixed": 111,
+          "neutral": 3027,
+          "negative": 347
         },
         "volume_pct": {
-          "positive": 13.22,
-          "mixed": 2.43,
-          "neutral": 76.04,
-          "negative": 8.3
+          "positive": 12.72,
+          "mixed": 2.78,
+          "neutral": 75.81,
+          "negative": 8.69
         },
         "weighted_pct": {
-          "positive": 21.1,
-          "mixed": 3.1,
-          "neutral": 69.2,
-          "negative": 6.59
+          "positive": 16.44,
+          "mixed": 2.85,
+          "neutral": 73.7,
+          "negative": 7.01
         },
-        "opinionated_pos_rate_vol": 55.17,
-        "opinionated_neg_rate_vol": 34.66,
-        "opinionated_pos_rate_wt": 68.52,
-        "opinionated_neg_rate_wt": 21.4,
+        "opinionated_pos_rate_vol": 52.59,
+        "opinionated_neg_rate_vol": 35.92,
+        "opinionated_pos_rate_wt": 62.5,
+        "opinionated_neg_rate_wt": 26.65,
         "date": "2026-11-29"
       },
       {
-        "count": 469,
-        "total_likes": 1165,
+        "count": 717,
+        "total_likes": 1267,
         "volume_counts": {
-          "positive": 67,
-          "mixed": 22,
-          "neutral": 344,
-          "negative": 36
+          "positive": 88,
+          "mixed": 28,
+          "neutral": 532,
+          "negative": 69
         },
         "volume_pct": {
-          "positive": 14.29,
-          "mixed": 4.69,
-          "neutral": 73.35,
-          "negative": 7.68
+          "positive": 12.27,
+          "mixed": 3.91,
+          "neutral": 74.2,
+          "negative": 9.62
         },
         "weighted_pct": {
-          "positive": 17.26,
-          "mixed": 7.47,
-          "neutral": 69.58,
-          "negative": 5.69
+          "positive": 15.73,
+          "mixed": 6.5,
+          "neutral": 71.02,
+          "negative": 6.75
         },
-        "opinionated_pos_rate_vol": 53.6,
-        "opinionated_neg_rate_vol": 28.8,
-        "opinionated_pos_rate_wt": 56.74,
-        "opinionated_neg_rate_wt": 18.71,
+        "opinionated_pos_rate_vol": 47.57,
+        "opinionated_neg_rate_vol": 37.3,
+        "opinionated_pos_rate_wt": 54.26,
+        "opinionated_neg_rate_wt": 23.3,
         "date": "2026-11-30"
       }
     ],
     "bilibili": [
       {
-        "count": 3125,
-        "total_likes": 88626,
+        "count": 4030,
+        "total_likes": 96371,
         "volume_counts": {
-          "positive": 301,
-          "mixed": 35,
-          "neutral": 2585,
-          "negative": 204
+          "positive": 334,
+          "mixed": 36,
+          "neutral": 3422,
+          "negative": 238
         },
         "volume_pct": {
-          "positive": 9.63,
-          "mixed": 1.12,
-          "neutral": 82.72,
-          "negative": 6.53
+          "positive": 8.29,
+          "mixed": 0.89,
+          "neutral": 84.91,
+          "negative": 5.91
         },
         "weighted_pct": {
-          "positive": 9.98,
-          "mixed": 0.57,
-          "neutral": 83.23,
-          "negative": 6.23
+          "positive": 9.67,
+          "mixed": 0.52,
+          "neutral": 82.8,
+          "negative": 7.0
         },
-        "opinionated_pos_rate_vol": 55.74,
-        "opinionated_neg_rate_vol": 37.78,
-        "opinionated_pos_rate_wt": 59.48,
-        "opinionated_neg_rate_wt": 37.12,
+        "opinionated_pos_rate_vol": 54.93,
+        "opinionated_neg_rate_vol": 39.14,
+        "opinionated_pos_rate_wt": 56.24,
+        "opinionated_neg_rate_wt": 40.71,
         "date": "2026-11-18"
       },
       {
-        "count": 4537,
-        "total_likes": 86375,
+        "count": 6174,
+        "total_likes": 114606,
         "volume_counts": {
-          "positive": 440,
-          "mixed": 105,
-          "neutral": 3497,
-          "negative": 495
+          "positive": 554,
+          "mixed": 139,
+          "neutral": 4839,
+          "negative": 642
         },
         "volume_pct": {
-          "positive": 9.7,
-          "mixed": 2.31,
-          "neutral": 77.08,
-          "negative": 10.91
+          "positive": 8.97,
+          "mixed": 2.25,
+          "neutral": 78.38,
+          "negative": 10.4
         },
         "weighted_pct": {
-          "positive": 8.93,
-          "mixed": 2.13,
-          "neutral": 74.13,
-          "negative": 14.81
+          "positive": 8.82,
+          "mixed": 2.98,
+          "neutral": 73.87,
+          "negative": 14.33
         },
-        "opinionated_pos_rate_vol": 42.31,
-        "opinionated_neg_rate_vol": 47.6,
-        "opinionated_pos_rate_wt": 34.52,
-        "opinionated_neg_rate_wt": 57.26,
+        "opinionated_pos_rate_vol": 41.5,
+        "opinionated_neg_rate_vol": 48.09,
+        "opinionated_pos_rate_wt": 33.77,
+        "opinionated_neg_rate_wt": 54.84,
         "date": "2026-11-19"
       },
       {
-        "count": 2305,
-        "total_likes": 22707,
+        "count": 3510,
+        "total_likes": 42023,
         "volume_counts": {
-          "positive": 229,
-          "mixed": 53,
-          "neutral": 1758,
-          "negative": 265
+          "positive": 300,
+          "mixed": 74,
+          "neutral": 2748,
+          "negative": 388
         },
         "volume_pct": {
-          "positive": 9.93,
-          "mixed": 2.3,
-          "neutral": 76.27,
-          "negative": 11.5
+          "positive": 8.55,
+          "mixed": 2.11,
+          "neutral": 78.29,
+          "negative": 11.05
         },
         "weighted_pct": {
-          "positive": 14.56,
-          "mixed": 1.61,
-          "neutral": 67.46,
-          "negative": 16.37
+          "positive": 11.27,
+          "mixed": 1.59,
+          "neutral": 73.14,
+          "negative": 14.0
         },
-        "opinionated_pos_rate_vol": 41.86,
-        "opinionated_neg_rate_vol": 48.45,
-        "opinionated_pos_rate_wt": 44.74,
-        "opinionated_neg_rate_wt": 50.31,
+        "opinionated_pos_rate_vol": 39.37,
+        "opinionated_neg_rate_vol": 50.92,
+        "opinionated_pos_rate_wt": 41.97,
+        "opinionated_neg_rate_wt": 52.13,
         "date": "2026-11-20"
       },
       {
-        "count": 2883,
-        "total_likes": 75085,
+        "count": 4181,
+        "total_likes": 114151,
         "volume_counts": {
-          "positive": 238,
-          "mixed": 77,
-          "neutral": 2168,
-          "negative": 400
+          "positive": 330,
+          "mixed": 100,
+          "neutral": 3176,
+          "negative": 575
         },
         "volume_pct": {
-          "positive": 8.26,
-          "mixed": 2.67,
-          "neutral": 75.2,
-          "negative": 13.87
+          "positive": 7.89,
+          "mixed": 2.39,
+          "neutral": 75.96,
+          "negative": 13.75
         },
         "weighted_pct": {
-          "positive": 4.48,
-          "mixed": 3.39,
-          "neutral": 70.57,
-          "negative": 21.56
+          "positive": 4.95,
+          "mixed": 2.46,
+          "neutral": 73.75,
+          "negative": 18.85
         },
-        "opinionated_pos_rate_vol": 33.29,
-        "opinionated_neg_rate_vol": 55.94,
-        "opinionated_pos_rate_wt": 15.21,
-        "opinionated_neg_rate_wt": 73.25,
+        "opinionated_pos_rate_vol": 32.84,
+        "opinionated_neg_rate_vol": 57.21,
+        "opinionated_pos_rate_wt": 18.84,
+        "opinionated_neg_rate_wt": 71.78,
         "date": "2026-11-21"
       },
       {
-        "count": 2521,
-        "total_likes": 69153,
+        "count": 3676,
+        "total_likes": 114141,
         "volume_counts": {
-          "positive": 183,
-          "mixed": 47,
-          "neutral": 1926,
-          "negative": 365
+          "positive": 269,
+          "mixed": 70,
+          "neutral": 2820,
+          "negative": 517
         },
         "volume_pct": {
-          "positive": 7.26,
-          "mixed": 1.86,
-          "neutral": 76.4,
-          "negative": 14.48
+          "positive": 7.32,
+          "mixed": 1.9,
+          "neutral": 76.71,
+          "negative": 14.06
         },
         "weighted_pct": {
-          "positive": 6.54,
-          "mixed": 2.21,
-          "neutral": 75.93,
-          "negative": 15.32
+          "positive": 8.85,
+          "mixed": 1.81,
+          "neutral": 75.16,
+          "negative": 14.18
         },
-        "opinionated_pos_rate_vol": 30.76,
-        "opinionated_neg_rate_vol": 61.34,
-        "opinionated_pos_rate_wt": 27.16,
-        "opinionated_neg_rate_wt": 63.68,
+        "opinionated_pos_rate_vol": 31.43,
+        "opinionated_neg_rate_vol": 60.4,
+        "opinionated_pos_rate_wt": 35.65,
+        "opinionated_neg_rate_wt": 57.08,
         "date": "2026-11-22"
       },
       {
-        "count": 2340,
-        "total_likes": 61639,
+        "count": 4806,
+        "total_likes": 116440,
         "volume_counts": {
-          "positive": 136,
-          "mixed": 23,
-          "neutral": 2016,
-          "negative": 165
+          "positive": 343,
+          "mixed": 71,
+          "neutral": 3906,
+          "negative": 486
         },
         "volume_pct": {
-          "positive": 5.81,
-          "mixed": 0.98,
-          "neutral": 86.15,
-          "negative": 7.05
-        },
-        "weighted_pct": {
-          "positive": 8.77,
-          "mixed": 0.73,
-          "neutral": 87.2,
-          "negative": 3.3
-        },
-        "opinionated_pos_rate_vol": 41.98,
-        "opinionated_neg_rate_vol": 50.93,
-        "opinionated_pos_rate_wt": 68.54,
-        "opinionated_neg_rate_wt": 25.76,
-        "date": "2026-11-23"
-      },
-      {
-        "count": 1484,
-        "total_likes": 29731,
-        "volume_counts": {
-          "positive": 107,
-          "mixed": 24,
-          "neutral": 1203,
-          "negative": 150
-        },
-        "volume_pct": {
-          "positive": 7.21,
-          "mixed": 1.62,
-          "neutral": 81.06,
+          "positive": 7.14,
+          "mixed": 1.48,
+          "neutral": 81.27,
           "negative": 10.11
         },
         "weighted_pct": {
-          "positive": 18.09,
-          "mixed": 1.09,
-          "neutral": 71.73,
-          "negative": 9.09
+          "positive": 8.73,
+          "mixed": 1.54,
+          "neutral": 82.31,
+          "negative": 7.42
         },
-        "opinionated_pos_rate_vol": 38.08,
-        "opinionated_neg_rate_vol": 53.38,
-        "opinionated_pos_rate_wt": 63.99,
-        "opinionated_neg_rate_wt": 32.16,
+        "opinionated_pos_rate_vol": 38.11,
+        "opinionated_neg_rate_vol": 54.0,
+        "opinionated_pos_rate_wt": 49.35,
+        "opinionated_neg_rate_wt": 41.93,
+        "date": "2026-11-23"
+      },
+      {
+        "count": 2922,
+        "total_likes": 46626,
+        "volume_counts": {
+          "positive": 218,
+          "mixed": 54,
+          "neutral": 2309,
+          "negative": 341
+        },
+        "volume_pct": {
+          "positive": 7.46,
+          "mixed": 1.85,
+          "neutral": 79.02,
+          "negative": 11.67
+        },
+        "weighted_pct": {
+          "positive": 13.75,
+          "mixed": 1.39,
+          "neutral": 72.42,
+          "negative": 12.44
+        },
+        "opinionated_pos_rate_vol": 35.56,
+        "opinionated_neg_rate_vol": 55.63,
+        "opinionated_pos_rate_wt": 49.84,
+        "opinionated_neg_rate_wt": 45.12,
         "date": "2026-11-24"
       },
       {
-        "count": 2480,
-        "total_likes": 35451,
+        "count": 3040,
+        "total_likes": 39276,
         "volume_counts": {
-          "positive": 204,
-          "mixed": 67,
-          "neutral": 1905,
-          "negative": 304
+          "positive": 257,
+          "mixed": 75,
+          "neutral": 2326,
+          "negative": 382
         },
         "volume_pct": {
-          "positive": 8.23,
-          "mixed": 2.7,
-          "neutral": 76.81,
-          "negative": 12.26
+          "positive": 8.45,
+          "mixed": 2.47,
+          "neutral": 76.51,
+          "negative": 12.57
         },
         "weighted_pct": {
-          "positive": 10.22,
-          "mixed": 2.58,
-          "neutral": 74.67,
-          "negative": 12.52
+          "positive": 10.44,
+          "mixed": 2.37,
+          "neutral": 75.05,
+          "negative": 12.14
         },
-        "opinionated_pos_rate_vol": 35.48,
-        "opinionated_neg_rate_vol": 52.87,
-        "opinionated_pos_rate_wt": 40.36,
-        "opinionated_neg_rate_wt": 49.44,
+        "opinionated_pos_rate_vol": 35.99,
+        "opinionated_neg_rate_vol": 53.5,
+        "opinionated_pos_rate_wt": 41.83,
+        "opinionated_neg_rate_wt": 48.68,
         "date": "2026-11-25"
       },
       {
-        "count": 2380,
-        "total_likes": 33355,
+        "count": 2803,
+        "total_likes": 35237,
         "volume_counts": {
-          "positive": 190,
-          "mixed": 78,
-          "neutral": 1835,
-          "negative": 277
+          "positive": 227,
+          "mixed": 87,
+          "neutral": 2160,
+          "negative": 329
         },
         "volume_pct": {
-          "positive": 7.98,
-          "mixed": 3.28,
-          "neutral": 77.1,
-          "negative": 11.64
+          "positive": 8.1,
+          "mixed": 3.1,
+          "neutral": 77.06,
+          "negative": 11.74
         },
         "weighted_pct": {
-          "positive": 7.26,
-          "mixed": 3.92,
-          "neutral": 79.52,
-          "negative": 9.29
+          "positive": 7.75,
+          "mixed": 3.73,
+          "neutral": 79.03,
+          "negative": 9.5
         },
-        "opinionated_pos_rate_vol": 34.86,
-        "opinionated_neg_rate_vol": 50.83,
-        "opinionated_pos_rate_wt": 35.48,
-        "opinionated_neg_rate_wt": 45.39,
+        "opinionated_pos_rate_vol": 35.3,
+        "opinionated_neg_rate_vol": 51.17,
+        "opinionated_pos_rate_wt": 36.95,
+        "opinionated_neg_rate_wt": 45.27,
         "date": "2026-11-26"
       },
       {
-        "count": 1410,
-        "total_likes": 9691,
+        "count": 1878,
+        "total_likes": 19003,
         "volume_counts": {
-          "positive": 122,
-          "mixed": 45,
-          "neutral": 1059,
-          "negative": 184
+          "positive": 161,
+          "mixed": 59,
+          "neutral": 1405,
+          "negative": 253
         },
         "volume_pct": {
-          "positive": 8.65,
-          "mixed": 3.19,
-          "neutral": 75.11,
-          "negative": 13.05
+          "positive": 8.57,
+          "mixed": 3.14,
+          "neutral": 74.81,
+          "negative": 13.47
         },
         "weighted_pct": {
-          "positive": 12.28,
-          "mixed": 2.68,
-          "neutral": 72.33,
-          "negative": 12.72
+          "positive": 8.04,
+          "mixed": 2.4,
+          "neutral": 71.38,
+          "negative": 18.18
         },
-        "opinionated_pos_rate_vol": 34.76,
-        "opinionated_neg_rate_vol": 52.42,
-        "opinionated_pos_rate_wt": 44.37,
-        "opinionated_neg_rate_wt": 45.96,
+        "opinionated_pos_rate_vol": 34.04,
+        "opinionated_neg_rate_vol": 53.49,
+        "opinionated_pos_rate_wt": 28.09,
+        "opinionated_neg_rate_wt": 63.53,
         "date": "2026-11-27"
       },
       {
-        "count": 473,
-        "total_likes": 1559,
+        "count": 1355,
+        "total_likes": 16186,
         "volume_counts": {
-          "positive": 36,
-          "mixed": 17,
-          "neutral": 368,
-          "negative": 52
+          "positive": 130,
+          "mixed": 50,
+          "neutral": 1001,
+          "negative": 174
         },
         "volume_pct": {
-          "positive": 7.61,
-          "mixed": 3.59,
-          "neutral": 77.8,
-          "negative": 10.99
+          "positive": 9.59,
+          "mixed": 3.69,
+          "neutral": 73.87,
+          "negative": 12.84
         },
         "weighted_pct": {
-          "positive": 4.08,
-          "mixed": 1.28,
-          "neutral": 84.79,
-          "negative": 9.84
+          "positive": 6.44,
+          "mixed": 3.27,
+          "neutral": 76.3,
+          "negative": 14.0
         },
-        "opinionated_pos_rate_vol": 34.29,
-        "opinionated_neg_rate_vol": 49.52,
-        "opinionated_pos_rate_wt": 26.86,
-        "opinionated_neg_rate_wt": 64.72,
+        "opinionated_pos_rate_vol": 36.72,
+        "opinionated_neg_rate_vol": 49.15,
+        "opinionated_pos_rate_wt": 27.18,
+        "opinionated_neg_rate_wt": 59.04,
         "date": "2026-11-28"
       },
       {
-        "count": 1583,
-        "total_likes": 11162,
+        "count": 2376,
+        "total_likes": 15058,
         "volume_counts": {
-          "positive": 268,
-          "mixed": 49,
-          "neutral": 1148,
-          "negative": 118
+          "positive": 352,
+          "mixed": 77,
+          "neutral": 1744,
+          "negative": 203
         },
         "volume_pct": {
-          "positive": 16.93,
-          "mixed": 3.1,
-          "neutral": 72.52,
-          "negative": 7.45
+          "positive": 14.81,
+          "mixed": 3.24,
+          "neutral": 73.4,
+          "negative": 8.54
         },
         "weighted_pct": {
-          "positive": 22.32,
-          "mixed": 3.26,
-          "neutral": 68.21,
-          "negative": 6.21
+          "positive": 18.7,
+          "mixed": 2.95,
+          "neutral": 70.79,
+          "negative": 7.56
         },
-        "opinionated_pos_rate_vol": 61.61,
-        "opinionated_neg_rate_vol": 27.13,
-        "opinionated_pos_rate_wt": 70.21,
-        "opinionated_neg_rate_wt": 19.52,
+        "opinionated_pos_rate_vol": 55.7,
+        "opinionated_neg_rate_vol": 32.12,
+        "opinionated_pos_rate_wt": 64.03,
+        "opinionated_neg_rate_wt": 25.88,
         "date": "2026-11-29"
       },
       {
-        "count": 391,
-        "total_likes": 1158,
+        "count": 540,
+        "total_likes": 1249,
         "volume_counts": {
-          "positive": 63,
-          "mixed": 22,
-          "neutral": 277,
-          "negative": 29
+          "positive": 78,
+          "mixed": 25,
+          "neutral": 391,
+          "negative": 46
         },
         "volume_pct": {
-          "positive": 16.11,
-          "mixed": 5.63,
-          "neutral": 70.84,
-          "negative": 7.42
+          "positive": 14.44,
+          "mixed": 4.63,
+          "neutral": 72.41,
+          "negative": 8.52
         },
         "weighted_pct": {
-          "positive": 17.95,
-          "mixed": 7.88,
-          "neutral": 68.69,
-          "negative": 5.49
+          "positive": 16.83,
+          "mixed": 7.04,
+          "neutral": 70.1,
+          "negative": 6.04
         },
-        "opinionated_pos_rate_vol": 55.26,
-        "opinionated_neg_rate_vol": 25.44,
-        "opinionated_pos_rate_wt": 57.32,
-        "opinionated_neg_rate_wt": 17.53,
+        "opinionated_pos_rate_vol": 52.35,
+        "opinionated_neg_rate_vol": 30.87,
+        "opinionated_pos_rate_wt": 56.26,
+        "opinionated_neg_rate_wt": 20.19,
         "date": "2026-11-30"
       }
     ],
     "youtube": [
       {
-        "count": 2543,
-        "total_likes": 335848,
+        "count": 6504,
+        "total_likes": 514874,
         "volume_counts": {
-          "positive": 69,
-          "mixed": 5,
-          "neutral": 2314,
-          "negative": 155
+          "positive": 244,
+          "mixed": 22,
+          "neutral": 5747,
+          "negative": 491
         },
         "volume_pct": {
-          "positive": 2.71,
-          "mixed": 0.2,
-          "neutral": 90.99,
-          "negative": 6.1
+          "positive": 3.75,
+          "mixed": 0.34,
+          "neutral": 88.36,
+          "negative": 7.55
         },
         "weighted_pct": {
-          "positive": 4.83,
-          "mixed": 0.03,
-          "neutral": 94.52,
-          "negative": 0.62
+          "positive": 6.35,
+          "mixed": 0.04,
+          "neutral": 91.97,
+          "negative": 1.65
         },
-        "opinionated_pos_rate_vol": 30.13,
-        "opinionated_neg_rate_vol": 67.69,
-        "opinionated_pos_rate_wt": 88.2,
-        "opinionated_neg_rate_wt": 11.31,
+        "opinionated_pos_rate_vol": 32.23,
+        "opinionated_neg_rate_vol": 64.86,
+        "opinionated_pos_rate_wt": 78.98,
+        "opinionated_neg_rate_wt": 20.58,
         "date": "2026-11-18"
       },
       {
-        "count": 2641,
-        "total_likes": 28691,
+        "count": 6197,
+        "total_likes": 144641,
         "volume_counts": {
-          "positive": 141,
-          "mixed": 20,
-          "neutral": 2141,
-          "negative": 339
+          "positive": 294,
+          "mixed": 51,
+          "neutral": 5220,
+          "negative": 632
         },
         "volume_pct": {
-          "positive": 5.34,
-          "mixed": 0.76,
-          "neutral": 81.07,
-          "negative": 12.84
+          "positive": 4.74,
+          "mixed": 0.82,
+          "neutral": 84.23,
+          "negative": 10.2
         },
         "weighted_pct": {
-          "positive": 1.71,
-          "mixed": 0.23,
-          "neutral": 91.81,
-          "negative": 6.25
+          "positive": 3.6,
+          "mixed": 0.24,
+          "neutral": 88.14,
+          "negative": 8.02
         },
-        "opinionated_pos_rate_vol": 28.2,
-        "opinionated_neg_rate_vol": 67.8,
-        "opinionated_pos_rate_wt": 20.89,
-        "opinionated_neg_rate_wt": 76.34,
+        "opinionated_pos_rate_vol": 30.09,
+        "opinionated_neg_rate_vol": 64.69,
+        "opinionated_pos_rate_wt": 30.39,
+        "opinionated_neg_rate_wt": 67.61,
         "date": "2026-11-19"
       },
       {
-        "count": 3392,
-        "total_likes": 363206,
+        "count": 6186,
+        "total_likes": 373523,
         "volume_counts": {
-          "positive": 126,
-          "mixed": 23,
-          "neutral": 2888,
-          "negative": 355
+          "positive": 266,
+          "mixed": 47,
+          "neutral": 5240,
+          "negative": 633
         },
         "volume_pct": {
-          "positive": 3.71,
-          "mixed": 0.68,
-          "neutral": 85.14,
-          "negative": 10.47
+          "positive": 4.3,
+          "mixed": 0.76,
+          "neutral": 84.71,
+          "negative": 10.23
         },
         "weighted_pct": {
-          "positive": 0.62,
-          "mixed": 0.06,
-          "neutral": 96.83,
-          "negative": 2.5
+          "positive": 0.7,
+          "mixed": 0.19,
+          "neutral": 96.49,
+          "negative": 2.62
         },
-        "opinionated_pos_rate_vol": 25.0,
-        "opinionated_neg_rate_vol": 70.44,
-        "opinionated_pos_rate_wt": 19.39,
-        "opinionated_neg_rate_wt": 78.81,
+        "opinionated_pos_rate_vol": 28.12,
+        "opinionated_neg_rate_vol": 66.91,
+        "opinionated_pos_rate_wt": 20.01,
+        "opinionated_neg_rate_wt": 74.65,
         "date": "2026-11-20"
       },
       {
-        "count": 2944,
-        "total_likes": 146813,
+        "count": 4658,
+        "total_likes": 182327,
         "volume_counts": {
-          "positive": 102,
-          "mixed": 23,
-          "neutral": 2461,
-          "negative": 358
+          "positive": 205,
+          "mixed": 45,
+          "neutral": 3845,
+          "negative": 563
         },
         "volume_pct": {
-          "positive": 3.46,
-          "mixed": 0.78,
-          "neutral": 83.59,
-          "negative": 12.16
+          "positive": 4.4,
+          "mixed": 0.97,
+          "neutral": 82.55,
+          "negative": 12.09
         },
         "weighted_pct": {
-          "positive": 0.5,
-          "mixed": 0.13,
-          "neutral": 82.18,
-          "negative": 17.19
+          "positive": 0.6,
+          "mixed": 0.16,
+          "neutral": 85.11,
+          "negative": 14.12
         },
-        "opinionated_pos_rate_vol": 21.12,
-        "opinionated_neg_rate_vol": 74.12,
-        "opinionated_pos_rate_wt": 2.83,
-        "opinionated_neg_rate_wt": 96.46,
+        "opinionated_pos_rate_vol": 25.22,
+        "opinionated_neg_rate_vol": 69.25,
+        "opinionated_pos_rate_wt": 4.06,
+        "opinionated_neg_rate_wt": 94.85,
         "date": "2026-11-21"
       },
       {
-        "count": 1660,
-        "total_likes": 30094,
+        "count": 3401,
+        "total_likes": 66057,
         "volume_counts": {
-          "positive": 98,
-          "mixed": 13,
-          "neutral": 1347,
-          "negative": 202
+          "positive": 193,
+          "mixed": 36,
+          "neutral": 2826,
+          "negative": 346
         },
         "volume_pct": {
-          "positive": 5.9,
-          "mixed": 0.78,
-          "neutral": 81.14,
-          "negative": 12.17
+          "positive": 5.67,
+          "mixed": 1.06,
+          "neutral": 83.09,
+          "negative": 10.17
         },
         "weighted_pct": {
-          "positive": 12.98,
-          "mixed": 0.71,
-          "neutral": 80.79,
-          "negative": 5.51
+          "positive": 14.74,
+          "mixed": 0.41,
+          "neutral": 80.98,
+          "negative": 3.87
         },
-        "opinionated_pos_rate_vol": 31.31,
-        "opinionated_neg_rate_vol": 64.54,
-        "opinionated_pos_rate_wt": 67.58,
-        "opinionated_neg_rate_wt": 28.71,
+        "opinionated_pos_rate_vol": 33.57,
+        "opinionated_neg_rate_vol": 60.17,
+        "opinionated_pos_rate_wt": 77.5,
+        "opinionated_neg_rate_wt": 20.34,
         "date": "2026-11-22"
       },
       {
-        "count": 2501,
-        "total_likes": 7751,
+        "count": 5171,
+        "total_likes": 119715,
         "volume_counts": {
-          "positive": 189,
-          "mixed": 43,
-          "neutral": 1877,
-          "negative": 392
+          "positive": 317,
+          "mixed": 69,
+          "neutral": 4124,
+          "negative": 661
         },
         "volume_pct": {
-          "positive": 7.56,
-          "mixed": 1.72,
-          "neutral": 75.05,
-          "negative": 15.67
+          "positive": 6.13,
+          "mixed": 1.33,
+          "neutral": 79.75,
+          "negative": 12.78
         },
         "weighted_pct": {
-          "positive": 5.35,
-          "mixed": 1.66,
-          "neutral": 84.44,
-          "negative": 8.55
+          "positive": 0.81,
+          "mixed": 0.21,
+          "neutral": 91.06,
+          "negative": 7.92
         },
-        "opinionated_pos_rate_vol": 30.29,
-        "opinionated_neg_rate_vol": 62.82,
-        "opinionated_pos_rate_wt": 34.36,
-        "opinionated_neg_rate_wt": 54.98,
+        "opinionated_pos_rate_vol": 30.28,
+        "opinionated_neg_rate_vol": 63.13,
+        "opinionated_pos_rate_wt": 9.11,
+        "opinionated_neg_rate_wt": 88.56,
         "date": "2026-11-23"
       },
       {
-        "count": 2473,
-        "total_likes": 24000,
+        "count": 4722,
+        "total_likes": 35883,
         "volume_counts": {
-          "positive": 106,
-          "mixed": 44,
-          "neutral": 2057,
-          "negative": 266
+          "positive": 219,
+          "mixed": 80,
+          "neutral": 3890,
+          "negative": 533
         },
         "volume_pct": {
-          "positive": 4.29,
-          "mixed": 1.78,
-          "neutral": 83.18,
-          "negative": 10.76
+          "positive": 4.64,
+          "mixed": 1.69,
+          "neutral": 82.38,
+          "negative": 11.29
         },
         "weighted_pct": {
-          "positive": 1.28,
+          "positive": 1.45,
           "mixed": 0.32,
-          "neutral": 93.63,
-          "negative": 4.77
+          "neutral": 93.61,
+          "negative": 4.62
         },
-        "opinionated_pos_rate_vol": 25.48,
-        "opinionated_neg_rate_vol": 63.94,
-        "opinionated_pos_rate_wt": 20.09,
-        "opinionated_neg_rate_wt": 74.81,
+        "opinionated_pos_rate_vol": 26.32,
+        "opinionated_neg_rate_vol": 64.06,
+        "opinionated_pos_rate_wt": 22.73,
+        "opinionated_neg_rate_wt": 72.3,
         "date": "2026-11-24"
       },
       {
-        "count": 1704,
-        "total_likes": 27197,
+        "count": 3196,
+        "total_likes": 28768,
         "volume_counts": {
-          "positive": 85,
-          "mixed": 9,
-          "neutral": 1434,
-          "negative": 176
+          "positive": 150,
+          "mixed": 20,
+          "neutral": 2702,
+          "negative": 324
         },
         "volume_pct": {
-          "positive": 4.99,
-          "mixed": 0.53,
-          "neutral": 84.15,
-          "negative": 10.33
+          "positive": 4.69,
+          "mixed": 0.63,
+          "neutral": 84.54,
+          "negative": 10.14
         },
         "weighted_pct": {
-          "positive": 5.24,
-          "mixed": 0.06,
-          "neutral": 90.41,
-          "negative": 4.29
+          "positive": 5.03,
+          "mixed": 0.13,
+          "neutral": 90.24,
+          "negative": 4.61
         },
-        "opinionated_pos_rate_vol": 31.48,
-        "opinionated_neg_rate_vol": 65.19,
-        "opinionated_pos_rate_wt": 54.64,
-        "opinionated_neg_rate_wt": 44.79,
+        "opinionated_pos_rate_vol": 30.36,
+        "opinionated_neg_rate_vol": 65.59,
+        "opinionated_pos_rate_wt": 51.51,
+        "opinionated_neg_rate_wt": 47.21,
         "date": "2026-11-25"
       },
       {
-        "count": 1199,
-        "total_likes": 1974,
+        "count": 2215,
+        "total_likes": 66317,
         "volume_counts": {
-          "positive": 81,
-          "mixed": 13,
-          "neutral": 952,
-          "negative": 153
+          "positive": 132,
+          "mixed": 19,
+          "neutral": 1828,
+          "negative": 236
         },
         "volume_pct": {
-          "positive": 6.76,
-          "mixed": 1.08,
-          "neutral": 79.4,
-          "negative": 12.76
+          "positive": 5.96,
+          "mixed": 0.86,
+          "neutral": 82.53,
+          "negative": 10.65
         },
         "weighted_pct": {
-          "positive": 5.01,
-          "mixed": 0.79,
-          "neutral": 73.53,
-          "negative": 20.67
+          "positive": 0.61,
+          "mixed": 0.05,
+          "neutral": 98.08,
+          "negative": 1.27
         },
-        "opinionated_pos_rate_vol": 32.79,
-        "opinionated_neg_rate_vol": 61.94,
-        "opinionated_pos_rate_wt": 18.93,
-        "opinionated_neg_rate_wt": 78.1,
+        "opinionated_pos_rate_vol": 34.11,
+        "opinionated_neg_rate_vol": 60.98,
+        "opinionated_pos_rate_wt": 31.61,
+        "opinionated_neg_rate_wt": 66.03,
         "date": "2026-11-26"
       },
       {
-        "count": 1569,
-        "total_likes": 21286,
+        "count": 2493,
+        "total_likes": 24609,
         "volume_counts": {
-          "positive": 64,
-          "mixed": 16,
-          "neutral": 1377,
-          "negative": 112
+          "positive": 118,
+          "mixed": 37,
+          "neutral": 2125,
+          "negative": 213
         },
         "volume_pct": {
-          "positive": 4.08,
-          "mixed": 1.02,
-          "neutral": 87.76,
-          "negative": 7.14
+          "positive": 4.73,
+          "mixed": 1.48,
+          "neutral": 85.24,
+          "negative": 8.54
         },
         "weighted_pct": {
-          "positive": 11.94,
-          "mixed": 0.14,
-          "neutral": 84.15,
-          "negative": 3.76
+          "positive": 10.32,
+          "mixed": 0.2,
+          "neutral": 85.78,
+          "negative": 3.7
         },
-        "opinionated_pos_rate_vol": 33.33,
-        "opinionated_neg_rate_vol": 58.33,
-        "opinionated_pos_rate_wt": 75.37,
-        "opinionated_neg_rate_wt": 23.74,
+        "opinionated_pos_rate_vol": 32.07,
+        "opinionated_neg_rate_vol": 57.88,
+        "opinionated_pos_rate_wt": 72.53,
+        "opinionated_neg_rate_wt": 26.04,
         "date": "2026-11-27"
       },
       {
-        "count": 1089,
-        "total_likes": 786,
+        "count": 1639,
+        "total_likes": 1097,
         "volume_counts": {
-          "positive": 57,
-          "mixed": 8,
-          "neutral": 946,
-          "negative": 78
+          "positive": 100,
+          "mixed": 16,
+          "neutral": 1393,
+          "negative": 130
         },
         "volume_pct": {
-          "positive": 5.23,
-          "mixed": 0.73,
-          "neutral": 86.87,
-          "negative": 7.16
+          "positive": 6.1,
+          "mixed": 0.98,
+          "neutral": 84.99,
+          "negative": 7.93
         },
         "weighted_pct": {
-          "positive": 4.11,
-          "mixed": 0.75,
-          "neutral": 88.69,
-          "negative": 6.45
+          "positive": 6.21,
+          "mixed": 0.99,
+          "neutral": 86.22,
+          "negative": 6.58
         },
-        "opinionated_pos_rate_vol": 39.86,
-        "opinionated_neg_rate_vol": 54.55,
-        "opinionated_pos_rate_wt": 36.32,
-        "opinionated_neg_rate_wt": 57.08,
+        "opinionated_pos_rate_vol": 40.65,
+        "opinionated_neg_rate_vol": 52.85,
+        "opinionated_pos_rate_wt": 45.09,
+        "opinionated_neg_rate_wt": 47.75,
         "date": "2026-11-28"
       },
       {
-        "count": 717,
-        "total_likes": 265,
+        "count": 1617,
+        "total_likes": 3144,
         "volume_counts": {
-          "positive": 36,
-          "mixed": 7,
-          "neutral": 601,
-          "negative": 73
+          "positive": 156,
+          "mixed": 34,
+          "neutral": 1283,
+          "negative": 144
         },
         "volume_pct": {
-          "positive": 5.02,
-          "mixed": 0.98,
-          "neutral": 83.82,
-          "negative": 10.18
+          "positive": 9.65,
+          "mixed": 2.1,
+          "neutral": 79.34,
+          "negative": 8.91
         },
         "weighted_pct": {
-          "positive": 5.3,
-          "mixed": 1.02,
-          "neutral": 82.08,
-          "negative": 11.61
+          "positive": 8.15,
+          "mixed": 2.5,
+          "neutral": 84.35,
+          "negative": 5.0
         },
-        "opinionated_pos_rate_vol": 31.03,
-        "opinionated_neg_rate_vol": 62.93,
-        "opinionated_pos_rate_wt": 29.55,
-        "opinionated_neg_rate_wt": 64.77,
+        "opinionated_pos_rate_vol": 46.71,
+        "opinionated_neg_rate_vol": 43.11,
+        "opinionated_pos_rate_wt": 52.08,
+        "opinionated_neg_rate_wt": 31.95,
         "date": "2026-11-29"
       },
       {
-        "count": 78,
-        "total_likes": 7,
+        "count": 177,
+        "total_likes": 18,
         "volume_counts": {
-          "positive": 4,
-          "mixed": 0,
-          "neutral": 67,
-          "negative": 7
+          "positive": 10,
+          "mixed": 3,
+          "neutral": 141,
+          "negative": 23
         },
         "volume_pct": {
-          "positive": 5.13,
-          "mixed": 0.0,
-          "neutral": 85.9,
-          "negative": 8.97
+          "positive": 5.65,
+          "mixed": 1.69,
+          "neutral": 79.66,
+          "negative": 12.99
         },
         "weighted_pct": {
-          "positive": 4.71,
-          "mixed": 0.0,
-          "neutral": 85.88,
-          "negative": 9.41
+          "positive": 5.64,
+          "mixed": 1.54,
+          "neutral": 79.49,
+          "negative": 13.33
         },
-        "opinionated_pos_rate_vol": 36.36,
-        "opinionated_neg_rate_vol": 63.64,
-        "opinionated_pos_rate_wt": 33.33,
-        "opinionated_neg_rate_wt": 66.67,
+        "opinionated_pos_rate_vol": 27.78,
+        "opinionated_neg_rate_vol": 63.89,
+        "opinionated_pos_rate_wt": 27.5,
+        "opinionated_neg_rate_wt": 65.0,
         "date": "2026-11-30"
       }
     ]
@@ -2142,1200 +2194,1210 @@
   "who_is_fighting": {
     "by_player_identity_overall": {
       "unspecified": {
-        "count": 52210,
-        "total_likes": 1498092,
+        "count": 90839,
+        "total_likes": 2319834,
         "volume_counts": {
-          "positive": 3405,
-          "mixed": 756,
-          "neutral": 42547,
-          "negative": 5502
+          "positive": 5680,
+          "mixed": 1266,
+          "neutral": 74430,
+          "negative": 9463
         },
         "volume_pct": {
-          "positive": 6.52,
-          "mixed": 1.45,
-          "neutral": 81.49,
-          "negative": 10.54
+          "positive": 6.25,
+          "mixed": 1.39,
+          "neutral": 81.94,
+          "negative": 10.42
         },
         "weighted_pct": {
-          "positive": 4.92,
-          "mixed": 0.72,
-          "neutral": 87.23,
-          "negative": 7.12
+          "positive": 5.29,
+          "mixed": 0.71,
+          "neutral": 86.74,
+          "negative": 7.26
         },
-        "opinionated_pos_rate_vol": 35.24,
-        "opinionated_neg_rate_vol": 56.94,
-        "opinionated_pos_rate_wt": 38.53,
-        "opinionated_neg_rate_wt": 55.8
+        "opinionated_pos_rate_vol": 34.62,
+        "opinionated_neg_rate_vol": 57.67,
+        "opinionated_pos_rate_wt": 39.89,
+        "opinionated_neg_rate_wt": 54.73
       },
       "hands_on_player": {
-        "count": 1348,
-        "total_likes": 18540,
+        "count": 2028,
+        "total_likes": 22755,
         "volume_counts": {
-          "positive": 271,
-          "mixed": 91,
-          "neutral": 767,
-          "negative": 219
+          "positive": 379,
+          "mixed": 128,
+          "neutral": 1155,
+          "negative": 366
         },
         "volume_pct": {
-          "positive": 20.1,
-          "mixed": 6.75,
-          "neutral": 56.9,
-          "negative": 16.25
+          "positive": 18.69,
+          "mixed": 6.31,
+          "neutral": 56.95,
+          "negative": 18.05
         },
         "weighted_pct": {
-          "positive": 22.8,
-          "mixed": 3.97,
-          "neutral": 59.3,
-          "negative": 13.93
+          "positive": 20.84,
+          "mixed": 4.33,
+          "neutral": 58.69,
+          "negative": 16.14
         },
-        "opinionated_pos_rate_vol": 46.64,
-        "opinionated_neg_rate_vol": 37.69,
-        "opinionated_pos_rate_wt": 56.02,
-        "opinionated_neg_rate_wt": 34.22
+        "opinionated_pos_rate_vol": 43.41,
+        "opinionated_neg_rate_vol": 41.92,
+        "opinionated_pos_rate_wt": 50.46,
+        "opinionated_neg_rate_wt": 39.06
       },
       "cloud_viewer": {
-        "count": 473,
-        "total_likes": 5755,
+        "count": 760,
+        "total_likes": 9201,
         "volume_counts": {
-          "positive": 54,
-          "mixed": 22,
-          "neutral": 324,
-          "negative": 73
+          "positive": 82,
+          "mixed": 35,
+          "neutral": 518,
+          "negative": 125
         },
         "volume_pct": {
-          "positive": 11.42,
-          "mixed": 4.65,
-          "neutral": 68.5,
-          "negative": 15.43
+          "positive": 10.79,
+          "mixed": 4.61,
+          "neutral": 68.16,
+          "negative": 16.45
         },
         "weighted_pct": {
-          "positive": 5.88,
-          "mixed": 5.14,
-          "neutral": 79.19,
-          "negative": 9.79
+          "positive": 9.63,
+          "mixed": 9.26,
+          "neutral": 67.37,
+          "negative": 13.74
         },
-        "opinionated_pos_rate_vol": 36.24,
-        "opinionated_neg_rate_vol": 48.99,
-        "opinionated_pos_rate_wt": 28.24,
-        "opinionated_neg_rate_wt": 47.07
+        "opinionated_pos_rate_vol": 33.88,
+        "opinionated_neg_rate_vol": 51.65,
+        "opinionated_pos_rate_wt": 29.51,
+        "opinionated_neg_rate_wt": 42.12
       },
       "pc_waiter": {
-        "count": 460,
-        "total_likes": 4836,
+        "count": 693,
+        "total_likes": 6006,
         "volume_counts": {
-          "positive": 40,
-          "mixed": 6,
-          "neutral": 357,
-          "negative": 57
+          "positive": 57,
+          "mixed": 10,
+          "neutral": 526,
+          "negative": 100
         },
         "volume_pct": {
-          "positive": 8.7,
-          "mixed": 1.3,
-          "neutral": 77.61,
-          "negative": 12.39
+          "positive": 8.23,
+          "mixed": 1.44,
+          "neutral": 75.9,
+          "negative": 14.43
         },
         "weighted_pct": {
-          "positive": 5.14,
-          "mixed": 0.81,
-          "neutral": 87.56,
-          "negative": 6.5
+          "positive": 4.55,
+          "mixed": 2.05,
+          "neutral": 85.83,
+          "negative": 7.57
         },
-        "opinionated_pos_rate_vol": 38.83,
-        "opinionated_neg_rate_vol": 55.34,
-        "opinionated_pos_rate_wt": 41.27,
-        "opinionated_neg_rate_wt": 52.2
+        "opinionated_pos_rate_vol": 34.13,
+        "opinionated_neg_rate_vol": 59.88,
+        "opinionated_pos_rate_wt": 32.14,
+        "opinionated_neg_rate_wt": 53.42
       }
     },
     "by_player_identity_bilibili": {
       "unspecified": {
-        "count": 28440,
-        "total_likes": 521504,
+        "count": 43727,
+        "total_likes": 770746,
         "volume_counts": {
-          "positive": 2348,
-          "mixed": 556,
-          "neutral": 22595,
-          "negative": 2941
+          "positive": 3417,
+          "mixed": 828,
+          "neutral": 34780,
+          "negative": 4702
         },
         "volume_pct": {
-          "positive": 8.26,
-          "mixed": 1.95,
-          "neutral": 79.45,
-          "negative": 10.34
+          "positive": 7.81,
+          "mixed": 1.89,
+          "neutral": 79.54,
+          "negative": 10.75
         },
         "weighted_pct": {
-          "positive": 8.74,
-          "mixed": 1.84,
-          "neutral": 77.6,
-          "negative": 11.81
+          "positive": 8.51,
+          "mixed": 1.82,
+          "neutral": 77.37,
+          "negative": 12.31
         },
-        "opinionated_pos_rate_vol": 40.17,
-        "opinionated_neg_rate_vol": 50.32,
-        "opinionated_pos_rate_wt": 39.02,
-        "opinionated_neg_rate_wt": 52.74
+        "opinionated_pos_rate_vol": 38.19,
+        "opinionated_neg_rate_vol": 52.55,
+        "opinionated_pos_rate_wt": 37.6,
+        "opinionated_neg_rate_wt": 54.38
       },
       "hands_on_player": {
-        "count": 784,
-        "total_likes": 10266,
+        "count": 1232,
+        "total_likes": 14078,
         "volume_counts": {
-          "positive": 180,
-          "mixed": 70,
-          "neutral": 394,
-          "negative": 140
+          "positive": 257,
+          "mixed": 93,
+          "neutral": 648,
+          "negative": 234
         },
         "volume_pct": {
-          "positive": 22.96,
-          "mixed": 8.93,
-          "neutral": 50.26,
-          "negative": 17.86
+          "positive": 20.86,
+          "mixed": 7.55,
+          "neutral": 52.6,
+          "negative": 18.99
         },
         "weighted_pct": {
-          "positive": 30.1,
-          "mixed": 6.74,
-          "neutral": 41.17,
-          "negative": 21.99
+          "positive": 25.33,
+          "mixed": 6.41,
+          "neutral": 45.34,
+          "negative": 22.92
         },
-        "opinionated_pos_rate_vol": 46.15,
-        "opinionated_neg_rate_vol": 35.9,
-        "opinionated_pos_rate_wt": 51.16,
-        "opinionated_neg_rate_wt": 37.38
+        "opinionated_pos_rate_vol": 44.01,
+        "opinionated_neg_rate_vol": 40.07,
+        "opinionated_pos_rate_wt": 46.34,
+        "opinionated_neg_rate_wt": 41.93
       },
       "cloud_viewer": {
-        "count": 399,
-        "total_likes": 5531,
+        "count": 639,
+        "total_likes": 8856,
         "volume_counts": {
-          "positive": 49,
-          "mixed": 21,
-          "neutral": 267,
-          "negative": 62
+          "positive": 75,
+          "mixed": 31,
+          "neutral": 423,
+          "negative": 110
         },
         "volume_pct": {
-          "positive": 12.28,
-          "mixed": 5.26,
-          "neutral": 66.92,
-          "negative": 15.54
+          "positive": 11.74,
+          "mixed": 4.85,
+          "neutral": 66.2,
+          "negative": 17.21
         },
         "weighted_pct": {
-          "positive": 5.4,
-          "mixed": 5.35,
-          "neutral": 79.44,
-          "negative": 9.81
+          "positive": 9.57,
+          "mixed": 9.65,
+          "neutral": 66.81,
+          "negative": 13.97
         },
-        "opinionated_pos_rate_vol": 37.12,
-        "opinionated_neg_rate_vol": 46.97,
-        "opinionated_pos_rate_wt": 26.25,
-        "opinionated_neg_rate_wt": 47.74
+        "opinionated_pos_rate_vol": 34.72,
+        "opinionated_neg_rate_vol": 50.93,
+        "opinionated_pos_rate_wt": 28.85,
+        "opinionated_neg_rate_wt": 42.08
       },
       "pc_waiter": {
-        "count": 358,
-        "total_likes": 2004,
+        "count": 546,
+        "total_likes": 3143,
         "volume_counts": {
-          "positive": 35,
-          "mixed": 4,
-          "neutral": 277,
-          "negative": 42
+          "positive": 45,
+          "mixed": 8,
+          "neutral": 414,
+          "negative": 79
         },
         "volume_pct": {
-          "positive": 9.78,
-          "mixed": 1.12,
-          "neutral": 77.37,
-          "negative": 11.73
+          "positive": 8.24,
+          "mixed": 1.47,
+          "neutral": 75.82,
+          "negative": 14.47
         },
         "weighted_pct": {
-          "positive": 10.92,
-          "mixed": 1.74,
-          "neutral": 74.43,
-          "negative": 12.91
+          "positive": 7.7,
+          "mixed": 3.66,
+          "neutral": 76.31,
+          "negative": 12.33
         },
-        "opinionated_pos_rate_vol": 43.21,
-        "opinionated_neg_rate_vol": 51.85,
-        "opinionated_pos_rate_wt": 42.72,
-        "opinionated_neg_rate_wt": 50.5
+        "opinionated_pos_rate_vol": 34.09,
+        "opinionated_neg_rate_vol": 59.85,
+        "opinionated_pos_rate_wt": 32.49,
+        "opinionated_neg_rate_wt": 52.06
       }
     },
     "by_player_identity_youtube": {
       "unspecified": {
-        "count": 23770,
-        "total_likes": 976588,
+        "count": 47112,
+        "total_likes": 1549088,
         "volume_counts": {
-          "positive": 1057,
-          "mixed": 200,
-          "neutral": 19952,
-          "negative": 2561
+          "positive": 2263,
+          "mixed": 438,
+          "neutral": 39650,
+          "negative": 4761
         },
         "volume_pct": {
-          "positive": 4.45,
-          "mixed": 0.84,
-          "neutral": 83.94,
-          "negative": 10.77
+          "positive": 4.8,
+          "mixed": 0.93,
+          "neutral": 84.16,
+          "negative": 10.11
         },
         "weighted_pct": {
-          "positive": 2.82,
-          "mixed": 0.11,
-          "neutral": 92.53,
-          "negative": 4.54
+          "positive": 3.65,
+          "mixed": 0.15,
+          "neutral": 91.52,
+          "negative": 4.68
         },
-        "opinionated_pos_rate_vol": 27.68,
-        "opinionated_neg_rate_vol": 67.08,
-        "opinionated_pos_rate_wt": 37.71,
-        "opinionated_neg_rate_wt": 60.83
+        "opinionated_pos_rate_vol": 30.33,
+        "opinionated_neg_rate_vol": 63.8,
+        "opinionated_pos_rate_wt": 43.0,
+        "opinionated_neg_rate_wt": 55.22
       },
       "hands_on_player": {
-        "count": 564,
-        "total_likes": 8274,
+        "count": 796,
+        "total_likes": 8677,
         "volume_counts": {
-          "positive": 91,
-          "mixed": 21,
-          "neutral": 373,
-          "negative": 79
+          "positive": 122,
+          "mixed": 35,
+          "neutral": 507,
+          "negative": 132
         },
         "volume_pct": {
-          "positive": 16.13,
-          "mixed": 3.72,
-          "neutral": 66.13,
-          "negative": 14.01
+          "positive": 15.33,
+          "mixed": 4.4,
+          "neutral": 63.69,
+          "negative": 16.58
         },
         "weighted_pct": {
-          "positive": 13.68,
-          "mixed": 0.51,
-          "neutral": 81.96,
-          "negative": 3.85
+          "positive": 13.6,
+          "mixed": 0.96,
+          "neutral": 80.27,
+          "negative": 5.17
         },
-        "opinionated_pos_rate_vol": 47.64,
-        "opinionated_neg_rate_vol": 41.36,
-        "opinionated_pos_rate_wt": 75.85,
-        "opinionated_neg_rate_wt": 21.33
+        "opinionated_pos_rate_vol": 42.21,
+        "opinionated_neg_rate_vol": 45.67,
+        "opinionated_pos_rate_wt": 68.91,
+        "opinionated_neg_rate_wt": 26.22
       },
       "pc_waiter": {
-        "count": 102,
-        "total_likes": 2832,
+        "count": 147,
+        "total_likes": 2863,
         "volume_counts": {
-          "positive": 5,
+          "positive": 12,
           "mixed": 2,
-          "neutral": 80,
+          "neutral": 112,
+          "negative": 21
+        },
+        "volume_pct": {
+          "positive": 8.16,
+          "mixed": 1.36,
+          "neutral": 76.19,
+          "negative": 14.29
+        },
+        "weighted_pct": {
+          "positive": 0.7,
+          "mixed": 0.07,
+          "neutral": 97.51,
+          "negative": 1.73
+        },
+        "opinionated_pos_rate_vol": 34.29,
+        "opinionated_neg_rate_vol": 60.0,
+        "opinionated_pos_rate_wt": 28.0,
+        "opinionated_neg_rate_wt": 69.33
+      },
+      "cloud_viewer": {
+        "count": 121,
+        "total_likes": 345,
+        "volume_counts": {
+          "positive": 7,
+          "mixed": 4,
+          "neutral": 95,
           "negative": 15
         },
         "volume_pct": {
-          "positive": 4.9,
-          "mixed": 1.96,
-          "neutral": 78.43,
-          "negative": 14.71
+          "positive": 5.79,
+          "mixed": 3.31,
+          "neutral": 78.51,
+          "negative": 12.4
         },
         "weighted_pct": {
-          "positive": 0.48,
-          "mixed": 0.07,
-          "neutral": 98.13,
-          "negative": 1.33
+          "positive": 10.73,
+          "mixed": 1.29,
+          "neutral": 78.76,
+          "negative": 9.23
         },
-        "opinionated_pos_rate_vol": 22.73,
-        "opinionated_neg_rate_vol": 68.18,
-        "opinionated_pos_rate_wt": 25.45,
-        "opinionated_neg_rate_wt": 70.91
-      },
-      "cloud_viewer": {
-        "count": 74,
-        "total_likes": 224,
-        "volume_counts": {
-          "positive": 5,
-          "mixed": 1,
-          "neutral": 57,
-          "negative": 11
-        },
-        "volume_pct": {
-          "positive": 6.76,
-          "mixed": 1.35,
-          "neutral": 77.03,
-          "negative": 14.86
-        },
-        "weighted_pct": {
-          "positive": 15.44,
-          "mixed": 1.01,
-          "neutral": 74.16,
-          "negative": 9.4
-        },
-        "opinionated_pos_rate_vol": 29.41,
-        "opinionated_neg_rate_vol": 64.71,
-        "opinionated_pos_rate_wt": 59.74,
-        "opinionated_neg_rate_wt": 36.36
+        "opinionated_pos_rate_vol": 26.92,
+        "opinionated_neg_rate_vol": 57.69,
+        "opinionated_pos_rate_wt": 50.51,
+        "opinionated_neg_rate_wt": 43.43
       }
     },
     "by_author_activity_overall": {
       "one_off": {
-        "count": 34881,
-        "total_likes": 1097802,
+        "count": 60215,
+        "total_likes": 1672181,
         "volume_counts": {
-          "positive": 2458,
-          "mixed": 538,
-          "neutral": 28187,
-          "negative": 3698
+          "positive": 3974,
+          "mixed": 876,
+          "neutral": 49123,
+          "negative": 6242
         },
         "volume_pct": {
-          "positive": 7.05,
-          "mixed": 1.54,
-          "neutral": 80.81,
-          "negative": 10.6
+          "positive": 6.6,
+          "mixed": 1.45,
+          "neutral": 81.58,
+          "negative": 10.37
         },
         "weighted_pct": {
-          "positive": 3.64,
-          "mixed": 0.59,
-          "neutral": 89.64,
-          "negative": 6.13
+          "positive": 4.51,
+          "mixed": 0.61,
+          "neutral": 88.72,
+          "negative": 6.16
         },
-        "opinionated_pos_rate_vol": 36.72,
-        "opinionated_neg_rate_vol": 55.24,
-        "opinionated_pos_rate_wt": 35.13,
-        "opinionated_neg_rate_wt": 59.21
+        "opinionated_pos_rate_vol": 35.83,
+        "opinionated_neg_rate_vol": 56.27,
+        "opinionated_pos_rate_wt": 40.0,
+        "opinionated_neg_rate_wt": 54.63
       },
       "active": {
-        "count": 14179,
-        "total_likes": 338039,
+        "count": 23598,
+        "total_likes": 482496,
         "volume_counts": {
-          "positive": 959,
-          "mixed": 255,
-          "neutral": 11394,
-          "negative": 1571
+          "positive": 1496,
+          "mixed": 393,
+          "neutral": 19063,
+          "negative": 2646
         },
         "volume_pct": {
-          "positive": 6.76,
-          "mixed": 1.8,
-          "neutral": 80.36,
-          "negative": 11.08
+          "positive": 6.34,
+          "mixed": 1.67,
+          "neutral": 80.78,
+          "negative": 11.21
         },
         "weighted_pct": {
-          "positive": 5.37,
-          "mixed": 1.27,
-          "neutral": 84.12,
-          "negative": 9.23
+          "positive": 5.19,
+          "mixed": 1.14,
+          "neutral": 83.56,
+          "negative": 10.11
         },
-        "opinionated_pos_rate_vol": 34.43,
-        "opinionated_neg_rate_vol": 56.41,
-        "opinionated_pos_rate_wt": 33.84,
-        "opinionated_neg_rate_wt": 58.16
+        "opinionated_pos_rate_vol": 32.99,
+        "opinionated_neg_rate_vol": 58.35,
+        "opinionated_pos_rate_wt": 31.58,
+        "opinionated_neg_rate_wt": 61.5
       },
       "heavy_debater": {
-        "count": 5431,
-        "total_likes": 91382,
+        "count": 10507,
+        "total_likes": 203119,
         "volume_counts": {
-          "positive": 353,
-          "mixed": 82,
-          "neutral": 4414,
-          "negative": 582
+          "positive": 728,
+          "mixed": 170,
+          "neutral": 8443,
+          "negative": 1166
         },
         "volume_pct": {
-          "positive": 6.5,
-          "mixed": 1.51,
-          "neutral": 81.27,
-          "negative": 10.72
+          "positive": 6.93,
+          "mixed": 1.62,
+          "neutral": 80.36,
+          "negative": 11.1
         },
         "weighted_pct": {
-          "positive": 21.98,
-          "mixed": 1.32,
-          "neutral": 64.15,
-          "negative": 12.55
+          "positive": 13.81,
+          "mixed": 1.44,
+          "neutral": 74.01,
+          "negative": 10.74
         },
-        "opinionated_pos_rate_vol": 34.71,
-        "opinionated_neg_rate_vol": 57.23,
-        "opinionated_pos_rate_wt": 61.32,
-        "opinionated_neg_rate_wt": 35.01
+        "opinionated_pos_rate_vol": 35.27,
+        "opinionated_neg_rate_vol": 56.49,
+        "opinionated_pos_rate_wt": 53.14,
+        "opinionated_neg_rate_wt": 41.31
       }
     },
     "by_author_activity_bilibili": {
       "one_off": {
-        "count": 18908,
-        "total_likes": 316165,
+        "count": 27783,
+        "total_likes": 439314,
         "volume_counts": {
-          "positive": 1654,
-          "mixed": 388,
-          "neutral": 14845,
-          "negative": 2021
+          "positive": 2269,
+          "mixed": 547,
+          "neutral": 21880,
+          "negative": 3087
         },
         "volume_pct": {
-          "positive": 8.75,
-          "mixed": 2.05,
-          "neutral": 78.51,
-          "negative": 10.69
+          "positive": 8.17,
+          "mixed": 1.97,
+          "neutral": 78.75,
+          "negative": 11.11
         },
         "weighted_pct": {
-          "positive": 8.08,
-          "mixed": 1.78,
-          "neutral": 79.15,
-          "negative": 11.0
+          "positive": 8.0,
+          "mixed": 1.87,
+          "neutral": 77.94,
+          "negative": 12.18
         },
-        "opinionated_pos_rate_vol": 40.71,
-        "opinionated_neg_rate_vol": 49.74,
-        "opinionated_pos_rate_wt": 38.73,
-        "opinionated_neg_rate_wt": 52.76
+        "opinionated_pos_rate_vol": 38.44,
+        "opinionated_neg_rate_vol": 52.3,
+        "opinionated_pos_rate_wt": 36.28,
+        "opinionated_neg_rate_wt": 55.22
       },
       "active": {
-        "count": 7667,
-        "total_likes": 155087,
+        "count": 11767,
+        "total_likes": 222192,
         "volume_counts": {
-          "positive": 677,
-          "mixed": 203,
-          "neutral": 5958,
-          "negative": 829
+          "positive": 966,
+          "mixed": 283,
+          "neutral": 9199,
+          "negative": 1319
         },
         "volume_pct": {
-          "positive": 8.83,
-          "mixed": 2.65,
-          "neutral": 77.71,
-          "negative": 10.81
+          "positive": 8.21,
+          "mixed": 2.41,
+          "neutral": 78.18,
+          "negative": 11.21
         },
         "weighted_pct": {
-          "positive": 9.73,
-          "mixed": 2.51,
-          "neutral": 75.04,
-          "negative": 12.73
+          "positive": 9.38,
+          "mixed": 2.2,
+          "neutral": 76.29,
+          "negative": 12.12
         },
-        "opinionated_pos_rate_vol": 39.61,
-        "opinionated_neg_rate_vol": 48.51,
-        "opinionated_pos_rate_wt": 38.96,
-        "opinionated_neg_rate_wt": 50.99
+        "opinionated_pos_rate_vol": 37.62,
+        "opinionated_neg_rate_vol": 51.36,
+        "opinionated_pos_rate_wt": 39.58,
+        "opinionated_neg_rate_wt": 51.13
       },
       "heavy_debater": {
-        "count": 3406,
-        "total_likes": 68053,
+        "count": 6594,
+        "total_likes": 135317,
         "volume_counts": {
-          "positive": 281,
-          "mixed": 60,
-          "neutral": 2730,
-          "negative": 335
+          "positive": 559,
+          "mixed": 130,
+          "neutral": 5186,
+          "negative": 719
         },
         "volume_pct": {
-          "positive": 8.25,
-          "mixed": 1.76,
-          "neutral": 80.15,
-          "negative": 9.84
+          "positive": 8.48,
+          "mixed": 1.97,
+          "neutral": 78.65,
+          "negative": 10.9
         },
         "weighted_pct": {
-          "positive": 12.72,
-          "mixed": 1.7,
-          "neutral": 70.6,
-          "negative": 14.99
+          "positive": 10.6,
+          "mixed": 2.06,
+          "neutral": 73.06,
+          "negative": 14.28
         },
-        "opinionated_pos_rate_vol": 41.57,
-        "opinionated_neg_rate_vol": 49.56,
-        "opinionated_pos_rate_wt": 43.25,
-        "opinionated_neg_rate_wt": 50.97
+        "opinionated_pos_rate_vol": 39.7,
+        "opinionated_neg_rate_vol": 51.07,
+        "opinionated_pos_rate_wt": 39.35,
+        "opinionated_neg_rate_wt": 53.02
       }
     },
     "by_author_activity_youtube": {
       "one_off": {
-        "count": 15973,
-        "total_likes": 781637,
+        "count": 32432,
+        "total_likes": 1232867,
         "volume_counts": {
-          "positive": 804,
-          "mixed": 150,
-          "neutral": 13342,
-          "negative": 1677
+          "positive": 1705,
+          "mixed": 329,
+          "neutral": 27243,
+          "negative": 3155
         },
         "volume_pct": {
-          "positive": 5.03,
-          "mixed": 0.94,
-          "neutral": 83.53,
-          "negative": 10.5
+          "positive": 5.26,
+          "mixed": 1.01,
+          "neutral": 84.0,
+          "negative": 9.73
         },
         "weighted_pct": {
-          "positive": 1.77,
-          "mixed": 0.09,
-          "neutral": 94.05,
-          "negative": 4.09
+          "positive": 3.22,
+          "mixed": 0.14,
+          "neutral": 92.7,
+          "negative": 3.94
         },
-        "opinionated_pos_rate_vol": 30.56,
-        "opinionated_neg_rate_vol": 63.74,
-        "opinionated_pos_rate_wt": 29.83,
-        "opinionated_neg_rate_wt": 68.72
+        "opinionated_pos_rate_vol": 32.86,
+        "opinionated_neg_rate_vol": 60.8,
+        "opinionated_pos_rate_wt": 44.14,
+        "opinionated_neg_rate_wt": 53.96
       },
       "active": {
-        "count": 6512,
-        "total_likes": 182952,
+        "count": 11831,
+        "total_likes": 260304,
         "volume_counts": {
-          "positive": 282,
-          "mixed": 52,
-          "neutral": 5436,
-          "negative": 742
+          "positive": 530,
+          "mixed": 110,
+          "neutral": 9864,
+          "negative": 1327
         },
         "volume_pct": {
-          "positive": 4.33,
-          "mixed": 0.8,
-          "neutral": 83.48,
-          "negative": 11.39
+          "positive": 4.48,
+          "mixed": 0.93,
+          "neutral": 83.37,
+          "negative": 11.22
         },
         "weighted_pct": {
-          "positive": 1.63,
-          "mixed": 0.21,
-          "neutral": 91.92,
-          "negative": 6.23
+          "positive": 1.59,
+          "mixed": 0.22,
+          "neutral": 89.81,
+          "negative": 8.38
         },
-        "opinionated_pos_rate_vol": 26.21,
-        "opinionated_neg_rate_vol": 68.96,
-        "opinionated_pos_rate_wt": 20.23,
-        "opinionated_neg_rate_wt": 77.19
+        "opinionated_pos_rate_vol": 26.94,
+        "opinionated_neg_rate_vol": 67.46,
+        "opinionated_pos_rate_wt": 15.58,
+        "opinionated_neg_rate_wt": 82.26
       },
       "heavy_debater": {
-        "count": 2025,
-        "total_likes": 23329,
+        "count": 3913,
+        "total_likes": 67802,
         "volume_counts": {
-          "positive": 72,
-          "mixed": 22,
-          "neutral": 1684,
-          "negative": 247
+          "positive": 169,
+          "mixed": 40,
+          "neutral": 3257,
+          "negative": 447
         },
         "volume_pct": {
-          "positive": 3.56,
-          "mixed": 1.09,
-          "neutral": 83.16,
-          "negative": 12.2
+          "positive": 4.32,
+          "mixed": 1.02,
+          "neutral": 83.24,
+          "negative": 11.42
         },
         "weighted_pct": {
-          "positive": 48.09,
-          "mixed": 0.24,
-          "neutral": 45.99,
-          "negative": 5.68
+          "positive": 20.17,
+          "mixed": 0.22,
+          "neutral": 75.88,
+          "negative": 3.72
         },
-        "opinionated_pos_rate_vol": 21.11,
-        "opinionated_neg_rate_vol": 72.43,
-        "opinionated_pos_rate_wt": 89.05,
-        "opinionated_neg_rate_wt": 10.52
+        "opinionated_pos_rate_vol": 25.76,
+        "opinionated_neg_rate_vol": 68.14,
+        "opinionated_pos_rate_wt": 83.63,
+        "opinionated_neg_rate_wt": 15.43
       }
     },
     "by_bili_level_tier": {
       "lv6": {
-        "count": 20614,
-        "total_likes": 390365,
+        "count": 31398,
+        "total_likes": 575788,
         "volume_counts": {
-          "positive": 1798,
-          "mixed": 492,
-          "neutral": 16082,
-          "negative": 2242
+          "positive": 2583,
+          "mixed": 708,
+          "neutral": 24470,
+          "negative": 3637
         },
         "volume_pct": {
-          "positive": 8.72,
-          "mixed": 2.39,
-          "neutral": 78.01,
-          "negative": 10.88
+          "positive": 8.23,
+          "mixed": 2.25,
+          "neutral": 77.93,
+          "negative": 11.58
         },
         "weighted_pct": {
-          "positive": 8.68,
-          "mixed": 2.18,
-          "neutral": 77.32,
-          "negative": 11.81
+          "positive": 8.17,
+          "mixed": 1.96,
+          "neutral": 77.19,
+          "negative": 12.68
         },
-        "opinionated_pos_rate_vol": 39.67,
-        "opinionated_neg_rate_vol": 49.47,
-        "opinionated_pos_rate_wt": 38.28,
-        "opinionated_neg_rate_wt": 52.08
+        "opinionated_pos_rate_vol": 37.28,
+        "opinionated_neg_rate_vol": 52.5,
+        "opinionated_pos_rate_wt": 35.84,
+        "opinionated_neg_rate_wt": 55.59
       },
       "lv4_5": {
-        "count": 7936,
-        "total_likes": 129350,
+        "count": 12717,
+        "total_likes": 195537,
         "volume_counts": {
-          "positive": 694,
-          "mixed": 137,
-          "neutral": 6304,
-          "negative": 801
+          "positive": 1045,
+          "mixed": 216,
+          "neutral": 10176,
+          "negative": 1280
         },
         "volume_pct": {
-          "positive": 8.74,
-          "mixed": 1.73,
-          "neutral": 79.44,
-          "negative": 10.09
+          "positive": 8.22,
+          "mixed": 1.7,
+          "neutral": 80.02,
+          "negative": 10.07
         },
         "weighted_pct": {
-          "positive": 9.57,
-          "mixed": 1.45,
-          "neutral": 76.54,
-          "negative": 12.44
+          "positive": 10.19,
+          "mixed": 2.18,
+          "neutral": 75.93,
+          "negative": 11.71
         },
-        "opinionated_pos_rate_vol": 42.52,
-        "opinionated_neg_rate_vol": 49.08,
-        "opinionated_pos_rate_wt": 40.79,
-        "opinionated_neg_rate_wt": 53.04
+        "opinionated_pos_rate_vol": 41.13,
+        "opinionated_neg_rate_vol": 50.37,
+        "opinionated_pos_rate_wt": 42.31,
+        "opinionated_neg_rate_wt": 48.63
       },
       "lv0_3": {
-        "count": 1431,
-        "total_likes": 19590,
+        "count": 2029,
+        "total_likes": 25498,
         "volume_counts": {
-          "positive": 120,
-          "mixed": 22,
-          "neutral": 1147,
-          "negative": 142
+          "positive": 166,
+          "mixed": 36,
+          "neutral": 1619,
+          "negative": 208
         },
         "volume_pct": {
-          "positive": 8.39,
-          "mixed": 1.54,
-          "neutral": 80.15,
-          "negative": 9.92
+          "positive": 8.18,
+          "mixed": 1.77,
+          "neutral": 79.79,
+          "negative": 10.25
         },
         "weighted_pct": {
-          "positive": 15.0,
-          "mixed": 1.36,
-          "neutral": 71.0,
-          "negative": 12.64
+          "positive": 12.82,
+          "mixed": 1.52,
+          "neutral": 70.61,
+          "negative": 15.04
         },
-        "opinionated_pos_rate_vol": 42.25,
-        "opinionated_neg_rate_vol": 50.0,
-        "opinionated_pos_rate_wt": 51.73,
-        "opinionated_neg_rate_wt": 43.6
+        "opinionated_pos_rate_vol": 40.49,
+        "opinionated_neg_rate_vol": 50.73,
+        "opinionated_pos_rate_wt": 43.64,
+        "opinionated_neg_rate_wt": 51.18
       }
     },
     "by_bili_vip": {
       "False": {
-        "count": 17602,
-        "total_likes": 320147,
+        "count": 27021,
+        "total_likes": 463902,
         "volume_counts": {
-          "positive": 1461,
-          "mixed": 355,
-          "neutral": 13942,
-          "negative": 1844
+          "positive": 2158,
+          "mixed": 530,
+          "neutral": 21443,
+          "negative": 2890
         },
         "volume_pct": {
-          "positive": 8.3,
-          "mixed": 2.02,
-          "neutral": 79.21,
-          "negative": 10.48
+          "positive": 7.99,
+          "mixed": 1.96,
+          "neutral": 79.36,
+          "negative": 10.7
         },
         "weighted_pct": {
-          "positive": 9.49,
-          "mixed": 1.52,
-          "neutral": 76.25,
-          "negative": 12.75
+          "positive": 9.07,
+          "mixed": 1.72,
+          "neutral": 76.4,
+          "negative": 12.81
         },
-        "opinionated_pos_rate_vol": 39.92,
-        "opinionated_neg_rate_vol": 50.38,
-        "opinionated_pos_rate_wt": 39.94,
-        "opinionated_neg_rate_wt": 53.67
+        "opinionated_pos_rate_vol": 38.69,
+        "opinionated_neg_rate_vol": 51.81,
+        "opinionated_pos_rate_wt": 38.44,
+        "opinionated_neg_rate_wt": 54.26
       },
       "True": {
-        "count": 12379,
-        "total_likes": 219158,
+        "count": 19123,
+        "total_likes": 332921,
         "volume_counts": {
-          "positive": 1151,
-          "mixed": 296,
-          "neutral": 9591,
-          "negative": 1341
+          "positive": 1636,
+          "mixed": 430,
+          "neutral": 14822,
+          "negative": 2235
         },
         "volume_pct": {
-          "positive": 9.3,
-          "mixed": 2.39,
-          "neutral": 77.48,
-          "negative": 10.83
+          "positive": 8.56,
+          "mixed": 2.25,
+          "neutral": 77.51,
+          "negative": 11.69
         },
         "weighted_pct": {
-          "positive": 8.61,
-          "mixed": 2.64,
-          "neutral": 77.85,
-          "negative": 10.9
+          "positive": 8.48,
+          "mixed": 2.37,
+          "neutral": 77.04,
+          "negative": 12.11
         },
-        "opinionated_pos_rate_vol": 41.28,
-        "opinionated_neg_rate_vol": 48.1,
-        "opinionated_pos_rate_wt": 38.87,
-        "opinionated_neg_rate_wt": 49.2
+        "opinionated_pos_rate_vol": 38.04,
+        "opinionated_neg_rate_vol": 51.96,
+        "opinionated_pos_rate_wt": 36.91,
+        "opinionated_neg_rate_wt": 52.75
       }
     },
     "by_reply_type_bilibili": {
       "False": {
-        "count": 19830,
-        "total_likes": 353673,
+        "count": 31316,
+        "total_likes": 526845,
         "volume_counts": {
-          "positive": 2002,
-          "mixed": 541,
-          "neutral": 14928,
-          "negative": 2359
+          "positive": 2921,
+          "mixed": 792,
+          "neutral": 23747,
+          "negative": 3856
         },
         "volume_pct": {
-          "positive": 10.1,
-          "mixed": 2.73,
-          "neutral": 75.28,
-          "negative": 11.9
+          "positive": 9.33,
+          "mixed": 2.53,
+          "neutral": 75.83,
+          "negative": 12.31
         },
         "weighted_pct": {
-          "positive": 10.68,
-          "mixed": 2.65,
-          "neutral": 72.16,
-          "negative": 14.51
+          "positive": 10.35,
+          "mixed": 2.54,
+          "neutral": 72.5,
+          "negative": 14.61
         },
-        "opinionated_pos_rate_vol": 40.84,
-        "opinionated_neg_rate_vol": 48.12,
-        "opinionated_pos_rate_wt": 38.37,
-        "opinionated_neg_rate_wt": 52.11
+        "opinionated_pos_rate_vol": 38.59,
+        "opinionated_neg_rate_vol": 50.94,
+        "opinionated_pos_rate_wt": 37.65,
+        "opinionated_neg_rate_wt": 53.11
       },
       "True": {
-        "count": 10151,
-        "total_likes": 185632,
+        "count": 14828,
+        "total_likes": 269978,
         "volume_counts": {
-          "positive": 610,
-          "mixed": 110,
-          "neutral": 8605,
-          "negative": 826
+          "positive": 873,
+          "mixed": 168,
+          "neutral": 12518,
+          "negative": 1269
         },
         "volume_pct": {
-          "positive": 6.01,
-          "mixed": 1.08,
-          "neutral": 84.77,
-          "negative": 8.14
+          "positive": 5.89,
+          "mixed": 1.13,
+          "neutral": 84.42,
+          "negative": 8.56
         },
         "weighted_pct": {
-          "positive": 6.17,
-          "mixed": 0.68,
-          "neutral": 85.94,
-          "negative": 7.2
+          "positive": 5.82,
+          "mixed": 0.93,
+          "neutral": 84.83,
+          "negative": 8.43
         },
-        "opinionated_pos_rate_vol": 39.46,
-        "opinionated_neg_rate_vol": 53.43,
-        "opinionated_pos_rate_wt": 43.89,
-        "opinionated_neg_rate_wt": 51.24
+        "opinionated_pos_rate_vol": 37.79,
+        "opinionated_neg_rate_vol": 54.94,
+        "opinionated_pos_rate_wt": 38.37,
+        "opinionated_neg_rate_wt": 55.53
       }
     },
     "by_reply_type_youtube": {
       "False": {
-        "count": 14807,
-        "total_likes": 892018,
+        "count": 31505,
+        "total_likes": 1410839,
         "volume_counts": {
-          "positive": 865,
-          "mixed": 170,
-          "neutral": 11959,
-          "negative": 1813
+          "positive": 1855,
+          "mixed": 389,
+          "neutral": 25818,
+          "negative": 3443
         },
         "volume_pct": {
-          "positive": 5.84,
-          "mixed": 1.15,
-          "neutral": 80.77,
-          "negative": 12.24
+          "positive": 5.89,
+          "mixed": 1.23,
+          "neutral": 81.95,
+          "negative": 10.93
         },
         "weighted_pct": {
-          "positive": 2.95,
-          "mixed": 0.08,
-          "neutral": 92.65,
-          "negative": 4.32
+          "positive": 3.84,
+          "mixed": 0.14,
+          "neutral": 91.52,
+          "negative": 4.5
         },
-        "opinionated_pos_rate_vol": 30.37,
-        "opinionated_neg_rate_vol": 63.66,
-        "opinionated_pos_rate_wt": 40.12,
-        "opinionated_neg_rate_wt": 58.74
+        "opinionated_pos_rate_vol": 32.62,
+        "opinionated_neg_rate_vol": 60.54,
+        "opinionated_pos_rate_wt": 45.26,
+        "opinionated_neg_rate_wt": 53.08
       },
       "True": {
-        "count": 9703,
-        "total_likes": 95900,
+        "count": 16671,
+        "total_likes": 150134,
         "volume_counts": {
-          "positive": 293,
-          "mixed": 54,
-          "neutral": 8503,
-          "negative": 853
+          "positive": 549,
+          "mixed": 90,
+          "neutral": 14546,
+          "negative": 1486
         },
         "volume_pct": {
-          "positive": 3.02,
-          "mixed": 0.56,
-          "neutral": 87.63,
-          "negative": 8.79
+          "positive": 3.29,
+          "mixed": 0.54,
+          "neutral": 87.25,
+          "negative": 8.91
         },
         "weighted_pct": {
-          "positive": 2.55,
-          "mixed": 0.36,
-          "neutral": 90.74,
-          "negative": 6.35
+          "positive": 2.52,
+          "mixed": 0.28,
+          "neutral": 90.96,
+          "negative": 6.24
         },
-        "opinionated_pos_rate_vol": 24.42,
-        "opinionated_neg_rate_vol": 71.08,
-        "opinionated_pos_rate_wt": 27.56,
-        "opinionated_neg_rate_wt": 68.55
+        "opinionated_pos_rate_vol": 25.84,
+        "opinionated_neg_rate_vol": 69.93,
+        "opinionated_pos_rate_wt": 27.9,
+        "opinionated_neg_rate_wt": 68.97
       }
     },
     "bilibili_top15_locations": {
       "广东": {
-        "count": 4534,
-        "total_likes": 82414,
+        "count": 7124,
+        "total_likes": 122054,
         "volume_counts": {
-          "positive": 387,
-          "mixed": 79,
-          "neutral": 3599,
-          "negative": 469
-        },
-        "volume_pct": {
-          "positive": 8.54,
-          "mixed": 1.74,
-          "neutral": 79.38,
-          "negative": 10.34
-        },
-        "weighted_pct": {
-          "positive": 9.57,
-          "mixed": 1.09,
-          "neutral": 79.15,
-          "negative": 10.19
-        },
-        "opinionated_pos_rate_vol": 41.39,
-        "opinionated_neg_rate_vol": 50.16,
-        "opinionated_pos_rate_wt": 45.89,
-        "opinionated_neg_rate_wt": 48.88
-      },
-      "江苏": {
-        "count": 2098,
-        "total_likes": 35864,
-        "volume_counts": {
-          "positive": 194,
-          "mixed": 55,
-          "neutral": 1606,
-          "negative": 243
-        },
-        "volume_pct": {
-          "positive": 9.25,
-          "mixed": 2.62,
-          "neutral": 76.55,
-          "negative": 11.58
-        },
-        "weighted_pct": {
-          "positive": 8.3,
-          "mixed": 1.3,
-          "neutral": 73.81,
-          "negative": 16.59
-        },
-        "opinionated_pos_rate_vol": 39.43,
-        "opinionated_neg_rate_vol": 49.39,
-        "opinionated_pos_rate_wt": 31.68,
-        "opinionated_neg_rate_wt": 63.36
-      },
-      "浙江": {
-        "count": 1884,
-        "total_likes": 28746,
-        "volume_counts": {
-          "positive": 174,
-          "mixed": 46,
-          "neutral": 1452,
-          "negative": 212
-        },
-        "volume_pct": {
-          "positive": 9.24,
-          "mixed": 2.44,
-          "neutral": 77.07,
-          "negative": 11.25
-        },
-        "weighted_pct": {
-          "positive": 11.03,
-          "mixed": 1.82,
-          "neutral": 75.17,
-          "negative": 11.99
-        },
-        "opinionated_pos_rate_vol": 40.28,
-        "opinionated_neg_rate_vol": 49.07,
-        "opinionated_pos_rate_wt": 44.4,
-        "opinionated_neg_rate_wt": 48.29
-      },
-      "四川": {
-        "count": 1673,
-        "total_likes": 34086,
-        "volume_counts": {
-          "positive": 153,
-          "mixed": 43,
-          "neutral": 1274,
-          "negative": 203
-        },
-        "volume_pct": {
-          "positive": 9.15,
-          "mixed": 2.57,
-          "neutral": 76.15,
-          "negative": 12.13
-        },
-        "weighted_pct": {
-          "positive": 9.18,
-          "mixed": 1.38,
-          "neutral": 77.59,
-          "negative": 11.85
-        },
-        "opinionated_pos_rate_vol": 38.35,
-        "opinionated_neg_rate_vol": 50.88,
-        "opinionated_pos_rate_wt": 40.98,
-        "opinionated_neg_rate_wt": 52.86
-      },
-      "山东": {
-        "count": 1644,
-        "total_likes": 34551,
-        "volume_counts": {
-          "positive": 143,
-          "mixed": 31,
-          "neutral": 1290,
-          "negative": 180
-        },
-        "volume_pct": {
-          "positive": 8.7,
-          "mixed": 1.89,
-          "neutral": 78.47,
-          "negative": 10.95
-        },
-        "weighted_pct": {
-          "positive": 12.74,
-          "mixed": 2.69,
-          "neutral": 74.18,
-          "negative": 10.39
-        },
-        "opinionated_pos_rate_vol": 40.4,
-        "opinionated_neg_rate_vol": 50.85,
-        "opinionated_pos_rate_wt": 49.35,
-        "opinionated_neg_rate_wt": 40.24
-      },
-      "上海": {
-        "count": 1587,
-        "total_likes": 27334,
-        "volume_counts": {
-          "positive": 140,
-          "mixed": 23,
-          "neutral": 1253,
-          "negative": 171
-        },
-        "volume_pct": {
-          "positive": 8.82,
-          "mixed": 1.45,
-          "neutral": 78.95,
-          "negative": 10.78
-        },
-        "weighted_pct": {
-          "positive": 7.71,
-          "mixed": 0.57,
-          "neutral": 80.64,
-          "negative": 11.08
-        },
-        "opinionated_pos_rate_vol": 41.92,
-        "opinionated_neg_rate_vol": 51.2,
-        "opinionated_pos_rate_wt": 39.85,
-        "opinionated_neg_rate_wt": 57.22
-      },
-      "北京": {
-        "count": 1165,
-        "total_likes": 16398,
-        "volume_counts": {
-          "positive": 97,
-          "mixed": 30,
-          "neutral": 898,
-          "negative": 140
-        },
-        "volume_pct": {
-          "positive": 8.33,
-          "mixed": 2.58,
-          "neutral": 77.08,
-          "negative": 12.02
-        },
-        "weighted_pct": {
-          "positive": 9.5,
-          "mixed": 2.29,
-          "neutral": 79.9,
-          "negative": 8.31
-        },
-        "opinionated_pos_rate_vol": 36.33,
-        "opinionated_neg_rate_vol": 52.43,
-        "opinionated_pos_rate_wt": 47.24,
-        "opinionated_neg_rate_wt": 41.35
-      },
-      "河南": {
-        "count": 1108,
-        "total_likes": 21217,
-        "volume_counts": {
-          "positive": 89,
-          "mixed": 20,
-          "neutral": 862,
-          "negative": 137
-        },
-        "volume_pct": {
-          "positive": 8.03,
-          "mixed": 1.81,
-          "neutral": 77.8,
-          "negative": 12.36
-        },
-        "weighted_pct": {
-          "positive": 11.8,
-          "mixed": 3.8,
-          "neutral": 54.28,
-          "negative": 30.12
-        },
-        "opinionated_pos_rate_vol": 36.18,
-        "opinionated_neg_rate_vol": 55.69,
-        "opinionated_pos_rate_wt": 25.81,
-        "opinionated_neg_rate_wt": 65.88
-      },
-      "湖北": {
-        "count": 1031,
-        "total_likes": 15830,
-        "volume_counts": {
-          "positive": 99,
-          "mixed": 24,
-          "neutral": 812,
-          "negative": 96
-        },
-        "volume_pct": {
-          "positive": 9.6,
-          "mixed": 2.33,
-          "neutral": 78.76,
-          "negative": 9.31
-        },
-        "weighted_pct": {
-          "positive": 9.6,
-          "mixed": 1.28,
-          "neutral": 82.42,
-          "negative": 6.7
-        },
-        "opinionated_pos_rate_vol": 45.21,
-        "opinionated_neg_rate_vol": 43.84,
-        "opinionated_pos_rate_wt": 54.62,
-        "opinionated_neg_rate_wt": 38.12
-      },
-      "河北": {
-        "count": 1012,
-        "total_likes": 27990,
-        "volume_counts": {
-          "positive": 79,
-          "mixed": 18,
-          "neutral": 813,
-          "negative": 102
-        },
-        "volume_pct": {
-          "positive": 7.81,
-          "mixed": 1.78,
-          "neutral": 80.34,
-          "negative": 10.08
-        },
-        "weighted_pct": {
-          "positive": 8.35,
-          "mixed": 0.58,
-          "neutral": 83.21,
-          "negative": 7.86
-        },
-        "opinionated_pos_rate_vol": 39.7,
-        "opinionated_neg_rate_vol": 51.26,
-        "opinionated_pos_rate_wt": 49.71,
-        "opinionated_neg_rate_wt": 46.84
-      },
-      "广西": {
-        "count": 948,
-        "total_likes": 18927,
-        "volume_counts": {
-          "positive": 92,
-          "mixed": 16,
-          "neutral": 737,
-          "negative": 103
-        },
-        "volume_pct": {
-          "positive": 9.7,
-          "mixed": 1.69,
-          "neutral": 77.74,
-          "negative": 10.86
-        },
-        "weighted_pct": {
-          "positive": 11.57,
-          "mixed": 1.1,
-          "neutral": 77.9,
-          "negative": 9.43
-        },
-        "opinionated_pos_rate_vol": 43.6,
-        "opinionated_neg_rate_vol": 48.82,
-        "opinionated_pos_rate_wt": 52.35,
-        "opinionated_neg_rate_wt": 42.69
-      },
-      "湖南": {
-        "count": 937,
-        "total_likes": 18382,
-        "volume_counts": {
-          "positive": 72,
-          "mixed": 24,
-          "neutral": 742,
-          "negative": 99
-        },
-        "volume_pct": {
-          "positive": 7.68,
-          "mixed": 2.56,
-          "neutral": 79.19,
-          "negative": 10.57
-        },
-        "weighted_pct": {
-          "positive": 8.62,
-          "mixed": 1.88,
-          "neutral": 71.93,
-          "negative": 17.56
-        },
-        "opinionated_pos_rate_vol": 36.92,
-        "opinionated_neg_rate_vol": 50.77,
-        "opinionated_pos_rate_wt": 30.72,
-        "opinionated_neg_rate_wt": 62.57
-      },
-      "安徽": {
-        "count": 885,
-        "total_likes": 19156,
-        "volume_counts": {
-          "positive": 72,
-          "mixed": 25,
-          "neutral": 689,
-          "negative": 99
+          "positive": 580,
+          "mixed": 115,
+          "neutral": 5671,
+          "negative": 758
         },
         "volume_pct": {
           "positive": 8.14,
-          "mixed": 2.82,
-          "neutral": 77.85,
-          "negative": 11.19
+          "mixed": 1.61,
+          "neutral": 79.6,
+          "negative": 10.64
         },
         "weighted_pct": {
-          "positive": 7.51,
-          "mixed": 2.26,
-          "neutral": 75.25,
-          "negative": 14.98
+          "positive": 8.83,
+          "mixed": 0.96,
+          "neutral": 79.38,
+          "negative": 10.84
         },
-        "opinionated_pos_rate_vol": 36.73,
-        "opinionated_neg_rate_vol": 50.51,
-        "opinionated_pos_rate_wt": 30.34,
-        "opinionated_neg_rate_wt": 60.52
+        "opinionated_pos_rate_vol": 39.92,
+        "opinionated_neg_rate_vol": 52.17,
+        "opinionated_pos_rate_wt": 42.81,
+        "opinionated_neg_rate_wt": 52.56
+      },
+      "江苏": {
+        "count": 3293,
+        "total_likes": 54640,
+        "volume_counts": {
+          "positive": 272,
+          "mixed": 87,
+          "neutral": 2565,
+          "negative": 369
+        },
+        "volume_pct": {
+          "positive": 8.26,
+          "mixed": 2.64,
+          "neutral": 77.89,
+          "negative": 11.21
+        },
+        "weighted_pct": {
+          "positive": 9.55,
+          "mixed": 1.44,
+          "neutral": 73.83,
+          "negative": 15.17
+        },
+        "opinionated_pos_rate_vol": 37.36,
+        "opinionated_neg_rate_vol": 50.69,
+        "opinionated_pos_rate_wt": 36.5,
+        "opinionated_neg_rate_wt": 57.99
+      },
+      "浙江": {
+        "count": 2886,
+        "total_likes": 44492,
+        "volume_counts": {
+          "positive": 241,
+          "mixed": 69,
+          "neutral": 2227,
+          "negative": 349
+        },
+        "volume_pct": {
+          "positive": 8.35,
+          "mixed": 2.39,
+          "neutral": 77.17,
+          "negative": 12.09
+        },
+        "weighted_pct": {
+          "positive": 10.23,
+          "mixed": 2.75,
+          "neutral": 72.68,
+          "negative": 14.33
+        },
+        "opinionated_pos_rate_vol": 36.57,
+        "opinionated_neg_rate_vol": 52.96,
+        "opinionated_pos_rate_wt": 37.46,
+        "opinionated_neg_rate_wt": 52.46
+      },
+      "山东": {
+        "count": 2605,
+        "total_likes": 49820,
+        "volume_counts": {
+          "positive": 207,
+          "mixed": 52,
+          "neutral": 2040,
+          "negative": 306
+        },
+        "volume_pct": {
+          "positive": 7.95,
+          "mixed": 2.0,
+          "neutral": 78.31,
+          "negative": 11.75
+        },
+        "weighted_pct": {
+          "positive": 12.35,
+          "mixed": 2.56,
+          "neutral": 72.83,
+          "negative": 12.27
+        },
+        "opinionated_pos_rate_vol": 36.64,
+        "opinionated_neg_rate_vol": 54.16,
+        "opinionated_pos_rate_wt": 45.44,
+        "opinionated_neg_rate_wt": 45.15
+      },
+      "四川": {
+        "count": 2560,
+        "total_likes": 51189,
+        "volume_counts": {
+          "positive": 225,
+          "mixed": 59,
+          "neutral": 1954,
+          "negative": 322
+        },
+        "volume_pct": {
+          "positive": 8.79,
+          "mixed": 2.3,
+          "neutral": 76.33,
+          "negative": 12.58
+        },
+        "weighted_pct": {
+          "positive": 10.44,
+          "mixed": 2.11,
+          "neutral": 76.42,
+          "negative": 11.03
+        },
+        "opinionated_pos_rate_vol": 37.13,
+        "opinionated_neg_rate_vol": 53.14,
+        "opinionated_pos_rate_wt": 44.25,
+        "opinionated_neg_rate_wt": 46.79
+      },
+      "上海": {
+        "count": 2340,
+        "total_likes": 36405,
+        "volume_counts": {
+          "positive": 200,
+          "mixed": 43,
+          "neutral": 1820,
+          "negative": 277
+        },
+        "volume_pct": {
+          "positive": 8.55,
+          "mixed": 1.84,
+          "neutral": 77.78,
+          "negative": 11.84
+        },
+        "weighted_pct": {
+          "positive": 7.59,
+          "mixed": 1.41,
+          "neutral": 79.61,
+          "negative": 11.39
+        },
+        "opinionated_pos_rate_vol": 38.46,
+        "opinionated_neg_rate_vol": 53.27,
+        "opinionated_pos_rate_wt": 37.22,
+        "opinionated_neg_rate_wt": 55.87
+      },
+      "河南": {
+        "count": 1772,
+        "total_likes": 33205,
+        "volume_counts": {
+          "positive": 137,
+          "mixed": 35,
+          "neutral": 1395,
+          "negative": 205
+        },
+        "volume_pct": {
+          "positive": 7.73,
+          "mixed": 1.98,
+          "neutral": 78.72,
+          "negative": 11.57
+        },
+        "weighted_pct": {
+          "positive": 8.77,
+          "mixed": 2.9,
+          "neutral": 62.13,
+          "negative": 26.19
+        },
+        "opinionated_pos_rate_vol": 36.34,
+        "opinionated_neg_rate_vol": 54.38,
+        "opinionated_pos_rate_wt": 23.17,
+        "opinionated_neg_rate_wt": 69.16
+      },
+      "北京": {
+        "count": 1749,
+        "total_likes": 25672,
+        "volume_counts": {
+          "positive": 143,
+          "mixed": 40,
+          "neutral": 1341,
+          "negative": 225
+        },
+        "volume_pct": {
+          "positive": 8.18,
+          "mixed": 2.29,
+          "neutral": 76.67,
+          "negative": 12.86
+        },
+        "weighted_pct": {
+          "positive": 7.76,
+          "mixed": 3.13,
+          "neutral": 78.43,
+          "negative": 10.69
+        },
+        "opinionated_pos_rate_vol": 35.05,
+        "opinionated_neg_rate_vol": 55.15,
+        "opinionated_pos_rate_wt": 35.97,
+        "opinionated_neg_rate_wt": 49.54
+      },
+      "湖北": {
+        "count": 1613,
+        "total_likes": 24102,
+        "volume_counts": {
+          "positive": 147,
+          "mixed": 33,
+          "neutral": 1274,
+          "negative": 159
+        },
+        "volume_pct": {
+          "positive": 9.11,
+          "mixed": 2.05,
+          "neutral": 78.98,
+          "negative": 9.86
+        },
+        "weighted_pct": {
+          "positive": 8.68,
+          "mixed": 2.87,
+          "neutral": 78.49,
+          "negative": 9.96
+        },
+        "opinionated_pos_rate_vol": 43.36,
+        "opinionated_neg_rate_vol": 46.9,
+        "opinionated_pos_rate_wt": 40.34,
+        "opinionated_neg_rate_wt": 46.32
+      },
+      "河北": {
+        "count": 1539,
+        "total_likes": 35346,
+        "volume_counts": {
+          "positive": 109,
+          "mixed": 27,
+          "neutral": 1243,
+          "negative": 160
+        },
+        "volume_pct": {
+          "positive": 7.08,
+          "mixed": 1.75,
+          "neutral": 80.77,
+          "negative": 10.4
+        },
+        "weighted_pct": {
+          "positive": 9.67,
+          "mixed": 0.66,
+          "neutral": 80.97,
+          "negative": 8.7
+        },
+        "opinionated_pos_rate_vol": 36.82,
+        "opinionated_neg_rate_vol": 54.05,
+        "opinionated_pos_rate_wt": 50.82,
+        "opinionated_neg_rate_wt": 45.69
+      },
+      "广西": {
+        "count": 1485,
+        "total_likes": 27948,
+        "volume_counts": {
+          "positive": 141,
+          "mixed": 24,
+          "neutral": 1155,
+          "negative": 165
+        },
+        "volume_pct": {
+          "positive": 9.49,
+          "mixed": 1.62,
+          "neutral": 77.78,
+          "negative": 11.11
+        },
+        "weighted_pct": {
+          "positive": 10.71,
+          "mixed": 1.32,
+          "neutral": 74.27,
+          "negative": 13.7
+        },
+        "opinionated_pos_rate_vol": 42.73,
+        "opinionated_neg_rate_vol": 50.0,
+        "opinionated_pos_rate_wt": 41.63,
+        "opinionated_neg_rate_wt": 53.23
+      },
+      "湖南": {
+        "count": 1477,
+        "total_likes": 30250,
+        "volume_counts": {
+          "positive": 112,
+          "mixed": 35,
+          "neutral": 1175,
+          "negative": 155
+        },
+        "volume_pct": {
+          "positive": 7.58,
+          "mixed": 2.37,
+          "neutral": 79.55,
+          "negative": 10.49
+        },
+        "weighted_pct": {
+          "positive": 6.89,
+          "mixed": 2.08,
+          "neutral": 73.62,
+          "negative": 17.41
+        },
+        "opinionated_pos_rate_vol": 37.09,
+        "opinionated_neg_rate_vol": 51.32,
+        "opinionated_pos_rate_wt": 26.12,
+        "opinionated_neg_rate_wt": 66.01
+      },
+      "安徽": {
+        "count": 1390,
+        "total_likes": 28423,
+        "volume_counts": {
+          "positive": 112,
+          "mixed": 30,
+          "neutral": 1081,
+          "negative": 167
+        },
+        "volume_pct": {
+          "positive": 8.06,
+          "mixed": 2.16,
+          "neutral": 77.77,
+          "negative": 12.01
+        },
+        "weighted_pct": {
+          "positive": 8.0,
+          "mixed": 2.05,
+          "neutral": 76.35,
+          "negative": 13.59
+        },
+        "opinionated_pos_rate_vol": 36.25,
+        "opinionated_neg_rate_vol": 54.05,
+        "opinionated_pos_rate_wt": 33.84,
+        "opinionated_neg_rate_wt": 57.49
       },
       "福建": {
-        "count": 806,
-        "total_likes": 9828,
+        "count": 1266,
+        "total_likes": 18089,
         "volume_counts": {
-          "positive": 85,
-          "mixed": 19,
-          "neutral": 613,
-          "negative": 89
+          "positive": 122,
+          "mixed": 27,
+          "neutral": 978,
+          "negative": 139
         },
         "volume_pct": {
-          "positive": 10.55,
-          "mixed": 2.36,
-          "neutral": 76.05,
-          "negative": 11.04
+          "positive": 9.64,
+          "mixed": 2.13,
+          "neutral": 77.25,
+          "negative": 10.98
         },
         "weighted_pct": {
-          "positive": 19.01,
-          "mixed": 2.99,
-          "neutral": 67.6,
-          "negative": 10.39
+          "positive": 12.1,
+          "mixed": 2.34,
+          "neutral": 76.02,
+          "negative": 9.55
         },
-        "opinionated_pos_rate_vol": 44.04,
-        "opinionated_neg_rate_vol": 46.11,
-        "opinionated_pos_rate_wt": 58.69,
-        "opinionated_neg_rate_wt": 32.08
+        "opinionated_pos_rate_vol": 42.36,
+        "opinionated_neg_rate_vol": 48.26,
+        "opinionated_pos_rate_wt": 50.44,
+        "opinionated_neg_rate_wt": 39.82
       },
       "辽宁": {
-        "count": 792,
-        "total_likes": 14848,
+        "count": 1263,
+        "total_likes": 19632,
         "volume_counts": {
-          "positive": 68,
-          "mixed": 19,
-          "neutral": 609,
-          "negative": 96
+          "positive": 91,
+          "mixed": 29,
+          "neutral": 986,
+          "negative": 157
         },
         "volume_pct": {
-          "positive": 8.59,
-          "mixed": 2.4,
-          "neutral": 76.89,
-          "negative": 12.12
+          "positive": 7.21,
+          "mixed": 2.3,
+          "neutral": 78.07,
+          "negative": 12.43
         },
         "weighted_pct": {
-          "positive": 3.84,
-          "mixed": 2.1,
-          "neutral": 85.09,
-          "negative": 8.97
+          "positive": 3.36,
+          "mixed": 1.96,
+          "neutral": 85.33,
+          "negative": 9.35
         },
-        "opinionated_pos_rate_vol": 37.16,
-        "opinionated_neg_rate_vol": 52.46,
-        "opinionated_pos_rate_wt": 25.77,
-        "opinionated_neg_rate_wt": 60.16
+        "opinionated_pos_rate_vol": 32.85,
+        "opinionated_neg_rate_vol": 56.68,
+        "opinionated_pos_rate_wt": 22.9,
+        "opinionated_neg_rate_wt": 63.73
       }
     }
   },
   "top_quotes": {
     "bilibili": {
       "positive": [
+        {
+          "text": "我来实话实说一下，对比前作以北扬克顿案的惊艳开场，这一部反而很像四代那种平铺直叙的感觉，而且丹豪瑟走了后，感觉其他编剧知道自己写不出那样的惊艳剧本，反而从日常化方向开展了。",
+          "like_count": 1301,
+          "video_title": "外网对GTA6的真实评价",
+          "video_category": "review",
+          "topics": [
+            "story_characters_dei"
+          ],
+          "location": "四川"
+        },
         {
           "text": "最让我佩服的还是这些社区大佬，包括gta6在内，前面还有众多塞尔达、血源诅咒、恶魔之魂等移植版，都是自己写代码掏腰包跑ai,最后免费分享。[支持]",
           "like_count": 1291,
@@ -3367,33 +3429,20 @@
           "location": "河北"
         },
         {
+          "text": "神作👍抛开所有的缺点来看，gta6没有任何缺点[doge]",
+          "like_count": 962,
+          "video_title": "GTA6口碑崩了？7万人打出5.6分，R星真的慌了",
+          "video_category": "controversy",
+          "topics": [],
+          "location": "河北"
+        },
+        {
           "text": "在现实中这么玩玩得了，可千万别在游戏里这么搞[喜欢]",
           "like_count": 924,
           "video_title": "我是GTA6全网第一个消6星的人！",
           "video_category": "official_gameplay",
           "topics": [],
           "location": "广东"
-        },
-        {
-          "text": "考子最爱的PS商店评分已经从4.86降到4.79了。另外挺好奇最开始那几天的高分，都是没通关没“玩到后面就好玩了”就直接5星好评的吗？",
-          "like_count": 884,
-          "video_title": "忍了70个小时，让这结局给我干破防了【GTA6】通关吐槽",
-          "video_category": "review",
-          "topics": [
-            "media_vs_player_score"
-          ],
-          "location": "广东"
-        },
-        {
-          "text": "游戏评论区最招笑的评论来几个： 1.笔电男大 2.真正买游戏的在玩游戏没时间评论 3.女主不丑，拉美人就长这样 4.史上第一神游，游戏工业奇迹，20美金13年投资 欢迎补充",
-          "like_count": 718,
-          "video_title": "忍了70个小时，让这结局给我干破防了【GTA6】通关吐槽",
-          "video_category": "review",
-          "topics": [
-            "open_world_craft",
-            "story_characters_dei"
-          ],
-          "location": "广西"
         }
       ],
       "negative": [
@@ -3437,6 +3486,14 @@
           "location": "德国"
         },
         {
+          "text": "我还记得发售前多少人信誓旦旦的说：r星是不会翻车暴雷的，世界上任何一个公司都可以，但是r星不会，为什么？因为他是r星啊！[大笑]",
+          "like_count": 1371,
+          "video_title": "GTA6！外网评分彻底崩盘！9.9变成3.3分！为何外网骂女权剧情！GTA系列的灵魂去了哪里！男主保姆人设！",
+          "video_category": "controversy",
+          "topics": [],
+          "location": "湖南"
+        },
+        {
           "text": "以往dei媒体最讨厌的gta，首发的时候没被各路妖魔鬼怪围攻的时候其实就已经结案了。[笑哭]",
           "like_count": 1259,
           "video_title": "我们为何如此讨厌露西娅——GTA6的大女主权力幻想",
@@ -3446,16 +3503,6 @@
             "media_vs_player_score"
           ],
           "location": "重庆"
-        },
-        {
-          "text": "笑点分析:时之笛重制版的评分在GTA6用户开分以后，从9.6被大量差评拉到9.3。目前时之笛评分数量2.5w，GTA6 3.2w",
-          "like_count": 1172,
-          "video_title": "游戏史上最大的反转！M站GTA6用户评分仅3.7分！M站用户评分公布！",
-          "video_category": "controversy",
-          "topics": [
-            "media_vs_player_score"
-          ],
-          "location": "江苏"
         }
       ],
       "mixed": [
@@ -3472,6 +3519,38 @@
           "location": "贵州"
         },
         {
+          "text": "话说现在游戏是不是都喜欢夹带私货啊[笑哭]",
+          "like_count": 581,
+          "video_title": "口碑急剧下滑？老外挑眉哥看中国帖子全在骂GTA6：这男主就是女权的理想男人",
+          "video_category": "controversy",
+          "topics": [
+            "story_characters_dei"
+          ],
+          "location": "四川"
+        },
+        {
+          "text": "有一说一，我不是否认r星的制作能力和游戏品质，我是真受不了现在一股脑的跟风盲目吹，动不动世界上最伟大，人类最巅峰，次世代最顶级？？？感觉就像在集体踩点堵超市开门，然后疯狂去抢大打折的鸡蛋一样，然后不管买没买到看见路边观望的人就对着路人高呼：超市牛逼",
+          "like_count": 494,
+          "video_title": "【TGN】+♾️分，《GTA 6》评测：最完美的宗教游戏",
+          "video_category": "clips_memes",
+          "topics": [
+            "platform_price_pc",
+            "community_meta_war"
+          ],
+          "location": "湖北"
+        },
+        {
+          "text": "很多人心中的gta6，是一个飞机能对标微软飞行模拟、开车能对标极限竞速等等的各种细节丰富而又全能的6边形无敌游戏。期望越大失望越大",
+          "like_count": 380,
+          "video_title": "外网对GTA6的真实评价",
+          "video_category": "review",
+          "topics": [
+            "open_world_craft",
+            "gameplay_pacing"
+          ],
+          "location": "北京"
+        },
+        {
           "text": "说白了，这个游戏，三个问题 第一，主角和剧情玩法太收着了，gta核心是啥，不用我说了吧，这个太收着了，虽然“有个家”的设定，算是一次尝试和细化扩展，但是，我们现实都有家，都有工作，就是不想当苦命打工人。在游戏玩打工模拟器没意思 第二，大家期待太高了，而且大家期待的新不是这种新， 第三，那个女主，太占戏份，给她爱，只是叫着玩的，不是我们真喜欢，这种剧情和内容",
           "like_count": 328,
           "video_title": "GTA6发售后玩家怒喷剧情：DEI味为何人人喊打？",
@@ -3483,50 +3562,48 @@
           "location": "河南"
         },
         {
-          "text": "我就说了句媒体评分99这么离谱，野炊97，bg3都才96，就被骂惨了，我很好奇gta6真的就比这两个游戏优秀那么多？尤其是bg3可以算这几年最牛逼的游戏了吧",
-          "like_count": 237,
-          "video_title": "GTA6严肃批判：一些不吐不快的想法",
+          "text": "玩的有点折磨，因为枪法不准我现在善良值有点太高了，元交也攒了50w，正常玩应该是能走到完美结局的，但我准备走坏结局，这两个神人主角必须褒姒街头[汤圆]",
+          "like_count": 282,
+          "video_title": "GTA6简评！瓶子开播聊自己玩GTA6感受“打完第三章了 我的评价是太无聊了！玩法很R星叙事很狗史！能拿99分是不是给媒体了！”",
           "video_category": "review",
-          "topics": [
-            "media_vs_player_score"
-          ],
-          "location": "河南"
-        },
-        {
-          "text": "最烦说什么DEI不影响好玩，马德买了个甜筒，跟你说只是边上擦到了点屎，不影响你吃，真恶心[吃瓜][吃瓜][吃瓜]",
-          "like_count": 236,
-          "video_title": "我们为何如此讨厌露西娅——GTA6的大女主权力幻想",
-          "video_category": "controversy",
           "topics": [
             "story_characters_dei"
           ],
-          "location": "福建"
-        },
-        {
-          "text": "大表哥慢节奏是可以的 西部荒野 在篝火旁边擦枪 做补给品 或者别的事情 有沉浸感 毕竟西部片的节奏就是慢的 gta车枪球 这种现代都市快节奏怎么能被这些无聊的东西托节奏呢？",
-          "like_count": 187,
-          "video_title": "热度和争议拉满！玩家失望？全网最诚实GTA6锐评！",
-          "video_category": "controversy",
-          "topics": [
-            "open_world_craft",
-            "gameplay_pacing"
-          ],
-          "location": "辽宁"
-        },
-        {
-          "text": "本身玩家期待就高，媒体现在全打满分完美无瑕又把期待往上拉高，等发售日玩家上手玩之后，有没有可能出现期望越大失望越大的情况？",
-          "like_count": 158,
-          "video_title": "【IGN】10分，《GTA 6》评测：这个时代最伟大的游戏",
-          "video_category": "review",
-          "topics": [
-            "media_vs_player_score"
-          ],
-          "location": "吉林"
+          "location": "浙江"
         }
       ]
     },
     "youtube": {
       "positive": [
+        {
+          "text": "Se ve muy bien el gta vi, hoy robe un auto y le pase por encima como a 15 ancianos el como reaccionó la gente alrededor fue increíble, una pena que no tengo ps5 para jugar el gta",
+          "like_count": 7599,
+          "video_title": "ESTE JUEGO ES INCREIBLE (GTA 6 Historia)",
+          "video_category": "intl_review",
+          "topics": [
+            "tech_perf_30fps"
+          ],
+          "location": ""
+        },
+        {
+          "text": "So many open world games feel dead compared to GTA 6 and RDR2. Rockstar is an absolute master at creating immersive worlds.",
+          "like_count": 5628,
+          "video_title": "GTA 6 Has Exposed a BIG Problem With AAA Games",
+          "video_category": "controversy",
+          "topics": [
+            "open_world_craft",
+            "gameplay_pacing"
+          ],
+          "location": ""
+        },
+        {
+          "text": "Reminder that all the key people who made GTA legendary don't work at Rockstar anymore since around 2018-2020.",
+          "like_count": 5004,
+          "video_title": "GTA 6 is OVERHYPED TRASH (Do NOT Buy)",
+          "video_category": "controversy",
+          "topics": [],
+          "location": ""
+        },
         {
           "text": "I don’t think most people realize that the majority of people enjoying the game aren’t complaining online",
           "like_count": 3102,
@@ -3536,52 +3613,19 @@
           "location": ""
         },
         {
+          "text": "Dijo que cuando me despertara estaría el vídeo y cumplió, este hombre es increíble",
+          "like_count": 2682,
+          "video_title": "HISTORIA DEL ENTRETENIMIENTO - Grand Theft Auto 6",
+          "video_category": "intl_review",
+          "topics": [],
+          "location": ""
+        },
+        {
           "text": "I robbed a small bank, then hit up a jewel store while the cops were focused on the bank. Dipping into alleys, taking out the alarm before looting. This game is so good",
           "like_count": 2461,
           "video_title": "GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner",
           "video_category": "official_gameplay",
           "topics": [],
-          "location": ""
-        },
-        {
-          "text": "if the game is like this with limited hardware it will be gorgeous in PC",
-          "like_count": 787,
-          "video_title": "[4K HDR] Grand Theft Auto 6: Digital Foundry Tech Review - The Game Of The Generation?",
-          "video_category": "tech_perf",
-          "topics": [
-            "platform_price_pc"
-          ],
-          "location": ""
-        },
-        {
-          "text": "You know a game is legendary when the video is titled \"The Review\" guys we are finally here, Rest in peace to those who couldn't make it🔥💯💯",
-          "like_count": 785,
-          "video_title": "Grand Theft Auto VI (GTA 6) - The Review",
-          "video_category": "review",
-          "topics": [
-            "media_vs_player_score"
-          ],
-          "location": ""
-        },
-        {
-          "text": "This doesn't feel real. These graphics are insane. John Linneman is the right man for the job when it comes to this review. We have waited so long, this is one of those situations where it doesn't even feel real. Stunning review so far John and DF!!",
-          "like_count": 756,
-          "video_title": "[4K HDR] Grand Theft Auto 6: Digital Foundry Tech Review - The Game Of The Generation?",
-          "video_category": "tech_perf",
-          "topics": [
-            "open_world_craft",
-            "media_vs_player_score"
-          ],
-          "location": ""
-        },
-        {
-          "text": "$46 to fillup a truck? My immersion!!",
-          "like_count": 739,
-          "video_title": "[4K HDR] Grand Theft Auto 6: Digital Foundry Tech Review - The Game Of The Generation?",
-          "video_category": "tech_perf",
-          "topics": [
-            "open_world_craft"
-          ],
           "location": ""
         }
       ],
@@ -3599,6 +3643,24 @@
           "like_count": 5449,
           "video_title": "GTA 6 User Reviews Are Finally Out..",
           "video_category": "controversy",
+          "topics": [],
+          "location": ""
+        },
+        {
+          "text": "Players should file a class-action lawsuit against Rockstar and their bribed journalists.",
+          "like_count": 4475,
+          "video_title": "Steam Is Finally Dropping The Hammer On GTA6",
+          "video_category": "controversy",
+          "topics": [
+            "media_vs_player_score"
+          ],
+          "location": ""
+        },
+        {
+          "text": "Claro que va a cambiar la industria, ahora las compañías te van a estafar más que nunca.",
+          "like_count": 3675,
+          "video_title": "Lo que dicen de verdad las reseñas de GTA 6",
+          "video_category": "intl_review",
           "topics": [],
           "location": ""
         },
@@ -3621,33 +3683,43 @@
             "story_characters_dei"
           ],
           "location": ""
-        },
+        }
+      ],
+      "mixed": [
         {
-          "text": "Critics giving it a perfect score is a red flag that it isn't good.",
-          "like_count": 1235,
-          "video_title": "GTA 6 User Reviews Are Finally Out..",
-          "video_category": "controversy",
+          "text": "Increíble que los que le lloraban y tiraban a Nintendo por 30fps ahora digan que es justo lo que se necesita para disfrutar de un buen juego 😂😂🤡🤡",
+          "like_count": 446,
+          "video_title": "Lo que dicen de verdad las reseñas de GTA 6",
+          "video_category": "intl_review",
           "topics": [
-            "media_vs_player_score"
+            "tech_perf_30fps"
           ],
           "location": ""
         },
         {
-          "text": "You know the game is trash. It's complete shit when the mainstream media promotes it as something positive.",
-          "like_count": 850,
-          "video_title": "Why GTA 6 is bad.",
-          "video_category": "controversy",
+          "text": "Bin ich der einzige der meint, GTA 6 wird zu krass gefeiert und overhyped?",
+          "like_count": 152,
+          "video_title": "GTA 6 ist einfach zu krass! - Test / Review",
+          "video_category": "intl_review",
           "topics": [],
           "location": ""
-        }
-      ],
-      "mixed": [
+        },
         {
           "text": "I really enjoyed crimson desert and everyone online said I’m not allowed to enjoy it because it’s actually mid and I didn’t actually realise it.",
           "like_count": 89,
           "video_title": "RE: The GTA 6 Drama...",
           "video_category": "controversy",
           "topics": [],
+          "location": ""
+        },
+        {
+          "text": "Die Grafik ist sehr gut aber die Story ist absolut stinklangweilig. Vor allem Jason hat die Ausstrahlung einer Wanderdüne. Da hätte ich für ungefähr 1,5 Milliarden Dollar Entwicklungskosten wirklich etwas deutlich besseres erwartet.",
+          "like_count": 54,
+          "video_title": "GTA 6 ist einfach zu krass! - Test / Review",
+          "video_category": "intl_review",
+          "topics": [
+            "story_characters_dei"
+          ],
           "location": ""
         },
         {
@@ -3662,39 +3734,10 @@
           "location": ""
         },
         {
-          "text": "The game is awesome, but it's definitely not worth $80... That's completely nonsense.",
-          "like_count": 22,
-          "video_title": "GTA 6 - Before You Buy",
-          "video_category": "review",
-          "topics": [
-            "platform_price_pc"
-          ],
-          "location": ""
-        },
-        {
-          "text": "The animations and HUD looks so basic and bland, anyone saying this is the best game ever are delusional. Dont waste your money on this overhyped crap.",
-          "like_count": 21,
-          "video_title": "GTA 6 - Before You Buy",
-          "video_category": "review",
-          "topics": [],
-          "location": ""
-        },
-        {
-          "text": "*\"Besides the fact that the game sucks, it is a 10/10\"* - Paid shill *\"A return to form\"* - Jason 4hire *\"I'm having a BLaSt\"* - Claude",
-          "like_count": 20,
-          "video_title": "GTA 6 User Reviews Are Finally Out..",
-          "video_category": "controversy",
-          "topics": [
-            "story_characters_dei",
-            "media_vs_player_score"
-          ],
-          "location": ""
-        },
-        {
-          "text": "It shouldn't take 10 hours for the game to be fun. 100 dollar video game..... garbage. The finale for chapter 1 was awesome and then it gets fucking boring again.",
-          "like_count": 19,
-          "video_title": "RE: The GTA 6 Drama...",
-          "video_category": "controversy",
+          "text": "이제 이런 류의 오픈월드는 지루함... 파크라이 와치독스 너무 많이 해봤고 플레이도 이제 비슷비슷함. 차 타고 이동 - 총질 - 컷씬 무한반복. 게임플레이의 심심함을 그래픽과 시덥잖은 상호작용으로 무마하는 느낌. 클레르옵스퀴르33 디렉터가 괜히 gta 지루하다고 한게 아님. 난 진짜 진지하게 물어보고 싶음. 이게 재밌어?? 재밌어하려고 자기합리화하는게 아니라??",
+          "like_count": 24,
+          "video_title": "메타크리틱 99점인데 해외 유저들이 욕하는 진짜 이유",
+          "video_category": "intl_review",
           "topics": [],
           "location": ""
         }
