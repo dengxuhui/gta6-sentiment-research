@@ -9,6 +9,11 @@ data/processed/comments_clean.jsonl
 data/processed/comments_tagged.jsonl
 data/processed/gta6_source_data_full.csv
 data/processed/gta6_source_data_full.json
+data/gameplay/*_raw.json
+data/gameplay/*_postlaunch.json
+data/gameplay/*_enriched.json
+data/gameplay/gameplay_classified.json
+data/gameplay/gameplay_excluded.json
 
 # Python / uv
 .venv/

@@ -1,0 +1,2103 @@
+{
+  "generated_at": "2026-11-30T17:39:33.029152+08:00",
+  "raw_postlaunch_counts": {
+    "bilibili": 561,
+    "youtube": 379
+  },
+  "excluded_counts": {
+    "total": 21,
+    "bilibili": 17,
+    "youtube": 4,
+    "by_reason": {
+      "meme_cutscene_irl": 17,
+      "review_controversy": 4
+    }
+  },
+  "bilibili": {
+    "total_videos": 544,
+    "total_views": 35258567,
+    "median_views": 6250,
+    "mean_views": 64813,
+    "unique_creators": 326,
+    "localized_from_yt_count": 64,
+    "categories": {
+      "money_economy": {
+        "label": "刷钱/致富与犯罪经济",
+        "count": 89,
+        "count_pct": 16.36,
+        "total_views": 3633195,
+        "views_pct": 10.3,
+        "median_views": 10509,
+        "mean_views": 40822,
+        "median_duration_min": 3.8,
+        "median_like_rate_pct": 2.53,
+        "top3": [
+          {
+            "video_id": "BV1e9yhzkEtW",
+            "title": "所有人都以为《GTA6》这一幕是BUG。回档后才发现恐怖如斯....",
+            "author": "影佑",
+            "views": 515640,
+            "favorites": 1921,
+            "likes": 13142,
+            "url": "https://www.bilibili.com/video/BV1e9yhzkEtW"
+          },
+          {
+            "video_id": "BV1WDyDzjEun",
+            "title": "一口气抢遍《GTA 6》里的每一家银行……(完美抢劫）",
+            "author": "深夜游戏99",
+            "views": 352796,
+            "favorites": 3598,
+            "likes": 6103,
+            "url": "https://www.bilibili.com/video/BV1WDyDzjEun"
+          },
+          {
+            "video_id": "BV12eyGzCE1g",
+            "title": "【GTA6】刷钱终极焚诀！万物皆可刷，连销赃跑路环节都省了！| 怎么刷物资 | 刷钱 | 刷物品",
+            "author": "逍遥小枫",
+            "views": 208614,
+            "favorites": 5527,
+            "likes": 5256,
+            "url": "https://www.bilibili.com/video/BV12eyGzCE1g"
+          },
+          {
+            "video_id": "BV1A7sb6DEAg",
+            "title": "2分钟7000刀！GTA6最快速无脑刷钱大法，不打劫日赚300万！",
+            "author": "塞尔达小马",
+            "views": 167840,
+            "favorites": 9117,
+            "likes": 4773,
+            "url": "https://www.bilibili.com/video/BV1A7sb6DEAg"
+          },
+          {
+            "video_id": "BV1LKy4zFE2B",
+            "title": "GTA6千万别在第三章完成前刷钱！千万别一次性刷个大的！20分钟10万快速刷钱的方法分享！",
+            "author": "咖喱游戏解说",
+            "views": 157196,
+            "favorites": 2846,
+            "likes": 2947,
+            "url": "https://www.bilibili.com/video/BV1LKy4zFE2B"
+          }
+        ],
+        "total_favorites": 114565,
+        "weighted_fav_rate_pct": 3.15,
+        "median_fav_rate_pct": 3.79
+      },
+      "secrets_quests": {
+        "label": "隐藏任务/彩蛋与秘密探索",
+        "count": 118,
+        "count_pct": 21.69,
+        "total_views": 2447049,
+        "views_pct": 6.94,
+        "median_views": 3292,
+        "mean_views": 20737,
+        "median_duration_min": 7.0,
+        "median_like_rate_pct": 1.27,
+        "top3": [
+          {
+            "video_id": "BV1eBypzDEyN",
+            "title": "GTA6里NPC意识到自己是游戏角色，妄图逃离。他发现世界有大量BUG：复制人、穿墙、物品消失、门后面是空的，他想离开莱昂尼达州，买车票、开车、买船跑路全都失败",
+            "author": "羽前雨街",
+            "views": 255318,
+            "favorites": 2083,
+            "likes": 3680,
+            "url": "https://www.bilibili.com/video/BV1eBypzDEyN"
+          },
+          {
+            "video_id": "BV1dXyHzHEfo",
+            "title": "GTA6 里有个NPC发现自己活在游戏里：30个秘密与彩蛋第二期",
+            "author": "信息之外",
+            "views": 250181,
+            "favorites": 2444,
+            "likes": 3654,
+            "url": "https://www.bilibili.com/video/BV1dXyHzHEfo"
+          },
+          {
+            "video_id": "BV1ud1yzkEoH",
+            "title": "【GTA6】最稀有随机彩蛋！一旦选错永远无法触发！牵扯唯一金色冲锋枪以及军械库！| 狐狸福瑞和臭猿事件彩蛋解析！",
+            "author": "逍遥小枫",
+            "views": 160210,
+            "favorites": 1156,
+            "likes": 3299,
+            "url": "https://www.bilibili.com/video/BV1ud1yzkEoH"
+          },
+          {
+            "video_id": "BV1hby5zREYN",
+            "title": "【GTA6】最复杂隐藏冷战任务，获取无限炮弹坦克和3把传说金枪",
+            "author": "男巫Brian",
+            "views": 157546,
+            "favorites": 10845,
+            "likes": 8116,
+            "url": "https://www.bilibili.com/video/BV1hby5zREYN"
+          },
+          {
+            "video_id": "BV1rZyrzSEXA",
+            "title": "NPC打破次元壁！隐藏在GTA6路边小屋里的惊人秘密！",
+            "author": "老孙聊游戏",
+            "views": 133703,
+            "favorites": 1028,
+            "likes": 3966,
+            "url": "https://www.bilibili.com/video/BV1rZyrzSEXA"
+          }
+        ],
+        "total_favorites": 48285,
+        "weighted_fav_rate_pct": 1.97,
+        "median_fav_rate_pct": 0.98
+      },
+      "walkthrough_endings": {
+        "label": "主线流程/多结局与章节防错过",
+        "count": 100,
+        "count_pct": 18.38,
+        "total_views": 21936503,
+        "views_pct": 62.22,
+        "median_views": 5892,
+        "mean_views": 219365,
+        "median_duration_min": 11.2,
+        "median_like_rate_pct": 1.22,
+        "top3": [
+          {
+            "video_id": "BV1NDsS6UE8D",
+            "title": "【侠盗猎车手6】4K 最高画质 全网首发 全任务 全剧情流程通关攻略 开放世界冒险游戏 GTA6 - Grand Theft Auto VI",
+            "author": "11的游戏世界",
+            "views": 11213806,
+            "favorites": 132002,
+            "likes": 134873,
+            "url": "https://www.bilibili.com/video/BV1NDsS6UE8D"
+          },
+          {
+            "video_id": "BV1t9sk6YE23",
+            "title": "【4K】真结局完结 全网首发《GTA6》主线全流程实况解说",
+            "author": "友利奈绪大魔王丶",
+            "views": 3210145,
+            "favorites": 26455,
+            "likes": 36561,
+            "url": "https://www.bilibili.com/video/BV1t9sk6YE23"
+          },
+          {
+            "video_id": "BV1QVs26jEVj",
+            "title": "小宇4K【GTA6 侠盗猎车手6】PS5Pro 最高画质 完美结局 全流程 全支线 通关解说",
+            "author": "小宇热游解说",
+            "views": 1394607,
+            "favorites": 7357,
+            "likes": 10133,
+            "url": "https://www.bilibili.com/video/BV1QVs26jEVj"
+          },
+          {
+            "video_id": "BV1iqsh61Eyc",
+            "title": "【更新至P25】老戴《侠盗猎车手 6》故事流程解说",
+            "author": "老戴在此",
+            "views": 1125337,
+            "favorites": 7882,
+            "likes": 14169,
+            "url": "https://www.bilibili.com/video/BV1iqsh61Eyc"
+          },
+          {
+            "video_id": "BV1GvsS6fEqr",
+            "title": "【GTA6】全收集 全支线 全剧情通关流程攻略 开放世界动作冒险游戏 Grand Theft Auto VI",
+            "author": "康妮Konic6362",
+            "views": 830393,
+            "favorites": 5486,
+            "likes": 5675,
+            "url": "https://www.bilibili.com/video/BV1GvsS6fEqr"
+          }
+        ],
+        "total_favorites": 233139,
+        "weighted_fav_rate_pct": 1.06,
+        "median_fav_rate_pct": 0.94
+      },
+      "weapons_vehicles": {
+        "label": "稀有载具/传说武器与改装",
+        "count": 65,
+        "count_pct": 11.95,
+        "total_views": 2188918,
+        "views_pct": 6.21,
+        "median_views": 11036,
+        "mean_views": 33675,
+        "median_duration_min": 5.1,
+        "median_like_rate_pct": 2.13,
+        "top3": [
+          {
+            "video_id": "BV1YFsb6AEnZ",
+            "title": "震惊瘫坐！GTA6 的车细节有多恐怖？车系统深度体验",
+            "author": "三驱兄弟",
+            "views": 646048,
+            "favorites": 8537,
+            "likes": 30417,
+            "url": "https://www.bilibili.com/video/BV1YFsb6AEnZ"
+          },
+          {
+            "video_id": "BV1mdyVz7E3Q",
+            "title": "偷到就是赚到！GTA6 全图独一份的 50 台稀有车",
+            "author": "信息之外",
+            "views": 229739,
+            "favorites": 7852,
+            "likes": 3938,
+            "url": "https://www.bilibili.com/video/BV1mdyVz7E3Q"
+          },
+          {
+            "video_id": "BV1Ahsv6KEZS",
+            "title": "《GTA6》第一人称视角武器装备和换弹动画 | 作者：BEQA",
+            "author": "KG-Area21",
+            "views": 146328,
+            "favorites": 1227,
+            "likes": 2283,
+            "url": "https://www.bilibili.com/video/BV1Ahsv6KEZS"
+          },
+          {
+            "video_id": "BV1KVsh6wECN",
+            "title": "GTA6 独特改款/金色武器全收集（已更新-107/130）",
+            "author": "呆呆Kiri",
+            "views": 127116,
+            "favorites": 4081,
+            "likes": 1559,
+            "url": "https://www.bilibili.com/video/BV1KVsh6wECN"
+          },
+          {
+            "video_id": "BV1kQ1FzqEK8",
+            "title": "【GTA6】最强金色公路载具TOP10！全点位获取指南+隐藏车辆一图流指南",
+            "author": "PU_Ultima",
+            "views": 68651,
+            "favorites": 3876,
+            "likes": 1736,
+            "url": "https://www.bilibili.com/video/BV1kQ1FzqEK8"
+          }
+        ],
+        "total_favorites": 70333,
+        "weighted_fav_rate_pct": 3.21,
+        "median_fav_rate_pct": 5.1
+      },
+      "tips_settings": {
+        "label": "新手技巧/隐藏机制与画质设置",
+        "count": 70,
+        "count_pct": 12.87,
+        "total_views": 1494333,
+        "views_pct": 4.24,
+        "median_views": 4614,
+        "mean_views": 21347,
+        "median_duration_min": 6.0,
+        "median_like_rate_pct": 1.62,
+        "top3": [
+          {
+            "video_id": "BV11HyBzmEQx",
+            "title": "玩GTA6你最好知道的10件事，每一个都可以提升游戏体验！",
+            "author": "追风Gamer",
+            "views": 236737,
+            "favorites": 3783,
+            "likes": 5339,
+            "url": "https://www.bilibili.com/video/BV11HyBzmEQx"
+          },
+          {
+            "video_id": "BV1gZsv6mEMC",
+            "title": "《GTA6》开荒必看：游戏没有明确告诉你的十个实用技巧",
+            "author": "R星探员",
+            "views": 103385,
+            "favorites": 2369,
+            "likes": 1731,
+            "url": "https://www.bilibili.com/video/BV1gZsv6mEMC"
+          },
+          {
+            "video_id": "BV1rLyDzgEPY",
+            "title": "GTA 6 千万别停家门口！12个新手必踩的大坑",
+            "author": "信息之外",
+            "views": 98369,
+            "favorites": 1538,
+            "likes": 1499,
+            "url": "https://www.bilibili.com/video/BV1rLyDzgEPY"
+          },
+          {
+            "video_id": "BV1gRyiz7EAd",
+            "title": "【侠盗猎车手6】入坑指南终极版丨实用技巧100条丨毕业武器与载具获取攻略丨完美犯罪教学【GTA6】",
+            "author": "诺宝先生",
+            "views": 93454,
+            "favorites": 7076,
+            "likes": 4371,
+            "url": "https://www.bilibili.com/video/BV1gRyiz7EAd"
+          },
+          {
+            "video_id": "BV1GGsv6EEL3",
+            "title": "全网最详细《GTA6》补帧教程！实现《GTA6》4K 180帧：小黄鸭|Veyra|大力喜鹊，三款软件包教包会！【宅同学】",
+            "author": "有点硬核的宅同学",
+            "views": 91696,
+            "favorites": 1610,
+            "likes": 1339,
+            "url": "https://www.bilibili.com/video/BV1GGsv6EEL3"
+          }
+        ],
+        "total_favorites": 46776,
+        "weighted_fav_rate_pct": 3.13,
+        "median_fav_rate_pct": 2.25
+      },
+      "collectibles_platinum": {
+        "label": "全收集/白金奖杯与高难挑战",
+        "count": 29,
+        "count_pct": 5.33,
+        "total_views": 314535,
+        "views_pct": 0.89,
+        "median_views": 4069,
+        "mean_views": 10846,
+        "median_duration_min": 10.1,
+        "median_like_rate_pct": 1.58,
+        "top3": [
+          {
+            "video_id": "BV112ss65Ew3",
+            "title": "【GTA6 侠盗猎车手6】4K 完美主线 全支线/挑战/收集+100%完成度+PS5pro全剧情流程通关攻略",
+            "author": "周根的游戏小屋",
+            "views": 41530,
+            "favorites": 619,
+            "likes": 325,
+            "url": "https://www.bilibili.com/video/BV112ss65Ew3"
+          },
+          {
+            "video_id": "BV13f1xzZEJX",
+            "title": "GTA6白金攻略 最难靶场金牌 罗杰斯牧场与靶场 狩猎大师手枪靶",
+            "author": "HandsomeDogX",
+            "views": 34258,
+            "favorites": 206,
+            "likes": 1160,
+            "url": "https://www.bilibili.com/video/BV13f1xzZEJX"
+          },
+          {
+            "video_id": "BV1qHyUztECo",
+            "title": "【侠盗猎车手6】完美开局攻略教学丨兰托礁岛100%全收集丨武器、载具、收藏卡、奇闻、地标、杂质书籍漫画、火烈鸟、彩蛋随机事件",
+            "author": "诺宝先生",
+            "views": 27241,
+            "favorites": 1420,
+            "likes": 1216,
+            "url": "https://www.bilibili.com/video/BV1qHyUztECo"
+          },
+          {
+            "video_id": "BV1uk1wzHEhX",
+            "title": "【GTA6】八个陌生人和怪胎支线（无剧透！） 完成指南—银色奖杯",
+            "author": "芝士麻酱-_-",
+            "views": 25724,
+            "favorites": 2145,
+            "likes": 696,
+            "url": "https://www.bilibili.com/video/BV1uk1wzHEhX"
+          },
+          {
+            "video_id": "BV1qDyYzpEU6",
+            "title": "开局就能财富自由 隐藏彩蛋、收集品一个不漏！游民星空《GTA6》互动地图更新",
+            "author": "游民星空官方",
+            "views": 22763,
+            "favorites": 1983,
+            "likes": 2102,
+            "url": "https://www.bilibili.com/video/BV1qDyYzpEU6"
+          }
+        ],
+        "total_favorites": 12919,
+        "weighted_fav_rate_pct": 4.11,
+        "median_fav_rate_pct": 3.82
+      },
+      "sandbox_police": {
+        "label": "沙盒物理实测/流言与6星通缉",
+        "count": 73,
+        "count_pct": 13.42,
+        "total_views": 3244034,
+        "views_pct": 9.2,
+        "median_views": 12476,
+        "mean_views": 44438,
+        "median_duration_min": 8.3,
+        "median_like_rate_pct": 1.54,
+        "top3": [
+          {
+            "video_id": "BV1fEyjzgELS",
+            "title": "我是GTA6全网第一个消6星的人！",
+            "author": "基轮同学",
+            "views": 807566,
+            "favorites": 2754,
+            "likes": 15511,
+            "url": "https://www.bilibili.com/video/BV1fEyjzgELS"
+          },
+          {
+            "video_id": "BV13Yytz8EU1",
+            "title": "GTA6目前全网最细的通缉系统详解 1-6星都有什么？",
+            "author": "Starry-Kita",
+            "views": 334229,
+            "favorites": 2710,
+            "likes": 6662,
+            "url": "https://www.bilibili.com/video/BV13Yytz8EU1"
+          },
+          {
+            "video_id": "BV1jwyLzAEZR",
+            "title": "【GTA6】堵桥已成历史，npc越来越真实",
+            "author": "爱玩游戏的小黄鸭",
+            "views": 240755,
+            "favorites": 556,
+            "likes": 2981,
+            "url": "https://www.bilibili.com/video/BV1jwyLzAEZR"
+          },
+          {
+            "video_id": "BV1sR14zJEVm",
+            "title": "一些关于GTA6的神人测试...",
+            "author": "史上醉",
+            "views": 153936,
+            "favorites": 222,
+            "likes": 6356,
+            "url": "https://www.bilibili.com/video/BV1sR14zJEVm"
+          },
+          {
+            "video_id": "BV1nasY6oEDw",
+            "title": "GTA6 vs GTA5 - 画质，物理效果和游戏细节对比 | 作者：Realistic GameZ",
+            "author": "KG-Area21",
+            "views": 143256,
+            "favorites": 873,
+            "likes": 1827,
+            "url": "https://www.bilibili.com/video/BV1nasY6oEDw"
+          }
+        ],
+        "total_favorites": 20552,
+        "weighted_fav_rate_pct": 0.63,
+        "median_fav_rate_pct": 0.66
+      }
+    },
+    "subtopics": [
+      {
+        "code": "easter_eggs_monsters",
+        "label": "彩蛋/神秘生物/外星人与罪恶都市致敬",
+        "count": 69,
+        "count_pct": 12.68,
+        "total_views": 1769519,
+        "median_views": 9613,
+        "median_fav_rate_pct": 1.18
+      },
+      {
+        "code": "money_glitch_bug",
+        "label": "刷钱BUG/空气包/货车复制",
+        "count": 50,
+        "count_pct": 9.19,
+        "total_views": 2165664,
+        "median_views": 23482,
+        "median_fav_rate_pct": 5.39
+      },
+      {
+        "code": "hidden_quests_npcs",
+        "label": "隐藏任务/陌生人与怪胎/随机事件",
+        "count": 48,
+        "count_pct": 8.82,
+        "total_views": 1040191,
+        "median_views": 3577,
+        "median_fav_rate_pct": 1.65
+      },
+      {
+        "code": "wanted_6star_police",
+        "label": "1-6星通缉系统/警察AI与消星挑战",
+        "count": 47,
+        "count_pct": 8.64,
+        "total_views": 2291671,
+        "median_views": 6162,
+        "median_fav_rate_pct": 0.83
+      },
+      {
+        "code": "collectibles_platinum",
+        "label": "全收集(收藏卡/火烈鸟)与白金靶场",
+        "count": 44,
+        "count_pct": 8.09,
+        "total_views": 1478770,
+        "median_views": 4022,
+        "median_fav_rate_pct": 3.19
+      },
+      {
+        "code": "physics_myths_details",
+        "label": "开放世界流言实测与物理/前作对比",
+        "count": 40,
+        "count_pct": 7.35,
+        "total_views": 2312774,
+        "median_views": 9263,
+        "median_fav_rate_pct": 0.97
+      },
+      {
+        "code": "multi_endings",
+        "label": "多结局分支与真结局解锁(5→16结局)",
+        "count": 37,
+        "count_pct": 6.8,
+        "total_views": 6740509,
+        "median_views": 15170,
+        "median_fav_rate_pct": 0.47
+      },
+      {
+        "code": "beginner_tips_controls",
+        "label": "新手开荒技巧与隐藏按键机制",
+        "count": 35,
+        "count_pct": 6.43,
+        "total_views": 1065904,
+        "median_views": 4684,
+        "median_fav_rate_pct": 2.51
+      },
+      {
+        "code": "full_walkthrough",
+        "label": "全流程实况/电影式通关合集",
+        "count": 27,
+        "count_pct": 4.96,
+        "total_views": 7873515,
+        "median_views": 12889,
+        "median_fav_rate_pct": 1.09
+      },
+      {
+        "code": "rare_free_cars",
+        "label": "稀有/无追踪器豪车与彩蛋载具",
+        "count": 26,
+        "count_pct": 4.78,
+        "total_views": 862882,
+        "median_views": 14903,
+        "median_fav_rate_pct": 4.31
+      },
+      {
+        "code": "bank_jewelry_heist",
+        "label": "银行金库/珠宝店抢劫",
+        "count": 24,
+        "count_pct": 4.41,
+        "total_views": 429268,
+        "median_views": 4137,
+        "median_fav_rate_pct": 0.88
+      },
+      {
+        "code": "stronghold_loot_safe",
+        "label": "据点搜刮/保险箱密码与潜行路线",
+        "count": 24,
+        "count_pct": 4.41,
+        "total_views": 706166,
+        "median_views": 6367,
+        "median_fav_rate_pct": 3.99
+      },
+      {
+        "code": "gold_secret_weapons",
+        "label": "传说/金色与隐藏免费武器",
+        "count": 23,
+        "count_pct": 4.23,
+        "total_views": 774439,
+        "median_views": 17061,
+        "median_fav_rate_pct": 5.46
+      },
+      {
+        "code": "settings_framegen",
+        "label": "画质/操作设置与30帧补帧教程",
+        "count": 18,
+        "count_pct": 3.31,
+        "total_views": 488177,
+        "median_views": 10399,
+        "median_fav_rate_pct": 2.02
+      },
+      {
+        "code": "stat_boost_meditation",
+        "label": "永久属性加成与冥想点/锻炼机制",
+        "count": 12,
+        "count_pct": 2.21,
+        "total_views": 634962,
+        "median_views": 27792,
+        "median_fav_rate_pct": 4.62
+      },
+      {
+        "code": "car_mod_shops",
+        "label": "载具改装店(14家)与车辆细节系统",
+        "count": 7,
+        "count_pct": 1.29,
+        "total_views": 851136,
+        "median_views": 1422,
+        "median_fav_rate_pct": 0.43
+      },
+      {
+        "code": "atm_robbery",
+        "label": "拖车/绞盘拉ATM抢劫",
+        "count": 6,
+        "count_pct": 1.1,
+        "total_views": 145931,
+        "median_views": 6415,
+        "median_fav_rate_pct": 1.2
+      },
+      {
+        "code": "chapter_missables",
+        "label": "章节防错过清单(第1-3章绝版项)",
+        "count": 5,
+        "count_pct": 0.92,
+        "total_views": 258169,
+        "median_views": 60071,
+        "median_fav_rate_pct": 3.52
+      },
+      {
+        "code": "legal_money",
+        "label": "合法/守法赚钱路线",
+        "count": 2,
+        "count_pct": 0.37,
+        "total_views": 142981,
+        "median_views": 71490,
+        "median_fav_rate_pct": 0.43
+      },
+      {
+        "code": "money_freeze_limit",
+        "label": "第3/4章资金冻结与银行限额避坑",
+        "count": 1,
+        "count_pct": 0.18,
+        "total_views": 157196,
+        "median_views": 157196,
+        "median_fav_rate_pct": 1.81
+      }
+    ],
+    "daily_evolution": {
+      "2026-11-18": {
+        "walkthrough_endings": 7,
+        "tips_settings": 2,
+        "sandbox_police": 2,
+        "secrets_quests": 1,
+        "collectibles_platinum": 1
+      },
+      "2026-11-19": {
+        "walkthrough_endings": 5,
+        "weapons_vehicles": 7,
+        "money_economy": 5,
+        "sandbox_police": 4,
+        "tips_settings": 12,
+        "secrets_quests": 8,
+        "collectibles_platinum": 6
+      },
+      "2026-11-20": {
+        "secrets_quests": 9,
+        "weapons_vehicles": 5,
+        "walkthrough_endings": 15,
+        "sandbox_police": 6,
+        "tips_settings": 11,
+        "money_economy": 6,
+        "collectibles_platinum": 3
+      },
+      "2026-11-21": {
+        "money_economy": 9,
+        "walkthrough_endings": 9,
+        "sandbox_police": 6,
+        "secrets_quests": 8,
+        "weapons_vehicles": 7,
+        "collectibles_platinum": 2,
+        "tips_settings": 3
+      },
+      "2026-11-22": {
+        "weapons_vehicles": 4,
+        "money_economy": 7,
+        "secrets_quests": 10,
+        "walkthrough_endings": 10,
+        "sandbox_police": 4,
+        "tips_settings": 6,
+        "collectibles_platinum": 1
+      },
+      "2026-11-23": {
+        "sandbox_police": 7,
+        "money_economy": 3,
+        "walkthrough_endings": 9,
+        "secrets_quests": 9,
+        "tips_settings": 5,
+        "weapons_vehicles": 1
+      },
+      "2026-11-24": {
+        "weapons_vehicles": 3,
+        "walkthrough_endings": 3,
+        "money_economy": 4,
+        "secrets_quests": 6,
+        "tips_settings": 3,
+        "sandbox_police": 4,
+        "collectibles_platinum": 1
+      },
+      "2026-11-25": {
+        "sandbox_police": 6,
+        "secrets_quests": 8,
+        "money_economy": 7,
+        "walkthrough_endings": 9,
+        "tips_settings": 6,
+        "collectibles_platinum": 1,
+        "weapons_vehicles": 6
+      },
+      "2026-11-26": {
+        "tips_settings": 6,
+        "money_economy": 9,
+        "secrets_quests": 6,
+        "sandbox_police": 2,
+        "walkthrough_endings": 6,
+        "weapons_vehicles": 6,
+        "collectibles_platinum": 3
+      },
+      "2026-11-27": {
+        "sandbox_police": 5,
+        "money_economy": 4,
+        "tips_settings": 5,
+        "secrets_quests": 6,
+        "weapons_vehicles": 9,
+        "collectibles_platinum": 4,
+        "walkthrough_endings": 5
+      },
+      "2026-11-28": {
+        "sandbox_police": 8,
+        "money_economy": 15,
+        "walkthrough_endings": 6,
+        "tips_settings": 7,
+        "weapons_vehicles": 4,
+        "collectibles_platinum": 2,
+        "secrets_quests": 5
+      },
+      "2026-11-29": {
+        "secrets_quests": 21,
+        "sandbox_police": 11,
+        "walkthrough_endings": 10,
+        "weapons_vehicles": 7,
+        "money_economy": 11,
+        "tips_settings": 1,
+        "collectibles_platinum": 4
+      },
+      "2026-11-30": {
+        "secrets_quests": 21,
+        "sandbox_police": 8,
+        "weapons_vehicles": 6,
+        "walkthrough_endings": 6,
+        "tips_settings": 3,
+        "money_economy": 9,
+        "collectibles_platinum": 1
+      }
+    },
+    "top_creators_by_count": [
+      {
+        "author": "深夜游戏99",
+        "video_count": 16,
+        "total_views": 665992,
+        "median_views": 10131,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_favorites": 6655,
+        "fav_rate_pct": 1.0
+      },
+      {
+        "author": "下饭的乔尼",
+        "video_count": 16,
+        "total_views": 44396,
+        "median_views": 1308,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_favorites": 136,
+        "fav_rate_pct": 0.31
+      },
+      {
+        "author": "KG-Area21",
+        "video_count": 11,
+        "total_views": 788241,
+        "median_views": 68073,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_favorites": 6940,
+        "fav_rate_pct": 0.88
+      },
+      {
+        "author": "塞尔达小马",
+        "video_count": 8,
+        "total_views": 632712,
+        "median_views": 74235,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 45051,
+        "fav_rate_pct": 7.12
+      },
+      {
+        "author": "呆呆Kiri",
+        "video_count": 8,
+        "total_views": 340636,
+        "median_views": 29463,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_favorites": 14008,
+        "fav_rate_pct": 4.11
+      },
+      {
+        "author": "太刀遊戲社",
+        "video_count": 8,
+        "total_views": 269833,
+        "median_views": 29252,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_favorites": 17904,
+        "fav_rate_pct": 6.64
+      },
+      {
+        "author": "GTA6频道",
+        "video_count": 8,
+        "total_views": 140405,
+        "median_views": 9447,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_favorites": 8554,
+        "fav_rate_pct": 6.09
+      },
+      {
+        "author": "信息之外",
+        "video_count": 7,
+        "total_views": 849776,
+        "median_views": 98369,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_favorites": 16641,
+        "fav_rate_pct": 1.96
+      },
+      {
+        "author": "逍遥小枫",
+        "video_count": 7,
+        "total_views": 721081,
+        "median_views": 76622,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 17778,
+        "fav_rate_pct": 2.47
+      },
+      {
+        "author": "男巫Brian",
+        "video_count": 7,
+        "total_views": 513745,
+        "median_views": 85392,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_favorites": 23646,
+        "fav_rate_pct": 4.6
+      },
+      {
+        "author": "R星探员",
+        "video_count": 7,
+        "total_views": 432444,
+        "median_views": 41537,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_favorites": 4742,
+        "fav_rate_pct": 1.1
+      },
+      {
+        "author": "咖喱游戏解说",
+        "video_count": 7,
+        "total_views": 263406,
+        "median_views": 12476,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 11041,
+        "fav_rate_pct": 4.19
+      },
+      {
+        "author": "老王游戏情报站",
+        "video_count": 7,
+        "total_views": 178833,
+        "median_views": 9613,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 7357,
+        "fav_rate_pct": 4.11
+      },
+      {
+        "author": "Assassin月",
+        "video_count": 7,
+        "total_views": 79711,
+        "median_views": 5203,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 5185,
+        "fav_rate_pct": 6.5
+      },
+      {
+        "author": "请为手机充电",
+        "video_count": 7,
+        "total_views": 4987,
+        "median_views": 73,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_favorites": 62,
+        "fav_rate_pct": 1.24
+      }
+    ],
+    "top_creators_by_views": [
+      {
+        "author": "11的游戏世界",
+        "video_count": 1,
+        "total_views": 11213806,
+        "median_views": 11213806,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_favorites": 132002,
+        "fav_rate_pct": 1.18
+      },
+      {
+        "author": "友利奈绪大魔王丶",
+        "video_count": 1,
+        "total_views": 3210145,
+        "median_views": 3210145,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_favorites": 26455,
+        "fav_rate_pct": 0.82
+      },
+      {
+        "author": "小宇热游解说",
+        "video_count": 3,
+        "total_views": 1473078,
+        "median_views": 48230,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_favorites": 9006,
+        "fav_rate_pct": 0.61
+      },
+      {
+        "author": "老戴在此",
+        "video_count": 1,
+        "total_views": 1125337,
+        "median_views": 1125337,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_favorites": 7882,
+        "fav_rate_pct": 0.7
+      },
+      {
+        "author": "信息之外",
+        "video_count": 7,
+        "total_views": 849776,
+        "median_views": 98369,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_favorites": 16641,
+        "fav_rate_pct": 1.96
+      },
+      {
+        "author": "康妮Konic6362",
+        "video_count": 1,
+        "total_views": 830393,
+        "median_views": 830393,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_favorites": 5486,
+        "fav_rate_pct": 0.66
+      },
+      {
+        "author": "基轮同学",
+        "video_count": 1,
+        "total_views": 807566,
+        "median_views": 807566,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_favorites": 2754,
+        "fav_rate_pct": 0.34
+      },
+      {
+        "author": "KG-Area21",
+        "video_count": 11,
+        "total_views": 788241,
+        "median_views": 68073,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_favorites": 6940,
+        "fav_rate_pct": 0.88
+      },
+      {
+        "author": "逍遥小枫",
+        "video_count": 7,
+        "total_views": 721081,
+        "median_views": 76622,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 17778,
+        "fav_rate_pct": 2.47
+      },
+      {
+        "author": "小香草行不行",
+        "video_count": 1,
+        "total_views": 669662,
+        "median_views": 669662,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_favorites": 8547,
+        "fav_rate_pct": 1.28
+      },
+      {
+        "author": "深夜游戏99",
+        "video_count": 16,
+        "total_views": 665992,
+        "median_views": 10131,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_favorites": 6655,
+        "fav_rate_pct": 1.0
+      },
+      {
+        "author": "三驱兄弟",
+        "video_count": 1,
+        "total_views": 646048,
+        "median_views": 646048,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_favorites": 8537,
+        "fav_rate_pct": 1.32
+      },
+      {
+        "author": "塞尔达小马",
+        "video_count": 8,
+        "total_views": 632712,
+        "median_views": 74235,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 45051,
+        "fav_rate_pct": 7.12
+      },
+      {
+        "author": "影佑",
+        "video_count": 1,
+        "total_views": 515640,
+        "median_views": 515640,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_favorites": 1921,
+        "fav_rate_pct": 0.37
+      },
+      {
+        "author": "男巫Brian",
+        "video_count": 7,
+        "total_views": 513745,
+        "median_views": 85392,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_favorites": 23646,
+        "fav_rate_pct": 4.6
+      }
+    ],
+    "duration_buckets": [
+      {
+        "bucket": "<3分钟(短视频)",
+        "count": 143,
+        "count_pct": 26.3,
+        "median_views": 4295,
+        "total_views": 2552957,
+        "median_fav_rate_pct": 2.73
+      },
+      {
+        "bucket": "3-10分钟(精简攻略)",
+        "count": 212,
+        "count_pct": 39.0,
+        "median_views": 9496,
+        "total_views": 7424145,
+        "median_fav_rate_pct": 1.83
+      },
+      {
+        "bucket": "10-25分钟(深度解析)",
+        "count": 127,
+        "count_pct": 23.3,
+        "median_views": 5108,
+        "total_views": 4752566,
+        "median_fav_rate_pct": 1.13
+      },
+      {
+        "bucket": "25-60分钟(长指南/实况)",
+        "count": 38,
+        "count_pct": 7.0,
+        "median_views": 5064,
+        "total_views": 915195,
+        "median_fav_rate_pct": 0.98
+      },
+      {
+        "bucket": "60分钟+(超长合集)",
+        "count": 24,
+        "count_pct": 4.4,
+        "median_views": 48435,
+        "total_views": 19613704,
+        "median_fav_rate_pct": 1.52
+      }
+    ]
+  },
+  "youtube": {
+    "total_videos": 375,
+    "total_views": 133066774,
+    "median_views": 123623,
+    "mean_views": 354844,
+    "unique_creators": 211,
+    "localized_from_yt_count": 0,
+    "categories": {
+      "money_economy": {
+        "label": "刷钱/致富与犯罪经济",
+        "count": 69,
+        "count_pct": 18.4,
+        "total_views": 15583178,
+        "views_pct": 11.71,
+        "median_views": 101992,
+        "mean_views": 225843,
+        "median_duration_min": 8.5,
+        "median_like_rate_pct": 1.12,
+        "top3": [
+          {
+            "video_id": "qMlOgz2LGrM",
+            "title": "Legal Ways To Get Rich In GTA 6 (No Crime Needed)",
+            "author": "Born Wanted",
+            "views": 1581479,
+            "favorites": 0,
+            "likes": 12894,
+            "url": "https://www.youtube.com/watch?v=qMlOgz2LGrM"
+          },
+          {
+            "video_id": "XLnp1SYJcXk",
+            "title": "What’s the Point of Making Money in GTA 6?",
+            "author": "Hyxx Gaming",
+            "views": 1365568,
+            "favorites": 0,
+            "likes": 15134,
+            "url": "https://www.youtube.com/watch?v=XLnp1SYJcXk"
+          },
+          {
+            "video_id": "ildd0aaWpcQ",
+            "title": "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide",
+            "author": "Unknown Player",
+            "views": 1162753,
+            "favorites": 0,
+            "likes": 11570,
+            "url": "https://www.youtube.com/watch?v=ildd0aaWpcQ"
+          },
+          {
+            "video_id": "bA6ft8ob3Gk",
+            "title": "I Robbed EVERY VAULT in GTA 6 and Nobody Noticed",
+            "author": "Lucky Chamu",
+            "views": 1113739,
+            "favorites": 0,
+            "likes": 8855,
+            "url": "https://www.youtube.com/watch?v=bA6ft8ob3Gk"
+          },
+          {
+            "video_id": "ueadsSMxRkE",
+            "title": "How to Steal EVERYTHING From a Bank in GTA 6 (Vault, Safe, Drawers & Armored Truck)",
+            "author": "MinMax Gaming",
+            "views": 769653,
+            "favorites": 0,
+            "likes": 5542,
+            "url": "https://www.youtube.com/watch?v=ueadsSMxRkE"
+          }
+        ],
+        "total_likes": 184512,
+        "weighted_like_rate_pct": 1.18
+      },
+      "secrets_quests": {
+        "label": "隐藏任务/彩蛋与秘密探索",
+        "count": 57,
+        "count_pct": 15.2,
+        "total_views": 9726260,
+        "views_pct": 7.31,
+        "median_views": 75637,
+        "mean_views": 170636,
+        "median_duration_min": 13.9,
+        "median_like_rate_pct": 1.15,
+        "top3": [
+          {
+            "video_id": "-NVWgFahF6Q",
+            "title": "30 Secrets & Easter Eggs In GTA 6! #2",
+            "author": "T5G",
+            "views": 1244863,
+            "favorites": 0,
+            "likes": 14697,
+            "url": "https://www.youtube.com/watch?v=-NVWgFahF6Q"
+          },
+          {
+            "video_id": "jfTN0qFkcUY",
+            "title": "30 Secrets & Easter Eggs In GTA 6! #3",
+            "author": "T5G",
+            "views": 1123354,
+            "favorites": 0,
+            "likes": 10841,
+            "url": "https://www.youtube.com/watch?v=jfTN0qFkcUY"
+          },
+          {
+            "video_id": "Y095w0Xr0BE",
+            "title": "I Found Every Monster Hiding in GTA 6",
+            "author": "The Vice Files",
+            "views": 833980,
+            "favorites": 0,
+            "likes": 5190,
+            "url": "https://www.youtube.com/watch?v=Y095w0Xr0BE"
+          },
+          {
+            "video_id": "as4GFUWe9cs",
+            "title": "GTA 6: 10 Secret Locations You NEED TO VISIT",
+            "author": "gameranx",
+            "views": 712540,
+            "favorites": 0,
+            "likes": 12488,
+            "url": "https://www.youtube.com/watch?v=as4GFUWe9cs"
+          },
+          {
+            "video_id": "f_tiqbq2qp8",
+            "title": "GTA 6 - 5 Easter Eggs That Give PERMANENT Stat Boosts! (All Locations Walkthrough)",
+            "author": "Arekkz Gaming",
+            "views": 494030,
+            "favorites": 0,
+            "likes": 7700,
+            "url": "https://www.youtube.com/watch?v=f_tiqbq2qp8"
+          }
+        ],
+        "total_likes": 114178,
+        "weighted_like_rate_pct": 1.17
+      },
+      "walkthrough_endings": {
+        "label": "主线流程/多结局与章节防错过",
+        "count": 51,
+        "count_pct": 13.6,
+        "total_views": 21440437,
+        "views_pct": 16.11,
+        "median_views": 183278,
+        "mean_views": 420400,
+        "median_duration_min": 11.1,
+        "median_like_rate_pct": 0.84,
+        "top3": [
+          {
+            "video_id": "RtghspIPQeU",
+            "title": "GTA 6 - Best Ending (True Ending)",
+            "author": "Shirrako",
+            "views": 6158415,
+            "favorites": 0,
+            "likes": 64668,
+            "url": "https://www.youtube.com/watch?v=RtghspIPQeU"
+          },
+          {
+            "video_id": "T8VNrypH48o",
+            "title": "GTA 6 All 5 Endings Explained (Grand Theft Auto 6 Story)",
+            "author": "TheGamingRevolution",
+            "views": 1701080,
+            "favorites": 0,
+            "likes": 9073,
+            "url": "https://www.youtube.com/watch?v=T8VNrypH48o"
+          },
+          {
+            "video_id": "7P7ptD7ykiw",
+            "title": "GTA 6 - All 13 Endings Breakdown",
+            "author": "TheGamingRevolution",
+            "views": 1024812,
+            "favorites": 0,
+            "likes": 5667,
+            "url": "https://www.youtube.com/watch?v=7P7ptD7ykiw"
+          },
+          {
+            "video_id": "DrnO2AHik1E",
+            "title": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
+            "author": "GAMINGwithTZ",
+            "views": 973321,
+            "favorites": 0,
+            "likes": 8509,
+            "url": "https://www.youtube.com/watch?v=DrnO2AHik1E"
+          },
+          {
+            "video_id": "G1FfS733ySU",
+            "title": "GTA 6 - ALL Endings: Bad, Good and Secret & Cutscenes",
+            "author": "GTA6Videos",
+            "views": 915700,
+            "favorites": 0,
+            "likes": 6498,
+            "url": "https://www.youtube.com/watch?v=G1FfS733ySU"
+          }
+        ],
+        "total_likes": 196064,
+        "weighted_like_rate_pct": 0.91
+      },
+      "weapons_vehicles": {
+        "label": "稀有载具/传说武器与改装",
+        "count": 70,
+        "count_pct": 18.67,
+        "total_views": 16768153,
+        "views_pct": 12.6,
+        "median_views": 132787,
+        "mean_views": 239545,
+        "median_duration_min": 11.9,
+        "median_like_rate_pct": 1.28,
+        "top3": [
+          {
+            "video_id": "RMGdwkZ5VFw",
+            "title": "50 RAREST & UNIQUE Cars In GTA 6!",
+            "author": "T5G",
+            "views": 1703693,
+            "favorites": 0,
+            "likes": 24780,
+            "url": "https://www.youtube.com/watch?v=RMGdwkZ5VFw"
+          },
+          {
+            "video_id": "A1M3P0tVLms",
+            "title": "GTA 6: The BEST Rare Cars You Can Get EARLY in the Game!",
+            "author": "TGG",
+            "views": 828816,
+            "favorites": 0,
+            "likes": 10317,
+            "url": "https://www.youtube.com/watch?v=A1M3P0tVLms"
+          },
+          {
+            "video_id": "jORAO1TJ9_I",
+            "title": "The BEST Cars in GTA 6 You'll ACTUALLY Use! (Locations & Best Upgrades)",
+            "author": "TheGigaDad",
+            "views": 691384,
+            "favorites": 0,
+            "likes": 11963,
+            "url": "https://www.youtube.com/watch?v=jORAO1TJ9_I"
+          },
+          {
+            "video_id": "8xUEwCgqFMs",
+            "title": "GTA 6 - The First 10 Things You Should Do! (Free Weapons, Money & Upgrades)",
+            "author": "Arekkz Gaming",
+            "views": 685543,
+            "favorites": 0,
+            "likes": 7698,
+            "url": "https://www.youtube.com/watch?v=8xUEwCgqFMs"
+          },
+          {
+            "video_id": "5ap9-onXybw",
+            "title": "GTA 6 - 7 Secret Items, Weapons & Hidden Money You Won't Want to Miss!",
+            "author": "Arekkz Gaming",
+            "views": 669737,
+            "favorites": 0,
+            "likes": 10908,
+            "url": "https://www.youtube.com/watch?v=5ap9-onXybw"
+          }
+        ],
+        "total_likes": 223919,
+        "weighted_like_rate_pct": 1.34
+      },
+      "tips_settings": {
+        "label": "新手技巧/隐藏机制与画质设置",
+        "count": 75,
+        "count_pct": 20.0,
+        "total_views": 30689380,
+        "views_pct": 23.06,
+        "median_views": 152639,
+        "mean_views": 409191,
+        "median_duration_min": 12.7,
+        "median_like_rate_pct": 1.27,
+        "top3": [
+          {
+            "video_id": "1yBSK22csvI",
+            "title": "GTA 6: 10 Things The Game DOESN'T TELL YOU",
+            "author": "gameranx",
+            "views": 3426925,
+            "favorites": 0,
+            "likes": 39967,
+            "url": "https://www.youtube.com/watch?v=1yBSK22csvI"
+          },
+          {
+            "video_id": "rDJVx4dw848",
+            "title": "GTA 6: 20 MISTAKES YOU SHOULDN'T MAKE",
+            "author": "gameranx",
+            "views": 2650137,
+            "favorites": 0,
+            "likes": 35005,
+            "url": "https://www.youtube.com/watch?v=rDJVx4dw848"
+          },
+          {
+            "video_id": "4WutklK2SS4",
+            "title": "GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner",
+            "author": "IceManIsaac",
+            "views": 2211726,
+            "favorites": 0,
+            "likes": 41605,
+            "url": "https://www.youtube.com/watch?v=4WutklK2SS4"
+          },
+          {
+            "video_id": "GN-fCSbiv6U",
+            "title": "GTA 6 - 40+ HUGE Hidden Mechanics I Wish I Knew Sooner",
+            "author": "IceManIsaac",
+            "views": 1980297,
+            "favorites": 0,
+            "likes": 33399,
+            "url": "https://www.youtube.com/watch?v=GN-fCSbiv6U"
+          },
+          {
+            "video_id": "T1vPOG71oHk",
+            "title": "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)",
+            "author": "MrDalekJD",
+            "views": 1571218,
+            "favorites": 0,
+            "likes": 16445,
+            "url": "https://www.youtube.com/watch?v=T1vPOG71oHk"
+          }
+        ],
+        "total_likes": 412807,
+        "weighted_like_rate_pct": 1.35
+      },
+      "collectibles_platinum": {
+        "label": "全收集/白金奖杯与高难挑战",
+        "count": 14,
+        "count_pct": 3.73,
+        "total_views": 534871,
+        "views_pct": 0.4,
+        "median_views": 24708,
+        "mean_views": 38205,
+        "median_duration_min": 16.7,
+        "median_like_rate_pct": 1.49,
+        "top3": [
+          {
+            "video_id": "KMbw-uobKrk",
+            "title": "GTA 6 (Grand Theft Auto VI) - Ten Pin Trophy Guide / Achievement Guide",
+            "author": "PowerPyx",
+            "views": 172155,
+            "favorites": 0,
+            "likes": 1760,
+            "url": "https://www.youtube.com/watch?v=KMbw-uobKrk"
+          },
+          {
+            "video_id": "pswoO1qeYM0",
+            "title": "GTA 6 - ALL COLLECTIBLE CARD LOCATIONS (100% GUIDE)",
+            "author": "How to Everything",
+            "views": 70027,
+            "favorites": 0,
+            "likes": 692,
+            "url": "https://www.youtube.com/watch?v=pswoO1qeYM0"
+          },
+          {
+            "video_id": "mu_VCQKeXvM",
+            "title": "GTA 6 - All 1010 Murals Locations",
+            "author": "PowerPyx",
+            "views": 69739,
+            "favorites": 0,
+            "likes": 741,
+            "url": "https://www.youtube.com/watch?v=mu_VCQKeXvM"
+          },
+          {
+            "video_id": "MfcSb8pM4oQ",
+            "title": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+            "author": "Jay Dunna ",
+            "views": 63754,
+            "favorites": 0,
+            "likes": 947,
+            "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ"
+          },
+          {
+            "video_id": "x6oNq3jGa_U",
+            "title": "GTA 6 Platinum Walkthrough - Part 1 Full Completion Guide",
+            "author": "Absoulem",
+            "views": 48158,
+            "favorites": 0,
+            "likes": 640,
+            "url": "https://www.youtube.com/watch?v=x6oNq3jGa_U"
+          }
+        ],
+        "total_likes": 7213,
+        "weighted_like_rate_pct": 1.35
+      },
+      "sandbox_police": {
+        "label": "沙盒物理实测/流言与6星通缉",
+        "count": 39,
+        "count_pct": 10.4,
+        "total_views": 38324495,
+        "views_pct": 28.8,
+        "median_views": 343961,
+        "mean_views": 982679,
+        "median_duration_min": 13.9,
+        "median_like_rate_pct": 0.97,
+        "top3": [
+          {
+            "video_id": "NwQKirh2dxE",
+            "title": "Testing Everything In GTA 6",
+            "author": "LazarBeam",
+            "views": 10627634,
+            "favorites": 0,
+            "likes": 128948,
+            "url": "https://www.youtube.com/watch?v=NwQKirh2dxE"
+          },
+          {
+            "video_id": "jdaixJMV7L8",
+            "title": "50 INSANE Details In GTA 6",
+            "author": "T5G",
+            "views": 4564100,
+            "favorites": 0,
+            "likes": 44069,
+            "url": "https://www.youtube.com/watch?v=jdaixJMV7L8"
+          },
+          {
+            "video_id": "Yb9r-EMxrbw",
+            "title": "Grand Theft Auto VI is Full of Things You’d Never Notice",
+            "author": "Any Austin",
+            "views": 4094206,
+            "favorites": 0,
+            "likes": 106645,
+            "url": "https://www.youtube.com/watch?v=Yb9r-EMxrbw"
+          },
+          {
+            "video_id": "wWXs9eKfllg",
+            "title": "Busting 33 MYTHS In GTA 6!",
+            "author": "Caylus  ",
+            "views": 2741990,
+            "favorites": 0,
+            "likes": 23842,
+            "url": "https://www.youtube.com/watch?v=wWXs9eKfllg"
+          },
+          {
+            "video_id": "7AuuyNkhVSo",
+            "title": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
+            "author": "NextGenPlayz",
+            "views": 2205614,
+            "favorites": 0,
+            "likes": 0,
+            "url": "https://www.youtube.com/watch?v=7AuuyNkhVSo"
+          }
+        ],
+        "total_likes": 439032,
+        "weighted_like_rate_pct": 1.15
+      }
+    },
+    "subtopics": [
+      {
+        "code": "beginner_tips_controls",
+        "label": "新手开荒技巧与隐藏按键机制",
+        "count": 71,
+        "count_pct": 18.93,
+        "total_views": 28608970,
+        "median_views": 198681,
+        "median_like_rate_pct": 1.15
+      },
+      {
+        "code": "wanted_6star_police",
+        "label": "1-6星通缉系统/警察AI与消星挑战",
+        "count": 58,
+        "count_pct": 15.47,
+        "total_views": 21856547,
+        "median_views": 168281,
+        "median_like_rate_pct": 1.0
+      },
+      {
+        "code": "easter_eggs_monsters",
+        "label": "彩蛋/神秘生物/外星人与罪恶都市致敬",
+        "count": 53,
+        "count_pct": 14.13,
+        "total_views": 14950232,
+        "median_views": 80438,
+        "median_like_rate_pct": 1.16
+      },
+      {
+        "code": "gold_secret_weapons",
+        "label": "传说/金色与隐藏免费武器",
+        "count": 43,
+        "count_pct": 11.47,
+        "total_views": 9650191,
+        "median_views": 151862,
+        "median_like_rate_pct": 1.48
+      },
+      {
+        "code": "collectibles_platinum",
+        "label": "全收集(收藏卡/火烈鸟)与白金靶场",
+        "count": 40,
+        "count_pct": 10.67,
+        "total_views": 3931788,
+        "median_views": 59583,
+        "median_like_rate_pct": 1.46
+      },
+      {
+        "code": "multi_endings",
+        "label": "多结局分支与真结局解锁(5→16结局)",
+        "count": 37,
+        "count_pct": 9.87,
+        "total_views": 17363984,
+        "median_views": 142056,
+        "median_like_rate_pct": 0.84
+      },
+      {
+        "code": "bank_jewelry_heist",
+        "label": "银行金库/珠宝店抢劫",
+        "count": 35,
+        "count_pct": 9.33,
+        "total_views": 10266783,
+        "median_views": 130654,
+        "median_like_rate_pct": 1.06
+      },
+      {
+        "code": "money_glitch_bug",
+        "label": "刷钱BUG/空气包/货车复制",
+        "count": 34,
+        "count_pct": 9.07,
+        "total_views": 3244512,
+        "median_views": 64010,
+        "median_like_rate_pct": 1.72
+      },
+      {
+        "code": "rare_free_cars",
+        "label": "稀有/无追踪器豪车与彩蛋载具",
+        "count": 31,
+        "count_pct": 8.27,
+        "total_views": 9882414,
+        "median_views": 256767,
+        "median_like_rate_pct": 1.25
+      },
+      {
+        "code": "physics_myths_details",
+        "label": "开放世界流言实测与物理/前作对比",
+        "count": 25,
+        "count_pct": 6.67,
+        "total_views": 29127389,
+        "median_views": 244699,
+        "median_like_rate_pct": 0.98
+      },
+      {
+        "code": "full_walkthrough",
+        "label": "全流程实况/电影式通关合集",
+        "count": 23,
+        "count_pct": 6.13,
+        "total_views": 11201344,
+        "median_views": 149990,
+        "median_like_rate_pct": 0.92
+      },
+      {
+        "code": "settings_framegen",
+        "label": "画质/操作设置与30帧补帧教程",
+        "count": 23,
+        "count_pct": 6.13,
+        "total_views": 4037311,
+        "median_views": 76256,
+        "median_like_rate_pct": 1.13
+      },
+      {
+        "code": "car_mod_shops",
+        "label": "载具改装店(14家)与车辆细节系统",
+        "count": 22,
+        "count_pct": 5.87,
+        "total_views": 4720541,
+        "median_views": 118896,
+        "median_like_rate_pct": 1.12
+      },
+      {
+        "code": "chapter_missables",
+        "label": "章节防错过清单(第1-3章绝版项)",
+        "count": 21,
+        "count_pct": 5.6,
+        "total_views": 5698634,
+        "median_views": 266114,
+        "median_like_rate_pct": 1.22
+      },
+      {
+        "code": "stronghold_loot_safe",
+        "label": "据点搜刮/保险箱密码与潜行路线",
+        "count": 16,
+        "count_pct": 4.27,
+        "total_views": 2418138,
+        "median_views": 119261,
+        "median_like_rate_pct": 0.78
+      },
+      {
+        "code": "money_freeze_limit",
+        "label": "第3/4章资金冻结与银行限额避坑",
+        "count": 13,
+        "count_pct": 3.47,
+        "total_views": 4252401,
+        "median_views": 126106,
+        "median_like_rate_pct": 1.06
+      },
+      {
+        "code": "hidden_quests_npcs",
+        "label": "隐藏任务/陌生人与怪胎/随机事件",
+        "count": 13,
+        "count_pct": 3.47,
+        "total_views": 1689235,
+        "median_views": 94536,
+        "median_like_rate_pct": 1.1
+      },
+      {
+        "code": "legal_money",
+        "label": "合法/守法赚钱路线",
+        "count": 11,
+        "count_pct": 2.93,
+        "total_views": 4033227,
+        "median_views": 343961,
+        "median_like_rate_pct": 1.18
+      },
+      {
+        "code": "atm_robbery",
+        "label": "拖车/绞盘拉ATM抢劫",
+        "count": 9,
+        "count_pct": 2.4,
+        "total_views": 3753428,
+        "median_views": 198681,
+        "median_like_rate_pct": 1.04
+      },
+      {
+        "code": "stat_boost_meditation",
+        "label": "永久属性加成与冥想点/锻炼机制",
+        "count": 7,
+        "count_pct": 1.87,
+        "total_views": 1984512,
+        "median_views": 326724,
+        "median_like_rate_pct": 1.51
+      }
+    ],
+    "daily_evolution": {
+      "2026-11-18": {
+        "sandbox_police": 1,
+        "tips_settings": 3,
+        "weapons_vehicles": 1
+      },
+      "2026-11-19": {
+        "sandbox_police": 11,
+        "tips_settings": 14,
+        "weapons_vehicles": 2,
+        "secrets_quests": 2,
+        "collectibles_platinum": 2
+      },
+      "2026-11-20": {
+        "sandbox_police": 5,
+        "tips_settings": 5,
+        "money_economy": 3,
+        "weapons_vehicles": 6,
+        "walkthrough_endings": 3,
+        "secrets_quests": 5,
+        "collectibles_platinum": 3
+      },
+      "2026-11-21": {
+        "walkthrough_endings": 14,
+        "sandbox_police": 4,
+        "tips_settings": 7,
+        "weapons_vehicles": 8,
+        "money_economy": 2,
+        "secrets_quests": 2
+      },
+      "2026-11-22": {
+        "weapons_vehicles": 11,
+        "walkthrough_endings": 4,
+        "sandbox_police": 3,
+        "money_economy": 2,
+        "secrets_quests": 7,
+        "tips_settings": 8
+      },
+      "2026-11-23": {
+        "secrets_quests": 9,
+        "tips_settings": 5,
+        "money_economy": 4,
+        "walkthrough_endings": 8,
+        "weapons_vehicles": 5,
+        "collectibles_platinum": 2,
+        "sandbox_police": 1
+      },
+      "2026-11-24": {
+        "sandbox_police": 2,
+        "tips_settings": 7,
+        "money_economy": 6,
+        "walkthrough_endings": 4,
+        "weapons_vehicles": 6,
+        "secrets_quests": 2,
+        "collectibles_platinum": 1
+      },
+      "2026-11-25": {
+        "sandbox_police": 1,
+        "money_economy": 8,
+        "walkthrough_endings": 4,
+        "secrets_quests": 7,
+        "weapons_vehicles": 7,
+        "tips_settings": 3
+      },
+      "2026-11-26": {
+        "secrets_quests": 3,
+        "sandbox_police": 4,
+        "walkthrough_endings": 3,
+        "money_economy": 10,
+        "weapons_vehicles": 5,
+        "tips_settings": 9
+      },
+      "2026-11-27": {
+        "tips_settings": 4,
+        "money_economy": 13,
+        "weapons_vehicles": 8,
+        "walkthrough_endings": 5,
+        "secrets_quests": 3,
+        "collectibles_platinum": 1,
+        "sandbox_police": 1
+      },
+      "2026-11-28": {
+        "money_economy": 13,
+        "walkthrough_endings": 1,
+        "sandbox_police": 2,
+        "weapons_vehicles": 4,
+        "secrets_quests": 5,
+        "tips_settings": 5,
+        "collectibles_platinum": 4
+      },
+      "2026-11-29": {
+        "tips_settings": 3,
+        "walkthrough_endings": 3,
+        "money_economy": 5,
+        "secrets_quests": 7,
+        "weapons_vehicles": 3,
+        "sandbox_police": 3,
+        "collectibles_platinum": 1
+      },
+      "2026-11-30": {
+        "weapons_vehicles": 4,
+        "secrets_quests": 5,
+        "walkthrough_endings": 2,
+        "money_economy": 3,
+        "tips_settings": 1,
+        "sandbox_police": 1
+      }
+    },
+    "top_creators_by_count": [
+      {
+        "author": "Arekkz Gaming",
+        "video_count": 11,
+        "total_views": 4367549,
+        "median_views": 365104,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 61081,
+        "like_rate_pct": 1.4
+      },
+      {
+        "author": "Jay Dunna ",
+        "video_count": 11,
+        "total_views": 1614000,
+        "median_views": 98441,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_likes": 18305,
+        "like_rate_pct": 1.13
+      },
+      {
+        "author": "Hazard",
+        "video_count": 9,
+        "total_views": 1475098,
+        "median_views": 123623,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_likes": 16686,
+        "like_rate_pct": 1.13
+      },
+      {
+        "author": "TheGamingRevolution",
+        "video_count": 8,
+        "total_views": 4667594,
+        "median_views": 471965,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_likes": 28837,
+        "like_rate_pct": 0.62
+      },
+      {
+        "author": "Maka91Productions",
+        "video_count": 7,
+        "total_views": 806432,
+        "median_views": 41992,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 5611,
+        "like_rate_pct": 0.7
+      },
+      {
+        "author": "MrDalekJD",
+        "video_count": 6,
+        "total_views": 2979891,
+        "median_views": 315341,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_likes": 39207,
+        "like_rate_pct": 1.32
+      },
+      {
+        "author": "TGG",
+        "video_count": 6,
+        "total_views": 2777298,
+        "median_views": 456308,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 49221,
+        "like_rate_pct": 1.77
+      },
+      {
+        "author": "Digital Car Addict",
+        "video_count": 6,
+        "total_views": 1570610,
+        "median_views": 178013,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 21120,
+        "like_rate_pct": 1.34
+      },
+      {
+        "author": "T5G",
+        "video_count": 5,
+        "total_views": 9644476,
+        "median_views": 1244863,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_likes": 103104,
+        "like_rate_pct": 1.07
+      },
+      {
+        "author": "KhrazeGaming",
+        "video_count": 5,
+        "total_views": 1224533,
+        "median_views": 131288,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_likes": 13768,
+        "like_rate_pct": 1.12
+      },
+      {
+        "author": "HarmNone",
+        "video_count": 5,
+        "total_views": 1038487,
+        "median_views": 202639,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_likes": 10217,
+        "like_rate_pct": 0.98
+      },
+      {
+        "author": "Caspahz",
+        "video_count": 4,
+        "total_views": 1159619,
+        "median_views": 330558,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 18646,
+        "like_rate_pct": 1.61
+      },
+      {
+        "author": "CovertMF",
+        "video_count": 4,
+        "total_views": 1135937,
+        "median_views": 214536,
+        "main_category": "刷钱/致富与犯罪经济",
+        "total_likes": 10681,
+        "like_rate_pct": 0.94
+      },
+      {
+        "author": "SubscribeForTacos",
+        "video_count": 4,
+        "total_views": 1013205,
+        "median_views": 146231,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 13138,
+        "like_rate_pct": 1.3
+      },
+      {
+        "author": "LunarGaming",
+        "video_count": 4,
+        "total_views": 960143,
+        "median_views": 264168,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 8169,
+        "like_rate_pct": 0.85
+      }
+    ],
+    "top_creators_by_views": [
+      {
+        "author": "LazarBeam",
+        "video_count": 1,
+        "total_views": 10627634,
+        "median_views": 10627634,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_likes": 128948,
+        "like_rate_pct": 1.21
+      },
+      {
+        "author": "T5G",
+        "video_count": 5,
+        "total_views": 9644476,
+        "median_views": 1244863,
+        "main_category": "隐藏任务/彩蛋与秘密探索",
+        "total_likes": 103104,
+        "like_rate_pct": 1.07
+      },
+      {
+        "author": "Shirrako",
+        "video_count": 3,
+        "total_views": 6866598,
+        "median_views": 590717,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_likes": 70404,
+        "like_rate_pct": 1.03
+      },
+      {
+        "author": "gameranx",
+        "video_count": 3,
+        "total_views": 6789602,
+        "median_views": 2650137,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_likes": 87460,
+        "like_rate_pct": 1.29
+      },
+      {
+        "author": "IceManIsaac",
+        "video_count": 3,
+        "total_views": 4947981,
+        "median_views": 1980297,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_likes": 86525,
+        "like_rate_pct": 1.75
+      },
+      {
+        "author": "TheGamingRevolution",
+        "video_count": 8,
+        "total_views": 4667594,
+        "median_views": 471965,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_likes": 28837,
+        "like_rate_pct": 0.62
+      },
+      {
+        "author": "Arekkz Gaming",
+        "video_count": 11,
+        "total_views": 4367549,
+        "median_views": 365104,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 61081,
+        "like_rate_pct": 1.4
+      },
+      {
+        "author": "Any Austin",
+        "video_count": 1,
+        "total_views": 4094206,
+        "median_views": 4094206,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_likes": 106645,
+        "like_rate_pct": 2.6
+      },
+      {
+        "author": "MrDalekJD",
+        "video_count": 6,
+        "total_views": 2979891,
+        "median_views": 315341,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_likes": 39207,
+        "like_rate_pct": 1.32
+      },
+      {
+        "author": "TGG",
+        "video_count": 6,
+        "total_views": 2777298,
+        "median_views": 456308,
+        "main_category": "稀有载具/传说武器与改装",
+        "total_likes": 49221,
+        "like_rate_pct": 1.77
+      },
+      {
+        "author": "Caylus  ",
+        "video_count": 1,
+        "total_views": 2741990,
+        "median_views": 2741990,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_likes": 23842,
+        "like_rate_pct": 0.87
+      },
+      {
+        "author": "NextGenPlayz",
+        "video_count": 1,
+        "total_views": 2205614,
+        "median_views": 2205614,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_likes": 0,
+        "like_rate_pct": 0.0
+      },
+      {
+        "author": "mau",
+        "video_count": 1,
+        "total_views": 2157631,
+        "median_views": 2157631,
+        "main_category": "沙盒物理实测/流言与6星通缉",
+        "total_likes": 13778,
+        "like_rate_pct": 0.64
+      },
+      {
+        "author": "GAMINGwithTZ",
+        "video_count": 3,
+        "total_views": 2062768,
+        "median_views": 758239,
+        "main_category": "主线流程/多结局与章节防错过",
+        "total_likes": 19074,
+        "like_rate_pct": 0.92
+      },
+      {
+        "author": "MrRoflWaffles",
+        "video_count": 3,
+        "total_views": 2057328,
+        "median_views": 488211,
+        "main_category": "新手技巧/隐藏机制与画质设置",
+        "total_likes": 24362,
+        "like_rate_pct": 1.18
+      }
+    ],
+    "duration_buckets": [
+      {
+        "bucket": "<3分钟(短视频)",
+        "count": 23,
+        "count_pct": 6.1,
+        "median_views": 63497,
+        "total_views": 3219578,
+        "median_like_rate_pct": 0.75
+      },
+      {
+        "bucket": "3-10分钟(精简攻略)",
+        "count": 119,
+        "count_pct": 31.7,
+        "median_views": 90133,
+        "total_views": 21589853,
+        "median_like_rate_pct": 1.07
+      },
+      {
+        "bucket": "10-25分钟(深度解析)",
+        "count": 199,
+        "count_pct": 53.1,
+        "median_views": 166783,
+        "total_views": 96027772,
+        "median_like_rate_pct": 1.18
+      },
+      {
+        "bucket": "25-60分钟(长指南/实况)",
+        "count": 29,
+        "count_pct": 7.7,
+        "median_views": 183278,
+        "total_views": 11299365,
+        "median_like_rate_pct": 1.25
+      },
+      {
+        "bucket": "60分钟+(超长合集)",
+        "count": 4,
+        "count_pct": 1.1,
+        "median_views": 168436,
+        "total_views": 930206,
+        "median_like_rate_pct": 1.07
+      }
+    ]
+  }
+}
