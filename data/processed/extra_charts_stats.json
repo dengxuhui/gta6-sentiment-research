@@ -1,0 +1,205 @@
+{
+  "province_top15": {
+    "top15": [
+      {
+        "location": "广东",
+        "count": 7124,
+        "op_pos": 39.9,
+        "op_neg": 52.2
+      },
+      {
+        "location": "江苏",
+        "count": 3293,
+        "op_pos": 37.4,
+        "op_neg": 50.7
+      },
+      {
+        "location": "浙江",
+        "count": 2886,
+        "op_pos": 36.6,
+        "op_neg": 53.0
+      },
+      {
+        "location": "山东",
+        "count": 2605,
+        "op_pos": 36.6,
+        "op_neg": 54.2
+      },
+      {
+        "location": "四川",
+        "count": 2560,
+        "op_pos": 37.1,
+        "op_neg": 53.1
+      },
+      {
+        "location": "上海",
+        "count": 2340,
+        "op_pos": 38.5,
+        "op_neg": 53.3
+      },
+      {
+        "location": "河南",
+        "count": 1772,
+        "op_pos": 36.3,
+        "op_neg": 54.4
+      },
+      {
+        "location": "北京",
+        "count": 1749,
+        "op_pos": 35.0,
+        "op_neg": 55.1
+      },
+      {
+        "location": "湖北",
+        "count": 1613,
+        "op_pos": 43.4,
+        "op_neg": 46.9
+      },
+      {
+        "location": "河北",
+        "count": 1539,
+        "op_pos": 36.8,
+        "op_neg": 54.1
+      },
+      {
+        "location": "广西",
+        "count": 1485,
+        "op_pos": 42.7,
+        "op_neg": 50.0
+      },
+      {
+        "location": "湖南",
+        "count": 1477,
+        "op_pos": 37.1,
+        "op_neg": 51.3
+      },
+      {
+        "location": "安徽",
+        "count": 1390,
+        "op_pos": 36.2,
+        "op_neg": 54.0
+      },
+      {
+        "location": "福建",
+        "count": 1266,
+        "op_pos": 42.4,
+        "op_neg": 48.3
+      },
+      {
+        "location": "辽宁",
+        "count": 1263,
+        "op_pos": 32.9,
+        "op_neg": 56.7
+      }
+    ]
+  },
+  "hourly": {
+    "bili_peak_hour_cst": 23,
+    "bili_peak_count": 2876,
+    "yt_peak_hour_utc": 13,
+    "yt_peak_count": 2926
+  },
+  "like_pareto": {
+    "bilibili_pareto": {
+      "top_1pct": 38.8,
+      "top_5pct": 70.4,
+      "top_10pct": 83.5,
+      "zero_like_pct": 37.1
+    },
+    "youtube_pareto": {
+      "top_1pct": 77.8,
+      "top_5pct": 92.6,
+      "top_10pct": 96.2,
+      "zero_like_pct": 55.6
+    },
+    "bili_neg_by_tier": {
+      "0赞": 52.8,
+      "1–9赞": 50.7,
+      "10–99赞": 53.2,
+      "100–999赞": 50.4,
+      "1000+赞": 66.7
+    },
+    "yt_neg_by_tier": {
+      "0赞": 60.0,
+      "1–9赞": 65.9,
+      "10–99赞": 68.3,
+      "100–999赞": 69.5,
+      "1000+赞": 57.9
+    }
+  },
+  "cooccurrence": {
+    "bili_top_pairs": [
+      {
+        "pair": "剧情/DEI + 玩法/节奏",
+        "count": 2077
+      },
+      {
+        "pair": "玩法/节奏 + 开放世界",
+        "count": 1443
+      },
+      {
+        "pair": "剧情/DEI + 开放世界",
+        "count": 1278
+      },
+      {
+        "pair": "30帧/性能 + 开放世界",
+        "count": 710
+      },
+      {
+        "pair": "30帧/性能 + PC/价格",
+        "count": 665
+      }
+    ],
+    "yt_top_pairs": [
+      {
+        "pair": "剧情/DEI + 玩法/节奏",
+        "count": 1505
+      },
+      {
+        "pair": "玩法/节奏 + 开放世界",
+        "count": 1111
+      },
+      {
+        "pair": "30帧/性能 + PC/价格",
+        "count": 980
+      },
+      {
+        "pair": "剧情/DEI + 开放世界",
+        "count": 897
+      },
+      {
+        "pair": "剧情/DEI + 媒体/评分",
+        "count": 717
+      }
+    ]
+  },
+  "video_scatter": {
+    "video_points_plotted": 69
+  },
+  "reply_vs_top": {
+    "B站 主评论": {
+      "count": 31316,
+      "pos": 38.6,
+      "neg": 50.9,
+      "avg_len": 46.5
+    },
+    "B站 楼中楼": {
+      "count": 14828,
+      "pos": 37.8,
+      "neg": 54.9,
+      "avg_len": 30.9
+    },
+    "YouTube 主评论": {
+      "count": 31505,
+      "pos": 32.6,
+      "neg": 60.5,
+      "avg_len": 137.4
+    },
+    "YouTube 楼中楼": {
+      "count": 16671,
+      "pos": 25.8,
+      "neg": 69.9,
+      "avg_len": 116.7
+    }
+  }
+}
