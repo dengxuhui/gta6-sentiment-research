@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import time
 import urllib.parse
 from pathlib import Path
@@ -45,7 +46,7 @@ def sign_wbi(params: dict[str, Any], img_key: str, sub_key: str) -> dict[str, An
         k: "".join(ch for ch in str(v) if ch not in "!'()*")
         for k, v in signed.items()
     }
-    query = urllib.parse.urlencode(filtered)
+    query = urllib.parse.urlencode(filtered, quote_via=urllib.parse.quote)
     signed["w_rid"] = hashlib.md5((query + mixin_key).encode("utf-8")).hexdigest()
     return signed
 
@@ -64,14 +65,15 @@ def fetch_video_comments(
     aid: int,
     img_key: str,
     sub_key: str,
-    max_comments: int = 300,
+    max_comments: int = 1800,
 ) -> list[dict[str, Any]]:
     collected: list[dict[str, Any]] = []
     seen_rpids: set[int] = set()
-    pagination_str = json.dumps({"offset": ""})
+    pagination_str = json.dumps({"offset": ""}, separators=(",", ":"))
 
     page = 0
-    while len(collected) < max_comments and page < 25:
+    max_pages = max(80, max_comments // 15)
+    while len(collected) < max_comments and page < max_pages:
         page += 1
         params = sign_wbi(
             {
@@ -85,11 +87,19 @@ def fetch_video_comments(
             img_key,
             sub_key,
         )
-        resp = client.get("https://api.bilibili.com/x/v2/reply/wbi/main", params=params)
-        resp.raise_for_status()
-        payload = resp.json()
+        try:
+            resp = client.get("https://api.bilibili.com/x/v2/reply/wbi/main", params=params)
+            resp.raise_for_status()
+            payload = resp.json()
+        except Exception as e:
+            print(f"  [WARN] aid={aid} page={page} request error: {e}")
+            time.sleep(2.0)
+            continue
+
         if payload.get("code") != 0:
             print(f"  [WARN] aid={aid} page={page} code={payload.get('code')} msg={payload.get('message')}")
+            if payload.get("code") in (-412, -509):
+                time.sleep(5.0)
             break
 
         data = payload.get("data") or {}
@@ -114,8 +124,8 @@ def fetch_video_comments(
         next_offset = (cursor.get("pagination_reply") or {}).get("next_offset")
         if cursor.get("is_end") or not next_offset:
             break
-        pagination_str = json.dumps({"offset": next_offset})
-        time.sleep(0.8)
+        pagination_str = json.dumps({"offset": next_offset}, separators=(",", ":"))
+        time.sleep(0.55)
 
     return collected
 
@@ -123,11 +133,15 @@ def fetch_video_comments(
 def extract_reply(r: dict[str, Any], is_sub: bool, parent_rpid: int | None = None) -> dict[str, Any]:
     member = r.get("member") or {}
     reply_control = r.get("reply_control") or {}
+    level_info = member.get("level_info") or {}
+    vip = member.get("vip") or {}
     return {
         "comment_id": str(r["rpid"]),
         "parent_id": str(parent_rpid) if parent_rpid else None,
         "is_sub_reply": is_sub,
         "author_id_raw": str(member.get("mid", "")),
+        "author_level": int(level_info.get("current_level", 0) or 0),
+        "author_is_vip": bool(vip.get("vipStatus", 0)),
         "text": (r.get("content") or {}).get("message", ""),
         "like_count": int(r.get("like", 0) or 0),
         "reply_count": int(r.get("rcount", 0) or 0),
@@ -145,42 +159,60 @@ def main() -> None:
             "Please add BILIBILI_COOKIE='SESSDATA=...' to .env and re-run."
         )
 
+    # Normalize whitespace-separated cookie pairs (e.g. "SESSDATA=x bili_jct=y") into "; "-separated
+    normalized_cookie = re.sub(r"\s+(?=[A-Za-z0-9_]+=)", "; ", cookie)
+
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
             "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
         ),
         "Referer": "https://www.bilibili.com/",
-        "Cookie": cookie,
     }
     client = httpx.Client(headers=headers, timeout=20.0, follow_redirects=True)
+    for part in normalized_cookie.split(";"):
+        part = part.strip()
+        if "=" in part:
+            k, v = part.split("=", 1)
+            client.cookies.set(k.strip(), v.strip(), domain=".bilibili.com")
+
+    if "buvid3" not in client.cookies:
+        spi = client.get("https://api.bilibili.com/x/frontend/finger/spi").json()
+        if spi.get("code") == 0:
+            client.cookies.set("buvid3", spi["data"]["b_3"], domain=".bilibili.com")
+            client.cookies.set("buvid4", spi["data"]["b_4"], domain=".bilibili.com")
+
     img_key, sub_key = get_wbi_keys(client)
 
     videos = [v for v in json.loads(SELECTED_PATH.read_text(encoding="utf-8")) if v["platform"] == "bilibili"]
-    max_per_video = int(os.getenv("BILIBILI_MAX_COMMENTS_PER_VIDEO", "300"))
+    default_max = int(os.getenv("BILIBILI_MAX_COMMENTS_PER_VIDEO", "1800"))
 
     total = 0
     for idx, v in enumerate(videos, 1):
         bvid = v["video_id"]
         out_file = OUT_DIR / f"{bvid}.json"
+        review_cnt = int(v.get("review_count") or 0)
+        # Scale target per video proportionally: mega-videos up to 3000, mid 1800, smaller 1200
+        target = min(3000, default_max + 1200) if review_cnt >= 8000 else default_max
         if out_file.exists():
             existing = json.loads(out_file.read_text(encoding="utf-8"))
-            print(f"[{idx:2d}/{len(videos)}] {bvid} already collected ({len(existing)} comments), skipping")
-            total += len(existing)
-            continue
+            if len(existing) >= min(target * 0.6, max(100, review_cnt * 0.5)):
+                print(f"[{idx:2d}/{len(videos)}] {bvid} already collected ({len(existing)} comments), skipping", flush=True)
+                total += len(existing)
+                continue
 
         aid = v.get("aid")
         if not aid:
             view = client.get(f"https://api.bilibili.com/x/web-interface/view?bvid={bvid}").json()
             aid = view["data"]["aid"]
 
-        comments = fetch_video_comments(client, int(aid), img_key, sub_key, max_comments=max_per_video)
+        comments = fetch_video_comments(client, int(aid), img_key, sub_key, max_comments=target)
         out_file.write_text(json.dumps(comments, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"[{idx:2d}/{len(videos)}] {bvid} ({v['category']}) -> {len(comments)} comments | {v['title'][:40]}")
+        print(f"[{idx:2d}/{len(videos)}] {bvid} ({v['category']}) -> {len(comments)} comments | {v['title'][:40]}", flush=True)
         total += len(comments)
-        time.sleep(1.2)
+        time.sleep(1.0)
 
-    print(f"Done! Total Bilibili comments collected: {total}")
+    print(f"Done! Total Bilibili comments collected: {total}", flush=True)
 
 
 if __name__ == "__main__":

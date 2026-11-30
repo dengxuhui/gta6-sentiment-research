@@ -26,13 +26,14 @@ OUT_DIR = ROOT / "data" / "raw" / "youtube_comments"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def fetch_via_api(client: httpx.Client, video_id: str, api_key: str, max_comments: int = 300) -> list[dict[str, Any]]:
+def fetch_via_api(client: httpx.Client, video_id: str, api_key: str, max_comments: int = 2200) -> list[dict[str, Any]]:
     collected: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
     page_token: str | None = None
 
     while len(collected) < max_comments:
         params: dict[str, Any] = {
-            "part": "snippet",
+            "part": "snippet,replies",
             "videoId": video_id,
             "order": "relevance",
             "maxResults": 100,
@@ -47,26 +48,51 @@ def fetch_via_api(client: httpx.Client, video_id: str, api_key: str, max_comment
         data = resp.json()
         for item in data.get("items", []):
             top = item["snippet"]["topLevelComment"]
-            snip = top["snippet"]
-            pub = snip.get("publishedAt", "")
-            ctime = int(datetime.fromisoformat(pub.replace("Z", "+00:00")).timestamp()) if pub else 0
-            collected.append(
-                {
-                    "comment_id": top["id"],
-                    "parent_id": None,
-                    "is_sub_reply": False,
-                    "author_id_raw": snip.get("authorChannelId", {}).get("value", "") or snip.get("authorDisplayName", ""),
-                    "text": snip.get("textDisplay", ""),
-                    "like_count": int(snip.get("likeCount", 0) or 0),
-                    "reply_count": int(item["snippet"].get("totalReplyCount", 0) or 0),
-                    "ctime": ctime,
-                    "location": "",
-                }
-            )
+            top_id = str(top["id"])
+            if top_id not in seen_ids:
+                seen_ids.add(top_id)
+                snip = top["snippet"]
+                pub = snip.get("publishedAt", "")
+                ctime = int(datetime.fromisoformat(pub.replace("Z", "+00:00")).timestamp()) if pub else 0
+                collected.append(
+                    {
+                        "comment_id": top_id,
+                        "parent_id": None,
+                        "is_sub_reply": False,
+                        "author_id_raw": snip.get("authorChannelId", {}).get("value", "") or snip.get("authorDisplayName", ""),
+                        "text": snip.get("textDisplay", ""),
+                        "like_count": int(snip.get("likeCount", 0) or 0),
+                        "reply_count": int(item["snippet"].get("totalReplyCount", 0) or 0),
+                        "ctime": ctime,
+                        "location": "",
+                    }
+                )
+            # Include inline sub-replies returned at zero extra quota cost
+            for rep in (item.get("replies") or {}).get("comments") or []:
+                rep_id = str(rep["id"])
+                if rep_id in seen_ids:
+                    continue
+                seen_ids.add(rep_id)
+                rsnip = rep["snippet"]
+                rpub = rsnip.get("publishedAt", "")
+                rctime = int(datetime.fromisoformat(rpub.replace("Z", "+00:00")).timestamp()) if rpub else 0
+                collected.append(
+                    {
+                        "comment_id": rep_id,
+                        "parent_id": top_id,
+                        "is_sub_reply": True,
+                        "author_id_raw": rsnip.get("authorChannelId", {}).get("value", "") or rsnip.get("authorDisplayName", ""),
+                        "text": rsnip.get("textDisplay", ""),
+                        "like_count": int(rsnip.get("likeCount", 0) or 0),
+                        "reply_count": 0,
+                        "ctime": rctime,
+                        "location": "",
+                    }
+                )
         page_token = data.get("nextPageToken")
         if not page_token:
             break
-        time.sleep(0.3)
+        time.sleep(0.2)
 
     return collected[:max_comments]
 
@@ -121,7 +147,7 @@ def main() -> None:
         )
 
     videos = [v for v in json.loads(SELECTED_PATH.read_text(encoding="utf-8")) if v["platform"] == "youtube"]
-    max_per_video = int(os.getenv("YOUTUBE_MAX_COMMENTS_PER_VIDEO", "300"))
+    max_per_video = int(os.getenv("YOUTUBE_MAX_COMMENTS_PER_VIDEO", "2200"))
     client = httpx.Client(timeout=20.0)
 
     total = 0
@@ -130,7 +156,7 @@ def main() -> None:
         out_file = OUT_DIR / f"{vid}.json"
         if out_file.exists():
             existing = json.loads(out_file.read_text(encoding="utf-8"))
-            print(f"[{idx:2d}/{len(videos)}] {vid} already collected ({len(existing)} comments), skipping")
+            print(f"[{idx:2d}/{len(videos)}] {vid} already collected ({len(existing)} comments), skipping", flush=True)
             total += len(existing)
             continue
 
@@ -140,15 +166,15 @@ def main() -> None:
             else:
                 comments = fetch_via_ytdlp(vid, max_comments=max_per_video, browser=browser, cookies_file=cookies_file)
         except Exception as e:
-            print(f"[{idx:2d}/{len(videos)}] WARN {vid}: {e}")
+            print(f"[{idx:2d}/{len(videos)}] WARN {vid}: {e}", flush=True)
             continue
 
         out_file.write_text(json.dumps(comments, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"[{idx:2d}/{len(videos)}] {vid} ({v['category']}) -> {len(comments)} comments | {v['title'][:45]}")
+        print(f"[{idx:2d}/{len(videos)}] {vid} ({v['category']}) -> {len(comments)} comments | {v['title'][:45]}", flush=True)
         total += len(comments)
-        time.sleep(0.8)
+        time.sleep(0.5)
 
-    print(f"Done! Total YouTube comments collected: {total}")
+    print(f"Done! Total YouTube comments collected: {total}", flush=True)
 
 
 if __name__ == "__main__":
