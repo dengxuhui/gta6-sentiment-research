@@ -1,0 +1,1393 @@
+{
+  "generated_at": "2026-11-30T07:10:33.357248+00:00",
+  "overview": {
+    "total_cleaned": 94320,
+    "total_videos": 69,
+    "bilibili_all": 46144,
+    "bilibili_launch_videos": 31,
+    "bilibili_prelaunch_4vids_total": 4953,
+    "bilibili_pre_nov18_comments": 4853,
+    "bilibili_prelaunch_4vids_post_nov18": 100,
+    "bilibili_launch_window": 41191,
+    "bilibili_launch_despam": 40673,
+    "youtube_all": 48176,
+    "youtube_en": 38064,
+    "youtube_non_en": 10112,
+    "youtube_non_en_by_lang": {
+      "es": 3943,
+      "de": 1880,
+      "ko": 1746,
+      "ja": 1474,
+      "pt": 1069
+    },
+    "zhihu_answers": 43,
+    "zhihu_total_votes": 23015
+  },
+  "audit_traps": {
+    "bili_top15_positive_false_positives": 14,
+    "bili_top15_positive_total": 15,
+    "emoji_only_launch": {
+      "pos": 37,
+      "neg": 43
+    },
+    "emoji_only_full": {
+      "pos": 46,
+      "neg": 49
+    },
+    "gei_ta_ai_le_traps": 18,
+    "yt_en_negation_missed": {
+      "neg_plus_pos": 78,
+      "neg_plus_neg": 167
+    },
+    "gameranx_review_with_pinned": {
+      "cnt_pos": 31.41,
+      "cnt_neg": 62.68,
+      "cnt_mix": 5.91,
+      "lw_pos": 68.77,
+      "lw_neg": 29.73,
+      "lw_mix": 1.5,
+      "opinionated_count": 2369
+    },
+    "gameranx_review_without_pinned": {
+      "cnt_pos": 31.38,
+      "cnt_neg": 62.71,
+      "cnt_mix": 5.91,
+      "lw_pos": 41.1,
+      "lw_neg": 56.08,
+      "lw_mix": 2.82,
+      "opinionated_count": 2368
+    },
+    "yt_en_all_with_pinned": {
+      "cnt_pos": 27.64,
+      "cnt_neg": 66.47,
+      "cnt_mix": 5.88,
+      "lw_pos": 39.48,
+      "lw_neg": 59.17,
+      "lw_mix": 1.35,
+      "opinionated_count": 6544
+    },
+    "yt_en_all_without_pinned": {
+      "cnt_pos": 27.63,
+      "cnt_neg": 66.48,
+      "cnt_mix": 5.88,
+      "lw_pos": 32.16,
+      "lw_neg": 66.33,
+      "lw_mix": 1.51,
+      "opinionated_count": 6543
+    },
+    "spammer": {
+      "author_hash": "bilibili_43c6e5d2d5e5",
+      "total_comments": 518,
+      "target_video": "BV1nHs46gELD",
+      "target_video_total": 1749,
+      "share_of_video_pct": 29.62,
+      "sub_replies": 515,
+      "share_of_video_replies_pct": 56.1,
+      "distinct_parent_threads": 504,
+      "locations": {
+        "奥地利": 470,
+        "斯洛文尼亚": 15,
+        "克罗地亚": 33
+      }
+    },
+    "digital_foundry_comments": 5276
+  },
+  "four_level_controlled": {
+    "levels": {
+      "L1_launch_full": {
+        "label": "L1 发售期全量",
+        "bili_n": 41191,
+        "yt_n": 38064
+      },
+      "L2_excl_tech": {
+        "label": "L2 剔除30帧专场",
+        "bili_n": 39712,
+        "yt_n": 32788
+      },
+      "L3_strict_rev": {
+        "label": "L3 主流评测对齐",
+        "bili_n": 7699,
+        "yt_n": 13698
+      },
+      "L4_ign_same": {
+        "label": "L4 IGN同源视频",
+        "bili_n": 2974,
+        "yt_n": 1992
+      }
+    },
+    "topics": {
+      "cross_border": {
+        "label": "跨洋凝视(看对方怎么骂)",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 311,
+            "bili_pct": 0.76,
+            "yt_cnt": 18,
+            "yt_pct": 0.05,
+            "ratio_b_over_y": 15.97
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 306,
+            "bili_pct": 0.77,
+            "yt_cnt": 18,
+            "yt_pct": 0.05,
+            "ratio_b_over_y": 14.04
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 25,
+            "bili_pct": 0.32,
+            "yt_cnt": 3,
+            "yt_pct": 0.02,
+            "ratio_b_over_y": 14.83
+          },
+          "L4_ign_same": {
+            "bili_cnt": 15,
+            "bili_pct": 0.5,
+            "yt_cnt": 0,
+            "yt_pct": 0.0,
+            "ratio_b_over_y": null
+          }
+        }
+      },
+      "tlou2": {
+        "label": "《美末》/ 顽皮狗类比",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 310,
+            "bili_pct": 0.75,
+            "yt_cnt": 49,
+            "yt_pct": 0.13,
+            "ratio_b_over_y": 5.85
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 306,
+            "bili_pct": 0.77,
+            "yt_cnt": 42,
+            "yt_pct": 0.13,
+            "ratio_b_over_y": 6.02
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 45,
+            "bili_pct": 0.58,
+            "yt_cnt": 17,
+            "yt_pct": 0.12,
+            "ratio_b_over_y": 4.71
+          },
+          "L4_ign_same": {
+            "bili_cnt": 17,
+            "bili_pct": 0.57,
+            "yt_cnt": 2,
+            "yt_pct": 0.1,
+            "ratio_b_over_y": 5.69
+          }
+        }
+      },
+      "dei_woke": {
+        "label": "显性 DEI / 女拳 / 龟男标签",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 2717,
+            "bili_pct": 6.6,
+            "yt_cnt": 649,
+            "yt_pct": 1.71,
+            "ratio_b_over_y": 3.87
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 2690,
+            "bili_pct": 6.77,
+            "yt_cnt": 641,
+            "yt_pct": 1.95,
+            "ratio_b_over_y": 3.46
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 158,
+            "bili_pct": 2.05,
+            "yt_cnt": 185,
+            "yt_pct": 1.35,
+            "ratio_b_over_y": 1.52
+          },
+          "L4_ign_same": {
+            "bili_cnt": 49,
+            "bili_pct": 1.65,
+            "yt_cnt": 13,
+            "yt_pct": 0.65,
+            "ratio_b_over_y": 2.52
+          }
+        }
+      },
+      "ending": {
+        "label": "结局争议",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 999,
+            "bili_pct": 2.43,
+            "yt_cnt": 260,
+            "yt_pct": 0.68,
+            "ratio_b_over_y": 3.55
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 997,
+            "bili_pct": 2.51,
+            "yt_cnt": 259,
+            "yt_pct": 0.79,
+            "ratio_b_over_y": 3.18
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 66,
+            "bili_pct": 0.86,
+            "yt_cnt": 95,
+            "yt_pct": 0.69,
+            "ratio_b_over_y": 1.24
+          },
+          "L4_ign_same": {
+            "bili_cnt": 17,
+            "bili_pct": 0.57,
+            "yt_cnt": 4,
+            "yt_pct": 0.2,
+            "ratio_b_over_y": 2.85
+          }
+        }
+      },
+      "tech_30fps_official": {
+        "label": "30帧 / 性能 (官方标签)",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 1878,
+            "bili_pct": 4.56,
+            "yt_cnt": 4063,
+            "yt_pct": 10.67,
+            "ratio_b_over_y": 0.43
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 1682,
+            "bili_pct": 4.24,
+            "yt_cnt": 1566,
+            "yt_pct": 4.78,
+            "ratio_b_over_y": 0.89
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 556,
+            "bili_pct": 7.22,
+            "yt_cnt": 716,
+            "yt_pct": 5.23,
+            "ratio_b_over_y": 1.38
+          },
+          "L4_ign_same": {
+            "bili_cnt": 200,
+            "bili_pct": 6.72,
+            "yt_cnt": 79,
+            "yt_pct": 3.97,
+            "ratio_b_over_y": 1.7
+          }
+        }
+      },
+      "media_official": {
+        "label": "媒体99分 / 评分公信力",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 2251,
+            "bili_pct": 5.46,
+            "yt_cnt": 4623,
+            "yt_pct": 12.15,
+            "ratio_b_over_y": 0.45
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 2251,
+            "bili_pct": 5.67,
+            "yt_cnt": 4276,
+            "yt_pct": 13.04,
+            "ratio_b_over_y": 0.43
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 649,
+            "bili_pct": 8.43,
+            "yt_cnt": 2116,
+            "yt_pct": 15.45,
+            "ratio_b_over_y": 0.55
+          },
+          "L4_ign_same": {
+            "bili_cnt": 298,
+            "bili_pct": 10.02,
+            "yt_cnt": 422,
+            "yt_pct": 21.18,
+            "ratio_b_over_y": 0.47
+          }
+        }
+      },
+      "tribal_labels": {
+        "label": "阵营标签 (孝子/Glazer等)",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 371,
+            "bili_pct": 0.9,
+            "yt_cnt": 843,
+            "yt_pct": 2.21,
+            "ratio_b_over_y": 0.41
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 369,
+            "bili_pct": 0.93,
+            "yt_cnt": 739,
+            "yt_pct": 2.25,
+            "ratio_b_over_y": 0.41
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 52,
+            "bili_pct": 0.68,
+            "yt_cnt": 320,
+            "yt_pct": 2.34,
+            "ratio_b_over_y": 0.29
+          },
+          "L4_ign_same": {
+            "bili_cnt": 24,
+            "bili_pct": 0.81,
+            "yt_cnt": 32,
+            "yt_pct": 1.61,
+            "ratio_b_over_y": 0.5
+          }
+        }
+      },
+      "review_bomb": {
+        "label": "差评轰炸 / M站删评",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 52,
+            "bili_pct": 0.13,
+            "yt_cnt": 206,
+            "yt_pct": 0.54,
+            "ratio_b_over_y": 0.23
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 52,
+            "bili_pct": 0.13,
+            "yt_cnt": 200,
+            "yt_pct": 0.61,
+            "ratio_b_over_y": 0.21
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 1,
+            "bili_pct": 0.01,
+            "yt_cnt": 40,
+            "yt_pct": 0.29,
+            "ratio_b_over_y": 0.04
+          },
+          "L4_ign_same": {
+            "bili_cnt": 1,
+            "bili_pct": 0.03,
+            "yt_cnt": 7,
+            "yt_pct": 0.35,
+            "ratio_b_over_y": 0.1
+          }
+        }
+      },
+      "survival_ritual": {
+        "label": "13年存活 / Before GTA6 仪式",
+        "by_level": {
+          "L1_launch_full": {
+            "bili_cnt": 71,
+            "bili_pct": 0.17,
+            "yt_cnt": 880,
+            "yt_pct": 2.31,
+            "ratio_b_over_y": 0.07
+          },
+          "L2_excl_tech": {
+            "bili_cnt": 70,
+            "bili_pct": 0.18,
+            "yt_cnt": 838,
+            "yt_pct": 2.56,
+            "ratio_b_over_y": 0.07
+          },
+          "L3_strict_rev": {
+            "bili_cnt": 19,
+            "bili_pct": 0.25,
+            "yt_cnt": 471,
+            "yt_pct": 3.44,
+            "ratio_b_over_y": 0.07
+          },
+          "L4_ign_same": {
+            "bili_cnt": 10,
+            "bili_pct": 0.34,
+            "yt_cnt": 81,
+            "yt_pct": 4.07,
+            "ratio_b_over_y": 0.08
+          }
+        }
+      }
+    }
+  },
+  "top30_manual": {
+    "bilibili_launch_top30": {
+      "n": 30,
+      "excluded_creator_pinned_id": "bilibili_324931819488",
+      "critique_irony": 20,
+      "meme_meta_neutral": 8,
+      "warm_positive": 2,
+      "rule_tagged_neutral": 21,
+      "rule_tagged_negative": 6,
+      "rule_tagged_positive": 2,
+      "items": [
+        {
+          "rank": 1,
+          "comment_id": "bilibili_324388612560",
+          "video_id": "BV1WMsm6zEfn",
+          "like_count": 10462,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "没有人会怀疑GTA6是否能取得成功，大家都在好奇它能获得多大的成功。"
+        },
+        {
+          "rank": 2,
+          "comment_id": "bilibili_320834611489",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 4307,
+          "rule_sentiment": "negative",
+          "manual_stance": "critique_irony",
+          "excerpt": "9.9分虚高了，用户打个虚低不过分吧"
+        },
+        {
+          "rank": 3,
+          "comment_id": "bilibili_324461663584",
+          "video_id": "BV1nHs46gELD",
+          "like_count": 4286,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "以前非常明显的罪恶风格，粗粝的现实主义，愤世嫉俗还有粗鲁的男子气概几乎全部消失了 ， 最明显的就是你感受不到r星一直以来那股玩世不恭的邪气和怒气。 六代取而代之"
+        },
+        {
+          "rank": 4,
+          "comment_id": "bilibili_324746700768",
+          "video_id": "BV1r6yhzHEAm",
+          "like_count": 2822,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "刀工梦寐以求的现实游戏双重体验"
+        },
+        {
+          "rank": 5,
+          "comment_id": "bilibili_321014879489",
+          "video_id": "BV1rXy5zuEmC",
+          "like_count": 2687,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "第三章就没劲了，看来这代最耐玩的是媒体评分页。"
+        },
+        {
+          "rank": 6,
+          "comment_id": "bilibili_324392647104",
+          "video_id": "BV1Szsm6EEan",
+          "like_count": 2650,
+          "rule_sentiment": "neutral",
+          "manual_stance": "warm_positive",
+          "excerpt": "我因为身体原因，现实里没办法走路、自由出门，平时行动很不方便。玩这个系列感觉自己像正常人一样，这是其他游戏给不了我的感觉。在游戏里我可以随便走路、跑跳、开车兜风"
+        },
+        {
+          "rank": 7,
+          "comment_id": "bilibili_324811552480",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 2317,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "玩到现在给我的感觉"
+        },
+        {
+          "rank": 8,
+          "comment_id": "bilibili_321359211889",
+          "video_id": "BV1eDy6ziEio",
+          "like_count": 2300,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "我想玩这个[doge]"
+        },
+        {
+          "rank": 9,
+          "comment_id": "bilibili_325335753536",
+          "video_id": "BV1rr1xzgEBq",
+          "like_count": 2298,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "说实话，我不在意角色的腿毛真不真实，也不在意NPC是否重复，这些优点等于没有"
+        },
+        {
+          "rank": 10,
+          "comment_id": "bilibili_321038533873",
+          "video_id": "BV1rXy5zuEmC",
+          "like_count": 2043,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "R星考子只会说GTA剧情不是最重要的，画质玩法顶级就够了[喜极而泣]"
+        },
+        {
+          "rank": 11,
+          "comment_id": "bilibili_324677866928",
+          "video_id": "BV1CEypzeEBj",
+          "like_count": 2006,
+          "rule_sentiment": "neutral",
+          "manual_stance": "warm_positive",
+          "excerpt": "毫无违和感"
+        },
+        {
+          "rank": 12,
+          "comment_id": "bilibili_320854352369",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 1996,
+          "rule_sentiment": "negative",
+          "manual_stance": "critique_irony",
+          "excerpt": "这游戏别的都很好，支线任务做的也很好，都有gta水准，但是反而是主线任务拉跨了。 给我的感觉是编剧不行。以前的gta编剧都很接地气，感觉编剧自己都很有人生经历或"
+        },
+        {
+          "rank": 13,
+          "comment_id": "bilibili_324892956256",
+          "video_id": "BV1fEyjzgELS",
+          "like_count": 1973,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "现实里这么玩就得了游戏里千万不要这么做"
+        },
+        {
+          "rank": 14,
+          "comment_id": "bilibili_321005643649",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 1927,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "外网有人删除了虚假和低质量评论，结果分数从5.6掉到了4[辣眼睛]"
+        },
+        {
+          "rank": 15,
+          "comment_id": "bilibili_321028407073",
+          "video_id": "BV1r6yhzHEAm",
+          "like_count": 1873,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "r星不是追求真实感嘛，连二十年代的社会风气都给你还原了"
+        },
+        {
+          "rank": 16,
+          "comment_id": "bilibili_321016215329",
+          "video_id": "BV1rXy5zuEmC",
+          "like_count": 1841,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "根据我这几天观测到的情况，好像没见有人出视频夸剧情，夸人设啥的，说男女主是个正常人的都不多见，从某种角度来说能够说明问题了哈哈。[doge]"
+        },
+        {
+          "rank": 17,
+          "comment_id": "bilibili_320592544065",
+          "video_id": "BV1WMsm6zEfn",
+          "like_count": 1771,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "吓哭了 毫无意外的分数[笑哭]今年tga绝对是有6选6了"
+        },
+        {
+          "rank": 18,
+          "comment_id": "bilibili_324909115056",
+          "video_id": "BV1fEyjzgELS",
+          "like_count": 1768,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "额好像在不知名的角落已经有人达成了，只是无人问津"
+        },
+        {
+          "rank": 19,
+          "comment_id": "bilibili_324491756768",
+          "video_id": "BV1nHs46gELD",
+          "like_count": 1715,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "我认为不靠外表也能塑造好角色"
+        },
+        {
+          "rank": 20,
+          "comment_id": "bilibili_324460436416",
+          "video_id": "BV1nHs46gELD",
+          "like_count": 1647,
+          "rule_sentiment": "negative",
+          "manual_stance": "critique_irony",
+          "excerpt": "我很讨厌露西亚，因为她跟gta5里的拉玛一个性格，却没有一个富兰克林来批判她，甚至编剧还无时无刻不在暗示着她爱闯祸是对的，生理性不适"
+        },
+        {
+          "rank": 21,
+          "comment_id": "bilibili_324633948848",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 1475,
+          "rule_sentiment": "negative",
+          "manual_stance": "critique_irony",
+          "excerpt": "媒体评测仔细看的话，其实很多都指出了缺点，结果最后打个满分 这就很不对劲了，跟当年美末2很像"
+        },
+        {
+          "rank": 22,
+          "comment_id": "bilibili_321056183505",
+          "video_id": "BV1fEyjzgELS",
+          "like_count": 1447,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "我去，好像犯法了"
+        },
+        {
+          "rank": 23,
+          "comment_id": "bilibili_324664840368",
+          "video_id": "BV1WMsm6zEfn",
+          "like_count": 1423,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "致敬主机玩家最少，评价最高的国区🫡"
+        },
+        {
+          "rank": 24,
+          "comment_id": "bilibili_324528261984",
+          "video_id": "BV1Qvss6QEx2",
+          "like_count": 1407,
+          "rule_sentiment": "negative",
+          "manual_stance": "critique_irony",
+          "excerpt": "太棒了！我们可以在GTA里搬桌子，刷墙，修楼梯，给女友买杂货，为了拉丁裔女友捅的大娄子出生入死！并且放弃金发大波浪！[星星眼]"
+        },
+        {
+          "rank": 25,
+          "comment_id": "bilibili_324937616800",
+          "video_id": "BV1hZyQzhEq3",
+          "like_count": 1393,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "既然pc不挣钱，那r星也没必要紧张了，pc只是小鱼小肉，影响不了主机大局的，所以大大方方玩吧，大不了pc上了再补票呗，不想补的等十年后e宝送[吃瓜]"
+        },
+        {
+          "rank": 26,
+          "comment_id": "bilibili_321068781265",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 1371,
+          "rule_sentiment": "neutral",
+          "manual_stance": "meme_meta",
+          "excerpt": "666知晓一切的人"
+        },
+        {
+          "rank": 27,
+          "comment_id": "bilibili_321042014145",
+          "video_id": "BV1r6yhzHEAm",
+          "like_count": 1371,
+          "rule_sentiment": "negative",
+          "manual_stance": "critique_irony",
+          "excerpt": "我还记得发售前多少人信誓旦旦的说：r星是不会翻车暴雷的，世界上任何一个公司都可以，但是r星不会，为什么？因为他是r星啊！[大笑]"
+        },
+        {
+          "rank": 28,
+          "comment_id": "bilibili_320842575473",
+          "video_id": "BV1i1ybzgE9P",
+          "like_count": 1350,
+          "rule_sentiment": "mixed",
+          "manual_stance": "critique_irony",
+          "excerpt": "简单来说，你那么多媒体敢打满分，总分99分，称呼其为本时代最伟大的游戏没有之一。（ign视频里提到的唯一一个缺点是画面只有30帧） 那作为本时代唯一真神，牛都吹"
+        },
+        {
+          "rank": 29,
+          "comment_id": "bilibili_320643799233",
+          "video_id": "BV18Wst6oEQR",
+          "like_count": 1301,
+          "rule_sentiment": "positive",
+          "manual_stance": "critique_irony",
+          "excerpt": "我来实话实说一下，对比前作以北扬克顿案的惊艳开场，这一部反而很像四代那种平铺直叙的感觉，而且丹豪瑟走了后，感觉其他编剧知道自己写不出那样的惊艳剧本，反而从日常化"
+        },
+        {
+          "rank": 30,
+          "comment_id": "bilibili_324939504320",
+          "video_id": "BV1hZyQzhEq3",
+          "like_count": 1291,
+          "rule_sentiment": "positive",
+          "manual_stance": "meme_meta",
+          "excerpt": "最让我佩服的还是这些社区大佬，包括gta6在内，前面还有众多塞尔达、血源诅咒、恶魔之魂等移植版，都是自己写代码掏腰包跑ai,最后免费分享。[支持]"
+        }
+      ]
+    },
+    "youtube_en_top30": {
+      "n": 30,
+      "excluded_creator_pinned_id": "youtube_UgziCDndrrlL1vma5Qp4AaABAg",
+      "critique_irony": 13,
+      "ritual_rip_comedy": 14,
+      "calm_neutral_diag": 3,
+      "rule_tagged_neutral": 30,
+      "rule_tagged_negative": 0,
+      "rule_tagged_positive": 0,
+      "items": [
+        {
+          "rank": 1,
+          "comment_id": "youtube_UgwVd_wMWQ2jk_6QyVt4AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 36945,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "Florida man reviews Florida man simulator 2026"
+        },
+        {
+          "rank": 2,
+          "comment_id": "youtube_Ugwt7OJLyuzYZOxREbF4AaABAg",
+          "video_id": "vVVIWEGciKk",
+          "like_count": 35417,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "GTA 6 - After you buy"
+        },
+        {
+          "rank": 3,
+          "comment_id": "youtube_UgyEFLgP6T83R7tYPHR4AaABAg",
+          "video_id": "agBEh5aZ_Go",
+          "like_count": 33220,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "We actually got the GTA VI review before GTA VI 😭💀"
+        },
+        {
+          "rank": 4,
+          "comment_id": "youtube_UgyttGGizWMCSSarVKl4AaABAg",
+          "video_id": "agBEh5aZ_Go",
+          "like_count": 29714,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "Some of us may never witness another GTA launch again It's a pleasure to share t"
+        },
+        {
+          "rank": 5,
+          "comment_id": "youtube_UgyeCmy9nZ2Ox005Dtp4AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 23668,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "It’s not as good as SpongeBob Battle for Bikini Bottom but it’s a close second"
+        },
+        {
+          "rank": 6,
+          "comment_id": "youtube_UgxeN-9PKAUAsECSPE54AaABAg",
+          "video_id": "agBEh5aZ_Go",
+          "like_count": 20990,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "RIP to the friends, family, acquaintances. Etc who lost thier lives while waitin"
+        },
+        {
+          "rank": 7,
+          "comment_id": "youtube_Ugy3u4ogvWUeUSxCt754AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 17208,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "GTA fans were crying about how long it took to develop. Meanwhile Elder Scrolls "
+        },
+        {
+          "rank": 8,
+          "comment_id": "youtube_UgzE-h13WFLwWzAvxQ94AaABAg",
+          "video_id": "NBV_oeNEaxw",
+          "like_count": 15900,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "The fact GTA 6 was nominated for GOTY before release is insane"
+        },
+        {
+          "rank": 9,
+          "comment_id": "youtube_UgwoizjJf2AKOCdVW_14AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 15851,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "Remember that GTA 1 was delayed for 13.8B years. Let that sink in."
+        },
+        {
+          "rank": 10,
+          "comment_id": "youtube_UgwwC74dBi465pIMbhJ4AaABAg",
+          "video_id": "NBV_oeNEaxw",
+          "like_count": 14768,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "Metacritic is in removing the negative reviews doing damage control."
+        },
+        {
+          "rank": 11,
+          "comment_id": "youtube_Ugyti1Hv-PC5bm1lJ4R4AaABAg",
+          "video_id": "zf2aKusfbtE",
+          "like_count": 13457,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "Basically, this isn't the same company that made GTA V. And that's objectively t"
+        },
+        {
+          "rank": 12,
+          "comment_id": "youtube_UgwIWcRUDxoDmJ0DTi54AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 13343,
+          "rule_sentiment": "neutral",
+          "manual_stance": "calm_neutral_diag",
+          "excerpt": "Honestly, no game will live up to the hype after a decade of anticipation."
+        },
+        {
+          "rank": 13,
+          "comment_id": "youtube_UgwVUwraEdknrs5rhml4AaABAg",
+          "video_id": "IQZ7nDLWfWc",
+          "like_count": 13090,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "Are we not going to talk how Lucia abandoned a Baby in a coffee shop to rob a ba"
+        },
+        {
+          "rank": 14,
+          "comment_id": "youtube_Ugx-__Fp2IIaf0tbyP54AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 12390,
+          "rule_sentiment": "neutral",
+          "manual_stance": "calm_neutral_diag",
+          "excerpt": "I do think a good amount of people just wanted gta 5.5."
+        },
+        {
+          "rank": 15,
+          "comment_id": "youtube_Ugyq8M3WfcziJrwxzUN4AaABAg",
+          "video_id": "vVVIWEGciKk",
+          "like_count": 11962,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "RIP the homies who died before GTA VI 🕊️🪦"
+        },
+        {
+          "rank": 16,
+          "comment_id": "youtube_UgzwcPv90VEXt-X3bP94AaABAg",
+          "video_id": "IQZ7nDLWfWc",
+          "like_count": 11022,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "RIP to the men who painted a room IRL to get the weekend off, only to end up pai"
+        },
+        {
+          "rank": 17,
+          "comment_id": "youtube_Ugz5M2FZdMTbCh9Z3AN4AaABAg",
+          "video_id": "vVVIWEGciKk",
+          "like_count": 10286,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "This might ironically be the most critical review I’ve seen so far"
+        },
+        {
+          "rank": 18,
+          "comment_id": "youtube_UgxwYSRfiar9BcYgdeJ4AaABAg",
+          "video_id": "vVVIWEGciKk",
+          "like_count": 10281,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "Jake kept a straight face on all his videos for weeks saying he wasn’t playing i"
+        },
+        {
+          "rank": 19,
+          "comment_id": "youtube_Ugw0M9K9_P6nTuH5_BB4AaABAg",
+          "video_id": "agBEh5aZ_Go",
+          "like_count": 9465,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "RIP to the before GTA meme. You had a good run."
+        },
+        {
+          "rank": 20,
+          "comment_id": "youtube_Ugwj8ugI5Xj4JC318Nx4AaABAg",
+          "video_id": "zf2aKusfbtE",
+          "like_count": 9362,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "Gta6 is like when Disney did star wars."
+        },
+        {
+          "rank": 21,
+          "comment_id": "youtube_Ugwj1QRDBIzhIrJQgsB4AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 8911,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "The story really picks up after 800 hours. Yoda kills Dumbledore at the end, by "
+        },
+        {
+          "rank": 22,
+          "comment_id": "youtube_UgyzfaXhbsK0bA2Wj7F4AaABAg",
+          "video_id": "agBEh5aZ_Go",
+          "like_count": 8731,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "I got 2 strokes but managed to stay alive long enough for this moment."
+        },
+        {
+          "rank": 23,
+          "comment_id": "youtube_UgyAVW2dGqBLmjeWE3d4AaABAg",
+          "video_id": "WLq6sojcQ0c",
+          "like_count": 8713,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "Rockstar absolutely deserves to see pirate sails on the horizon."
+        },
+        {
+          "rank": 24,
+          "comment_id": "youtube_UgxetntEjwGgT9rD7354AaABAg",
+          "video_id": "Bhti3dZCtXM",
+          "like_count": 8434,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "You shoulda been in gta 6 🥲"
+        },
+        {
+          "rank": 25,
+          "comment_id": "youtube_UgyHYhOH2lKecOkhOe54AaABAg",
+          "video_id": "NBV_oeNEaxw",
+          "like_count": 8091,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "The pre order crowd never lears"
+        },
+        {
+          "rank": 26,
+          "comment_id": "youtube_Ugx6WWH6Az1dRdDA7ot4AaABAg",
+          "video_id": "IQZ7nDLWfWc",
+          "like_count": 7783,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "No sex work in Gta 6? I thought it was empowering"
+        },
+        {
+          "rank": 27,
+          "comment_id": "youtube_Ugy6zIpTKR0PCFpaziN4AaABAg",
+          "video_id": "2pKaKXIyDW0",
+          "like_count": 7669,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "Anyone who saw the dev team should have seen this coming, RIP GTA"
+        },
+        {
+          "rank": 28,
+          "comment_id": "youtube_Ugx8H2OJqKFTmaJ3mCZ4AaABAg",
+          "video_id": "WLq6sojcQ0c",
+          "like_count": 7575,
+          "rule_sentiment": "neutral",
+          "manual_stance": "critique_irony",
+          "excerpt": "If GTA 6 can be nominated for GOTY before being released, it can be reviewed bef"
+        },
+        {
+          "rank": 29,
+          "comment_id": "youtube_UgzNgGPLXKpfQ3L-Vjh4AaABAg",
+          "video_id": "NBV_oeNEaxw",
+          "like_count": 7505,
+          "rule_sentiment": "neutral",
+          "manual_stance": "calm_neutral_diag",
+          "excerpt": "mark zuckerburg and elon musk clowning gta6 is crazy"
+        },
+        {
+          "rank": 30,
+          "comment_id": "youtube_Ugyk1LVSqGQ6zyyfR4R4AaABAg",
+          "video_id": "agBEh5aZ_Go",
+          "like_count": 7268,
+          "rule_sentiment": "neutral",
+          "manual_stance": "ritual_rip_comedy",
+          "excerpt": "Diagnosed with leukaemia at 25 but still here 7 years later to experience this 💪"
+        }
+      ]
+    },
+    "ign_same_video_top8": {
+      "bilibili_bv": "BV1WMsm6zEfn",
+      "youtube_id": "agBEh5aZ_Go",
+      "bilibili_n": 2974,
+      "youtube_n": 1992,
+      "yt_survival_rip_before_gta6": 8,
+      "bili_survival_rip_before_gta6": 0,
+      "bili_product_tga_pcmod_meta": 8
+    }
+  },
+  "temporal": {
+    "bili_d12_videos": [
+      "BV11dsS6LEu6",
+      "BV18Wst6oEQR",
+      "BV1Kms46pEkX",
+      "BV1MLsY6BEfH",
+      "BV1QVs26jEVj",
+      "BV1Qvss6QEx2",
+      "BV1Szsm6EEan",
+      "BV1WMsm6zEfn",
+      "BV1cEsS6rEyJ",
+      "BV1fHs46uEtm",
+      "BV1nHs46gELD",
+      "BV1pist6UE6W"
+    ],
+    "bili_d12_n": 16337,
+    "yt_d12_videos": [
+      "4AWhD1O_PkA",
+      "SjOEhn3M4cE",
+      "agBEh5aZ_Go",
+      "iTkydkvVDOU",
+      "qsBU0bcpONA",
+      "rAhUXOYNuH4",
+      "sArsdXSE2VM",
+      "vVVIWEGciKk"
+    ],
+    "yt_d12_n": 13204,
+    "ign_bili_n": 2974,
+    "ign_yt_n": 1992,
+    "bili_d12_despam": {
+      "11/18-19\n(发售首2日)": {
+        "n": 9958,
+        "tech_30fps": 7.81,
+        "media_score": 5.0,
+        "story_dei": 9.58,
+        "open_world": 11.25
+      },
+      "11/20-21\n(M站3.7爆发)": {
+        "n": 4143,
+        "tech_30fps": 5.04,
+        "media_score": 4.13,
+        "story_dei": 17.14,
+        "open_world": 11.25
+      },
+      "11/22-25\n(通关潮/结局)": {
+        "n": 1807,
+        "tech_30fps": 3.1,
+        "media_score": 5.42,
+        "story_dei": 17.87,
+        "open_world": 6.42
+      },
+      "11/26-30\n(长尾反思)": {
+        "n": 429,
+        "tech_30fps": 3.26,
+        "media_score": 3.03,
+        "story_dei": 15.15,
+        "open_world": 5.13
+      }
+    },
+    "yt_d12": {
+      "11/18-19\n(发售首2日)": {
+        "n": 8421,
+        "tech_30fps": 12.39,
+        "media_score": 13.91,
+        "story_dei": 7.39,
+        "open_world": 6.98
+      },
+      "11/20-21\n(M站3.7爆发)": {
+        "n": 3011,
+        "tech_30fps": 9.53,
+        "media_score": 15.54,
+        "story_dei": 9.2,
+        "open_world": 8.27
+      },
+      "11/22-25\n(通关潮/结局)": {
+        "n": 1440,
+        "tech_30fps": 8.68,
+        "media_score": 18.82,
+        "story_dei": 12.78,
+        "open_world": 10.14
+      },
+      "11/26-30\n(长尾反思)": {
+        "n": 332,
+        "tech_30fps": 11.14,
+        "media_score": 14.46,
+        "story_dei": 16.57,
+        "open_world": 12.35
+      }
+    },
+    "ign_bili": {
+      "11/18-19\n(发售首2日)": {
+        "n": 2165,
+        "tech_30fps": 7.94,
+        "media_score": 8.78,
+        "story_dei": 6.42,
+        "open_world": 11.32
+      },
+      "11/20-21\n(M站3.7爆发)": {
+        "n": 505,
+        "tech_30fps": 3.96,
+        "media_score": 13.07,
+        "story_dei": 15.64,
+        "open_world": 10.69
+      },
+      "11/22-25\n(通关潮/结局)": {
+        "n": 263,
+        "tech_30fps": 3.04,
+        "media_score": 15.59,
+        "story_dei": 17.87,
+        "open_world": 7.6
+      },
+      "11/26-30\n(长尾反思)": {
+        "n": 41,
+        "tech_30fps": 0.0,
+        "media_score": 2.44,
+        "story_dei": 14.63,
+        "open_world": 4.88
+      }
+    },
+    "ign_yt": {
+      "11/18-19\n(发售首2日)": {
+        "n": 1113,
+        "tech_30fps": 4.4,
+        "media_score": 14.82,
+        "story_dei": 5.12,
+        "open_world": 4.58
+      },
+      "11/20-21\n(M站3.7爆发)": {
+        "n": 500,
+        "tech_30fps": 3.0,
+        "media_score": 30.8,
+        "story_dei": 8.8,
+        "open_world": 7.2
+      },
+      "11/22-25\n(通关潮/结局)": {
+        "n": 275,
+        "tech_30fps": 4.0,
+        "media_score": 30.18,
+        "story_dei": 6.55,
+        "open_world": 7.27
+      },
+      "11/26-30\n(长尾反思)": {
+        "n": 104,
+        "tech_30fps": 3.85,
+        "media_score": 19.23,
+        "story_dei": 15.38,
+        "open_world": 18.27
+      }
+    },
+    "reply_lag": {
+      "bilibili_launch": {
+        "n_pairs": 13438,
+        "median_hours": 0.97,
+        "ge_24h_pct": 6.61,
+        "ge_72h_pct": 1.44
+      },
+      "youtube_en": {
+        "n_pairs": 14230,
+        "median_hours": 2.08,
+        "ge_24h_pct": 10.19,
+        "ge_72h_pct": 2.28
+      }
+    }
+  },
+  "rhetoric": {
+    "bilibili_launch": {
+      "bracket_emoji_pct": 25.75,
+      "any_emoji_pct": 27.71,
+      "sarcastic_emoji_pct": 17.46,
+      "exclamation_pct": 2.47,
+      "question_pct": 10.63,
+      "mean_len_all": 41.8,
+      "mean_len_top": 47.1,
+      "mean_len_reply": 30.9,
+      "ligong_daogong_nvpin_cnt": 872
+    },
+    "youtube_en": {
+      "unicode_emoji_pct": 10.85,
+      "exclamation_pct": 6.13,
+      "question_pct": 12.3,
+      "mean_len_all": 139.7,
+      "mean_len_top": 150.9,
+      "mean_len_reply": 121.0
+    }
+  },
+  "benchmarks": [
+    {
+      "key": "gta5",
+      "label": "GTA 5",
+      "bili_cnt": 2050,
+      "bili_per_1k": 49.77,
+      "yt_cnt": 1755,
+      "yt_per_1k": 46.11,
+      "ratio_b_over_y": 1.08
+    },
+    {
+      "key": "rdr2",
+      "label": "荒野大镖客2 (RDR2)",
+      "bili_cnt": 1484,
+      "bili_per_1k": 36.03,
+      "yt_cnt": 1291,
+      "yt_per_1k": 33.92,
+      "ratio_b_over_y": 1.06
+    },
+    {
+      "key": "cp2077",
+      "label": "赛博朋克 2077",
+      "bili_cnt": 325,
+      "bili_per_1k": 7.89,
+      "yt_cnt": 291,
+      "yt_per_1k": 7.65,
+      "ratio_b_over_y": 1.03
+    },
+    {
+      "key": "gta4",
+      "label": "GTA 4 (尼克)",
+      "bili_cnt": 302,
+      "bili_per_1k": 7.33,
+      "yt_cnt": 367,
+      "yt_per_1k": 9.64,
+      "ratio_b_over_y": 0.76
+    },
+    {
+      "key": "sa_vc",
+      "label": "GTA SA / 罪城",
+      "bili_cnt": 319,
+      "bili_per_1k": 7.74,
+      "yt_cnt": 412,
+      "yt_per_1k": 10.82,
+      "ratio_b_over_y": 0.72
+    },
+    {
+      "key": "tlou2",
+      "label": "最后生还者 / 顽皮狗",
+      "bili_cnt": 310,
+      "bili_per_1k": 7.53,
+      "yt_cnt": 49,
+      "yt_per_1k": 1.29,
+      "ratio_b_over_y": 5.85
+    },
+    {
+      "key": "wukong",
+      "label": "黑神话：悟空",
+      "bili_cnt": 161,
+      "bili_per_1k": 3.91,
+      "yt_cnt": 4,
+      "yt_per_1k": 0.11,
+      "ratio_b_over_y": 37.19
+    },
+    {
+      "key": "disney_corp",
+      "label": "迪士尼星战 / 龙腾 / 星鸣",
+      "bili_cnt": 28,
+      "bili_per_1k": 0.68,
+      "yt_cnt": 67,
+      "yt_per_1k": 1.76,
+      "ratio_b_over_y": 0.39
+    }
+  ],
+  "who_is_fighting": {
+    "bili_levels_launch": {
+      "lv6_pct": 67.48,
+      "lv4_5_pct": 27.9,
+      "lv0_3_pct": 4.62,
+      "counts": {
+        "lv6": 27794,
+        "lv4_5": 11492,
+        "lv0_3": 1905
+      }
+    },
+    "overseas_hk_mo_tw": {
+      "raw_cnt": 2431,
+      "raw_pct": 5.9,
+      "despam_cnt": 1913,
+      "despam_pct": 4.7,
+      "top_despam": [
+        [
+          "美国",
+          332
+        ],
+        [
+          "日本",
+          284
+        ],
+        [
+          "中国台湾",
+          256
+        ],
+        [
+          "中国香港",
+          236
+        ],
+        [
+          "加拿大",
+          153
+        ],
+        [
+          "澳大利亚",
+          114
+        ],
+        [
+          "马来西亚",
+          84
+        ],
+        [
+          "英国",
+          84
+        ],
+        [
+          "新加坡",
+          55
+        ],
+        [
+          "韩国",
+          41
+        ]
+      ],
+      "topic_profile_mainland": {
+        "story_dei_pct": 23.21,
+        "explicit_dei_pct": 6.61,
+        "media_pct": 5.52,
+        "tech_30fps_pct": 4.6
+      },
+      "topic_profile_overseas": {
+        "story_dei_pct": 23.58,
+        "explicit_dei_pct": 8.0,
+        "media_pct": 5.49,
+        "tech_30fps_pct": 5.02
+      }
+    },
+    "heavy_debaters": {
+      "bili_launch_raw": {
+        "total_users": 30381,
+        "hd_users": 985,
+        "hd_user_pct": 3.24,
+        "hd_comments": 5961,
+        "hd_volume_pct": 14.47,
+        "hd_reply_pct": 47.74,
+        "all_reply_pct": 32.94
+      },
+      "bili_launch_despam": {
+        "total_users": 30380,
+        "hd_users": 984,
+        "hd_user_pct": 3.24,
+        "hd_comments": 5443,
+        "hd_volume_pct": 13.38,
+        "hd_reply_pct": 42.83,
+        "all_reply_pct": 32.09
+      },
+      "yt_en": {
+        "total_users": 29541,
+        "hd_users": 504,
+        "hd_user_pct": 1.71,
+        "hd_comments": 3325,
+        "hd_volume_pct": 8.74,
+        "hd_reply_pct": 78.53,
+        "all_reply_pct": 37.38
+      }
+    },
+    "pareto": {
+      "bili_launch": {
+        "top1_pct": 37.69,
+        "top5_pct": 69.34,
+        "top10_pct": 82.62,
+        "zero_like_pct": 34.48,
+        "total_likes": 770270
+      },
+      "yt_en": {
+        "top1_pct": 77.29,
+        "top5_pct": 92.25,
+        "top10_pct": 95.95,
+        "zero_like_pct": 54.3,
+        "total_likes": 1295175
+      },
+      "bili_all": {
+        "top1_pct": 38.84,
+        "top5_pct": 70.42,
+        "top10_pct": 83.53,
+        "zero_like_pct": 37.1,
+        "total_likes": 796823
+      },
+      "yt_all": {
+        "top1_pct": 77.79,
+        "top5_pct": 92.57,
+        "top10_pct": 96.17,
+        "zero_like_pct": 55.59,
+        "total_likes": 1560973
+      }
+    },
+    "genuine_hands_on": {
+      "bili_n": 175,
+      "bili_mean_len": 114.2,
+      "bili_general_len": 41.8,
+      "bili_len_ratio": 2.73,
+      "yt_n": 285,
+      "yt_mean_len": 331.6,
+      "yt_general_len": 139.7,
+      "yt_len_ratio": 2.37
+    }
+  }
+}

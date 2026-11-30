@@ -3,10 +3,12 @@
 .env.local
 cookies.txt
 
-# Raw un-anonymized scraped data & large full-corpus JSONL files
+# Raw un-anonymized scraped data & large full-corpus data files
 data/raw/
 data/processed/comments_clean.jsonl
 data/processed/comments_tagged.jsonl
+data/processed/gta6_source_data_full.csv
+data/processed/gta6_source_data_full.json
 
 # Python / uv
 .venv/
