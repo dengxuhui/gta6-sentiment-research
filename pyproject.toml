@@ -1,0 +1,15 @@
+[project]
+name = "gta6-sentiment-research"
+version = "0.1.0"
+description = "Data-driven sentiment and reception research on GTA 6 across Bilibili and YouTube comment sections"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "pandas>=2.2.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+    "python-dotenv>=1.0.1",
+    "tqdm>=4.66.0",
+    "jieba>=0.42.1",
+]

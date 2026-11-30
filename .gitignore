@@ -1,0 +1,20 @@
+# Secrets & local credentials
+.env
+.env.local
+cookies.txt
+
+# Raw un-anonymized scraped data (large & contains raw user identifiers)
+data/raw/
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
